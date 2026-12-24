@@ -2,7 +2,7 @@
 
 **Prepared:** 24 Dec 2026 · **Based on:** V3 (kept unchanged in `100-DAYS-ROADMAP-V3.md`) · **Posting assumption:** one Short per day, Day 6 = Fri 25 Dec 2026, Day 100 = Mon 29 Mar 2027
 **Published (Days 1–5):** Dividend Stocks, Agricultural Land, Vending Machine, ATM Business, Bank Auction Properties (kept as retro-audit entries)
-**What changed from V3:** no stock or listed-market topics (they now live in `SERIES-2-STOCKS-MARKETS-ROADMAP.md` for the next series), 21 new topics (7 non-stock AI, 14 latest or missing topics), every day tagged by audience segment and capital band. See `100-DAYS-CHANGE-LOG-V4.md`.
+**What changed from V3:** no stock or listed-market topics (they now live in `SERIES-2-STOCKS-MARKETS-ROADMAP.md` for the next series), 21 new income and investment topics (4 AI income, 17 business, farming, property, gold and scam-vs-real topics), Mobile Tower Leasing moved to Day 6, every day tagged by audience segment and capital band. See `100-DAYS-CHANGE-LOG-V4.md`.
 
 ## Read this first: what the numbers are, and are not
 
@@ -36,13 +36,138 @@ Coverage matrix (a day spanning two bands counts in both):
 
 | Segment | Micro (up to ₹10,000) | Low (₹10,000 – ₹1 lakh) | Mid (₹1 – ₹10 lakh) | High (₹10 lakh and above) | Days tagged |
 |---|---:|---:|---:|---:|---:|
-| Student / first-job | 16 | 17 | 9 | 1 | 28 |
-| Homemaker / women | 14 | 18 | 10 | 1 | 27 |
-| Farmer / rural | 2 | 11 | 14 | 6 | 25 |
-| Salaried | 12 | 29 | 30 | 19 | 58 |
-| Small business / self-employed | 5 | 15 | 25 | 16 | 46 |
-| Retiree / senior | 5 | 14 | 16 | 6 | 21 |
+| Student / first-job | 13 | 13 | 6 | 0 | 23 |
+| Homemaker / women | 12 | 14 | 8 | 0 | 23 |
+| Farmer / rural | 2 | 9 | 15 | 6 | 24 |
+| Salaried | 10 | 28 | 30 | 18 | 57 |
+| Small business / self-employed | 4 | 12 | 27 | 16 | 47 |
+| Retiree / senior | 1 | 11 | 13 | 3 | 15 |
 | NRI / overseas | 0 | 0 | 3 | 10 | 10 |
+
+## Topic index (what we have)
+
+**By theme.** ⚠ marks fraud or loss-warning days.
+
+| Theme | Days | Topics |
+|---|---:|---|
+| Business & Franchise | 18 | 3 Vending Machine Business; 18 MLM Income ⚠; 28 Amul Parlour Franchise; 33 Common Service Centre (CSC); 40 Banking Correspondent (BC) Agent; 41 Kirana / Mini-Supermarket; 45 EV Charging Station; 49 Petrol Pump Dealership; 51 Franchise Offers Asking Deposit ⚠; 53 Laundromat; 56 Diagnostic Centre Franchise; 62 Packaged Drinking Water Plant; 65 Preschool Franchise; 72 Cloud Kitchen; 73 Jan Aushadhi Kendra; 79 QSR Franchise; 87 LPG Distributorship; 95 Fitness Studio |
+| Savings, Bonds & Govt Schemes | 14 | 9 Chit Funds: Registered vs Risky ⚠; 27 RBI Retail Direct Government Securities; 35 Target Maturity Funds; 44 Post Office Savings Schemes; 46 Tax-Free Bonds; 60 Invoice Discounting (TReDS) ⚠; 68 NCDs & Corporate FDs; 80 State Development Loans (SDLs); 89 Perpetual Bonds (AT1) ⚠; 96 Micro-Investing (Start with ₹100); 97 Sukanya Samriddhi Yojana; 98 Liquid Funds; 99 Sweep-In Fixed Deposits; 100 Treasury Bills |
+| Assets You Rent Out | 11 | 4 ATM Business ⚠; 6 Mobile Tower Leasing ⚠; 8 Cab Ownership (Uber/Ola Attach); 14 Tent House & Function Equipment Rental; 17 Farm-Stay / Weekend Farmhouse Rental; 24 Rooftop & Land Solar; 42 EV Fleet Leasing; 54 Billboards & Outdoor Advertising; 64 Construction Equipment Rental; 83 Self-Storage Units; 86 GPU & Compute Rental |
+| Farming & Allied | 11 | 11 Poultry Farming (Broiler & Layer); 15 Shrimp & Aquaculture Farming ⚠; 16 PM-KUSUM Solar Pumps for Farmers; 20 Dairy Farming; 29 Goat Farming; 31 Oil Palm Farming; 34 Sericulture (Silk Farming); 37 Beekeeping; 48 Mushroom Farming; 63 Dragon Fruit & Exotic Fruit Farming; 76 Agri-Drone Spraying Services |
+| Property & Land | 10 | 2 Agricultural Land; 5 Bank Auction Properties ⚠; 19 Joint Development Agreements; 32 Pre-Leased Commercial Property; 36 Approved Open Plots; 52 Warehouses & Cold Storage; 58 Plantation Land (Teak, Sandalwood, Bamboo) ⚠; 66 Managed Farmland Ventures ⚠; 67 Student Housing & PG; 93 Overseas Property (Dubai & Others) ⚠ |
+| Digital & AI Income | 10 | 7 Task / Review-Job Apps ⚠; 12 AI Reels & Video for Local Shops; 26 AI Voice & Telugu Dubbing Service; 47 Buying & Flipping Websites; 55 Micro-SaaS; 61 ONDC & E-commerce Selling; 69 Digital Products & Templates; 77 Domain Name Investing; 81 Print-on-Demand; 85 AI Automation Agency |
+| Private Markets, Lending & Crypto | 9 | 39 Bitcoin ⚠; 50 Angel Investing; 57 Peer-to-Peer Lending ⚠; 59 Ethereum ⚠; 70 Venture Capital Funds; 75 AI Startup Funding: Syndicates & Crowdfunding Reality; 84 AIFs; 91 Revenue-Based Financing; 92 Carbon Credits ⚠ |
+| Gold, Metals & Commodities | 7 | 10 Jewellers' Gold Savings Schemes ⚠; 13 Silver; 22 Digital Gold ⚠; 23 Sovereign Gold Bonds & Smarter Ways to Hold Gold; 43 Copper; 71 Crude Oil & Natural Gas; 88 Commodity Futures on MCX ⚠ |
+| Retirement & Insurance | 5 | 21 National Pension System; 25 Public Provident Fund; 30 EPF vs VPF; 38 ULIP; 78 Annuity Plans |
+| Collectibles | 4 | 74 Rare Coins & Notes; 82 Vintage Watches; 90 Art Investment; 94 Classic & Vintage Cars |
+| Published stock topic | 1 | 1 Dividend Stocks |
+
+**By day.** Who: STU student · HOM homemaker · FAR farmer · SAL salaried · BIZ business · SEN senior · NRI NRI.
+
+| Day | Date | Topic | Theme | Who | Capital |
+|---:|---|---|---|---|---|
+| 1 | Published | Dividend Stocks | Published stock topic | SAL,SEN | Low–Mid |
+| 2 | Published | Agricultural Land | Property & Land | FAR,SAL | High |
+| 3 | Published | Vending Machine Business | Business & Franchise | STU,BIZ | Mid |
+| 4 | Published | ATM Business ⚠ | Assets You Rent Out | BIZ | Mid |
+| 5 | Published | Bank Auction Properties ⚠ | Property & Land | SAL,BIZ | High |
+| 6 | Fri 25 Dec | Mobile Tower Leasing ⚠ | Assets You Rent Out | SAL,FAR | Mid |
+| 7 | Sat 26 Dec | Task / Review-Job Apps ⚠ | Digital & AI Income | STU,HOM | Micro |
+| 8 | Sun 27 Dec | Cab Ownership (Uber/Ola Attach) | Assets You Rent Out | SAL,BIZ | Mid |
+| 9 | Mon 28 Dec | Chit Funds: Registered vs Risky ⚠ | Savings, Bonds & Govt Schemes | HOM,BIZ,FAR,SAL | Low–Mid |
+| 10 | Tue 29 Dec | Jewellers' Gold Savings Schemes ⚠ | Gold, Metals & Commodities | HOM,SAL | Micro–Low |
+| 11 | Wed 30 Dec | Poultry Farming (Broiler & Layer) | Farming & Allied | FAR,HOM,STU | Mid |
+| 12 | Thu 31 Dec | AI Reels & Video for Local Shops | Digital & AI Income | STU,HOM,BIZ | Micro–Low |
+| 13 | Fri 01 Jan | Silver | Gold, Metals & Commodities | SAL,HOM | Low |
+| 14 | Sat 02 Jan | Tent House & Function Equipment Rental | Assets You Rent Out | BIZ,FAR | Mid |
+| 15 | Sun 03 Jan | Shrimp & Aquaculture Farming ⚠ | Farming & Allied | FAR | High |
+| 16 | Mon 04 Jan | PM-KUSUM Solar Pumps for Farmers | Farming & Allied | FAR | Low–Mid |
+| 17 | Tue 05 Jan | Farm-Stay / Weekend Farmhouse Rental | Assets You Rent Out | SAL,NRI | High |
+| 18 | Wed 06 Jan | MLM Income ⚠ | Business & Franchise | STU,HOM,SAL | Micro–Low |
+| 19 | Thu 07 Jan | Joint Development Agreements | Property & Land | FAR,SAL | High |
+| 20 | Fri 08 Jan | Dairy Farming | Farming & Allied | FAR,HOM | Mid |
+| 21 | Sat 09 Jan | National Pension System | Retirement & Insurance | SAL,BIZ | Micro–Low |
+| 22 | Sun 10 Jan | Digital Gold ⚠ | Gold, Metals & Commodities | STU,HOM,SAL | Micro |
+| 23 | Mon 11 Jan | Sovereign Gold Bonds & Smarter Ways to Hold Gold | Gold, Metals & Commodities | SEN,SAL,HOM | Low–Mid |
+| 24 | Tue 12 Jan | Rooftop & Land Solar | Assets You Rent Out | SAL,BIZ,FAR | Mid |
+| 25 | Wed 13 Jan | Public Provident Fund | Retirement & Insurance | SAL,HOM,STU | Micro–Low |
+| 26 | Thu 14 Jan | AI Voice & Telugu Dubbing Service | Digital & AI Income | STU,HOM,BIZ | Micro–Low |
+| 27 | Fri 15 Jan | RBI Retail Direct Government Securities | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid |
+| 28 | Sat 16 Jan | Amul Parlour Franchise | Business & Franchise | BIZ | Mid |
+| 29 | Sun 17 Jan | Goat Farming | Farming & Allied | FAR,HOM | Low–Mid |
+| 30 | Mon 18 Jan | EPF vs VPF | Retirement & Insurance | SAL | Low–Mid |
+| 31 | Tue 19 Jan | Oil Palm Farming | Farming & Allied | FAR | Mid–High |
+| 32 | Wed 20 Jan | Pre-Leased Commercial Property | Property & Land | SAL,NRI,SEN | High |
+| 33 | Thu 21 Jan | Common Service Centre (CSC) | Business & Franchise | STU,BIZ,FAR | Low |
+| 34 | Fri 22 Jan | Sericulture (Silk Farming) | Farming & Allied | FAR | Low–Mid |
+| 35 | Sat 23 Jan | Target Maturity Funds | Savings, Bonds & Govt Schemes | SAL,SEN | Low–Mid |
+| 36 | Sun 24 Jan | Approved Open Plots (HMDA/DTCP Layouts) | Property & Land | SAL,NRI,BIZ | Mid–High |
+| 37 | Mon 25 Jan | Beekeeping | Farming & Allied | FAR,HOM | Low |
+| 38 | Tue 26 Jan | ULIP | Retirement & Insurance | SAL | Low–Mid |
+| 39 | Wed 27 Jan | Bitcoin ⚠ | Private Markets, Lending & Crypto | STU,SAL | Micro–Low |
+| 40 | Thu 28 Jan | Banking Correspondent (BC) Agent | Business & Franchise | BIZ,STU | Low |
+| 41 | Fri 29 Jan | Kirana / Mini-Supermarket | Business & Franchise | BIZ,HOM | Mid |
+| 42 | Sat 30 Jan | EV Fleet Leasing | Assets You Rent Out | BIZ,SAL | Mid |
+| 43 | Sun 31 Jan | Copper | Gold, Metals & Commodities | SAL,BIZ | Low–Mid |
+| 44 | Mon 01 Feb | Post Office Savings Schemes (SCSS, MIS, NSC, Mahila Samman) | Savings, Bonds & Govt Schemes | HOM,SEN,FAR,SAL | Micro–Mid |
+| 45 | Tue 02 Feb | EV Charging Station | Business & Franchise | BIZ | High |
+| 46 | Wed 03 Feb | Tax-Free Bonds | Savings, Bonds & Govt Schemes | SEN,SAL | Mid |
+| 47 | Thu 04 Feb | Buying & Flipping Websites | Digital & AI Income | STU,BIZ | Low–Mid |
+| 48 | Fri 05 Feb | Mushroom Farming | Farming & Allied | FAR,HOM | Low |
+| 49 | Sat 06 Feb | Petrol Pump Dealership | Business & Franchise | BIZ | High |
+| 50 | Sun 07 Feb | Angel Investing | Private Markets, Lending & Crypto | SAL,BIZ | High |
+| 51 | Mon 08 Feb | Franchise Offers Asking Deposit ⚠ | Business & Franchise | BIZ,SAL | Mid |
+| 52 | Tue 09 Feb | Warehouses & Cold Storage | Property & Land | BIZ,FAR | High |
+| 53 | Wed 10 Feb | Laundromat | Business & Franchise | BIZ | Mid |
+| 54 | Thu 11 Feb | Billboards & Outdoor Advertising | Assets You Rent Out | BIZ | Mid |
+| 55 | Fri 12 Feb | Micro-SaaS | Digital & AI Income | STU,SAL | Low |
+| 56 | Sat 13 Feb | Diagnostic Centre Franchise | Business & Franchise | BIZ | Mid–High |
+| 57 | Sun 14 Feb | Peer-to-Peer Lending ⚠ | Private Markets, Lending & Crypto | SAL | Low |
+| 58 | Mon 15 Feb | Plantation Land (Teak, Sandalwood, Bamboo) ⚠ | Property & Land | FAR,SAL | Mid |
+| 59 | Tue 16 Feb | Ethereum ⚠ | Private Markets, Lending & Crypto | STU,SAL | Micro–Low |
+| 60 | Wed 17 Feb | Invoice Discounting (TReDS) ⚠ | Savings, Bonds & Govt Schemes | SAL,BIZ | Mid |
+| 61 | Thu 18 Feb | ONDC & E-commerce Selling | Digital & AI Income | HOM,BIZ,STU | Low |
+| 62 | Fri 19 Feb | Packaged Drinking Water Plant | Business & Franchise | BIZ,FAR | Mid |
+| 63 | Sat 20 Feb | Dragon Fruit & Exotic Fruit Farming | Farming & Allied | FAR | Mid |
+| 64 | Sun 21 Feb | Construction Equipment Rental | Assets You Rent Out | BIZ,FAR | High |
+| 65 | Mon 22 Feb | Preschool Franchise | Business & Franchise | HOM,BIZ | Mid |
+| 66 | Tue 23 Feb | Managed Farmland Ventures ⚠ | Property & Land | SAL,NRI | Mid–High |
+| 67 | Wed 24 Feb | Student Housing & PG | Property & Land | BIZ,SAL | High |
+| 68 | Thu 25 Feb | NCDs & Corporate FDs | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid |
+| 69 | Fri 26 Feb | Digital Products & Templates | Digital & AI Income | STU,HOM | Micro |
+| 70 | Sat 27 Feb | Venture Capital Funds | Private Markets, Lending & Crypto | SAL,BIZ | High |
+| 71 | Sun 28 Feb | Crude Oil & Natural Gas | Gold, Metals & Commodities | SAL,BIZ | Low–Mid |
+| 72 | Mon 01 Mar | Cloud Kitchen | Business & Franchise | BIZ,STU | Mid |
+| 73 | Tue 02 Mar | Jan Aushadhi Kendra | Business & Franchise | BIZ | Mid |
+| 74 | Wed 03 Mar | Rare Coins & Notes | Collectibles | SEN,SAL | Low–Mid |
+| 75 | Thu 04 Mar | AI Startup Funding: Syndicates & Crowdfunding Reality | Private Markets, Lending & Crypto | SAL,BIZ,NRI | High |
+| 76 | Fri 05 Mar | Agri-Drone Spraying Services | Farming & Allied | FAR,STU | Mid |
+| 77 | Sat 06 Mar | Domain Name Investing | Digital & AI Income | STU,BIZ | Micro–Low |
+| 78 | Sun 07 Mar | Annuity Plans | Retirement & Insurance | SEN | Mid–High |
+| 79 | Mon 08 Mar | QSR Franchise (Quick-Service Restaurant) | Business & Franchise | BIZ | High |
+| 80 | Tue 09 Mar | State Development Loans (SDLs) | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid |
+| 81 | Wed 10 Mar | Print-on-Demand | Digital & AI Income | STU,HOM | Micro |
+| 82 | Thu 11 Mar | Vintage Watches | Collectibles | SAL,NRI | High |
+| 83 | Fri 12 Mar | Self-Storage Units | Assets You Rent Out | BIZ | Mid–High |
+| 84 | Sat 13 Mar | AIFs (Private Equity & Real-Asset Funds) | Private Markets, Lending & Crypto | SAL,BIZ,NRI | High |
+| 85 | Sun 14 Mar | AI Automation Agency | Digital & AI Income | STU,SAL | Micro–Low |
+| 86 | Mon 15 Mar | GPU & Compute Rental | Assets You Rent Out | SAL,BIZ | High |
+| 87 | Tue 16 Mar | LPG Distributorship | Business & Franchise | BIZ | High |
+| 88 | Wed 17 Mar | Commodity Futures on MCX ⚠ | Gold, Metals & Commodities | SAL | Low–Mid |
+| 89 | Thu 18 Mar | Perpetual Bonds (AT1) ⚠ | Savings, Bonds & Govt Schemes | SEN,SAL | High |
+| 90 | Fri 19 Mar | Art Investment | Collectibles | NRI,SAL | Mid–High |
+| 91 | Sat 20 Mar | Revenue-Based Financing | Private Markets, Lending & Crypto | BIZ,SAL | Mid |
+| 92 | Sun 21 Mar | Carbon Credits ⚠ | Private Markets, Lending & Crypto | BIZ,SAL | Mid |
+| 93 | Mon 22 Mar | Overseas Property (Dubai & Others) ⚠ | Property & Land | NRI,SAL | High |
+| 94 | Tue 23 Mar | Classic & Vintage Cars | Collectibles | SAL,NRI | High |
+| 95 | Wed 24 Mar | Fitness Studio | Business & Franchise | BIZ,STU | Mid |
+| 96 | Thu 25 Mar | Micro-Investing (Start with ₹100) | Savings, Bonds & Govt Schemes | STU,HOM | Micro |
+| 97 | Fri 26 Mar | Sukanya Samriddhi Yojana | Savings, Bonds & Govt Schemes | HOM,SAL,FAR | Micro–Low |
+| 98 | Sat 27 Mar | Liquid Funds | Savings, Bonds & Govt Schemes | SAL,BIZ,SEN | Low–Mid |
+| 99 | Sun 28 Mar | Sweep-In Fixed Deposits | Savings, Bonds & Govt Schemes | SAL,SEN | Low–Mid |
+| 100 | Mon 29 Mar | Treasury Bills | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid |
+
+Fraud or loss-warning days: 4, 5, 6, 7, 9, 10, 15, 18, 22, 39, 51, 57, 58, 59, 60, 66, 88, 89, 92, 93.
 
 ## Short structure (30–45 seconds, one central takeaway)
 
@@ -67,14 +192,14 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 | Interest-rate (price) risk of bonds | Day 27 (RBI Retail Direct Government Securities) | Day 35, Day 46, Day 80, Day 100 |
 | Default-risk break-even (spread ÷ loss-given-default) | Day 57 (Peer-to-Peer Lending) | Day 60, Day 68, Day 89 |
 | Futures leverage and margin | Day 43 (Copper) | Day 71, Day 88 |
-| Franchise fee, royalty and fixed-cost break-even | Day 28 (Amul Parlour Franchise) | Day 49, Day 56, Day 65, Day 79, Day 87 |
+| Franchise fee, royalty and fixed-cost break-even | Day 28 (Amul Parlour Franchise) | Day 49, Day 51, Day 56, Day 65, Day 79, Day 87 |
 | Fund fees, carry and J-curve | Day 50 (Angel Investing) | Day 70, Day 75, Day 84 |
 | Crypto tax and loss rules | Day 39 (Bitcoin) | Day 59 |
-| Net rental yield after all costs | Day 32 (Pre-Leased Commercial Property) | Day 52, Day 66, Day 93 |
+| Net rental yield after all costs | Day 32 (Pre-Leased Commercial Property) | Day 52, Day 93 |
 | Collectible buy-sell spread | Day 74 (Rare Coins & Notes) | Day 82, Day 90, Day 94 |
 | Digital gold custody and spread | Day 22 (Digital Gold) | Day 23 |
-| Advance-fee and fake-offer warning | Day 4 (ATM Business) | Day 8, Day 9, Day 17, Day 58 |
-| Unrealistic-return compounding test | Day 6 (AI Trading Bots & "AI Guaranteed Returns") | Day 8, Day 57, Day 75 |
+| Agricultural land rules and title risk | Day 2 (Agricultural Land) | Day 66 |
+| Advance-fee and fake-offer warning | Day 4 (ATM Business) | Day 6, Day 7, Day 9, Day 51, Day 58, Day 66 |
 
 Valuation (price = earnings × multiple) and operating leverage in miners were owned by stock-theme days; they moved to Series 2 with those days.
 
@@ -230,92 +355,8 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 ## PHASE 1: Hook & Trust (Days 6–19)
 *Scam-proofing, safe money and everyday earning ideas first. Broad curiosity for every audience.*
 
-### Day 6 – AI Trading Bots & "AI Guaranteed Returns" ⚠
-*Fri 25 Dec · New in V4 · Scam Awareness*
-
-- **Audience:** Student / first-job, Homemaker / women, Salaried, Retiree / senior · **Capital band:** Micro–High
-- **Hook:** An "AI bot" promises 5% every week. So why is that maths impossible?
-- **Core concept:** Any steady, high, "guaranteed" return is a warning sign. The "AI" label only adds credibility theatre. A simple compounding test exposes most of these schemes in seconds.
-- **What to cover:**
-  1. How the scheme works: pooled money, fake dashboards, early payouts funded by new deposits
-  2. The compounding test: weekly promise × 52 weeks
-  3. Who is actually allowed to give investment advice (SEBI-registered advisers; verify how to check)
-  4. What to do if you are cheated: report quickly (national cyber-crime helpline and portal; verify current number)
-- **Financial calculation:** Illus. inputs: ₹10,000 at "5% a week" for 52 weeks = ₹10,000 × 1.05^52 ≈ ₹1,26,000 (about 12.6×). Even "1% a week" = 1.01^52 ≈ 1.68×, a 68% yearly return, roughly ten times an FD rate (verify FD rate). No genuine product pays this steadily.
-- **Investor suitability:**
-    - **Who:** everyone should learn this, especially students, retirees and first-time investors
-    - **Capital:** ₹0 needed; the lesson is to keep your money out
-    - **Entry:** none
-    - **Time:** low
-    - **Skills:** basic compounding
-    - **Avoid:** anyone asked to pay into a personal account, a wallet address or a Telegram "manager"
-- **Biggest risk:** Total loss with little chance of recovery, plus leaked KYC data and being recruited as an "agent" who is later held responsible.
-- **Final verdict:** *Question:* Can an AI trading bot really give guaranteed returns?
-  - *Provisional verdict (personal judgement, confirm after research):* **High risk / avoid**
-- **Research sources:** SEBI investor alerts and intermediary database, RBI public awareness material, National Cyber Crime Reporting Portal
-- **One central takeaway:** If the return is guaranteed and high, the product is the risk. Do the compounding test first.
-- **Data status:** A · **Re-verify:** How to check SEBI registration; current cyber-crime helpline and portal · **Verified on:** ____
-- **⚠ Add to the Short:** a clear fraud / loss warning
-- **Note:** Owns the "unrealistic-return compounding test" used by later fraud-warning days.
-- [ ] Researched  [ ] Scripted  [ ] Posted
-
-### Day 7 – Post Office Savings Schemes (SCSS, MIS, NSC, Mahila Samman)
-*Sat 26 Dec · New in V4 · Government Schemes*
-
-- **Audience:** Homemaker / women, Retiree / senior, Farmer / rural, Salaried · **Capital band:** Micro–Mid
-- **Hook:** A government scheme that pays monthly income from your local post office. So why do most families ignore it?
-- **Core concept:** Post office schemes are government-backed, fixed-rate and rule-based. The right pick depends on your goal: monthly income, five-year growth or senior-citizen safety.
-- **What to cover:**
-  1. Senior Citizens Savings Scheme (SCSS), Monthly Income Scheme (MIS), National Savings Certificate (NSC)
-  2. Current rates, limits and lock-ins (verify)
-  3. Women's certificate scheme: confirm whether it is still open (verify)
-  4. Tax on interest, TDS thresholds and premature closure rules
-- **Financial calculation:** Illus. inputs (verify all rates and limits): MIS ₹9,00,000 at 7.4% = ₹66,600 a year ≈ ₹5,550 a month. SCSS ₹15,00,000 at 8.2% = ₹1,23,000 a year ≈ ₹30,750 a quarter. If inflation is 5%, the real return on MIS is only about 2.4%, and interest is taxed at your slab.
-- **Investor suitability:**
-    - **Who:** homemakers, retirees, rural savers who want certainty
-    - **Capital:** from ₹1,000 up to the scheme limit (verify)
-    - **Entry:** post office account, KYC, nominee
-    - **Time:** low
-    - **Skills:** none
-    - **Avoid:** anyone needing liquidity or inflation-beating growth
-- **Biggest risk:** Inflation, rate resets on new deposits and penalties for early exit. Interest is taxable.
-- **Final verdict:** *Question:* Are post office schemes a good home for money you cannot afford to lose?
-  - *Provisional verdict (personal judgement, confirm after research):* **Worth considering**
-- **Research sources:** India Post scheme pages, Ministry of Finance quarterly rate notices, Income Tax Department
-- **One central takeaway:** Safe and simple, but check the real return after tax and inflation.
-- **Data status:** A · **Re-verify:** Rates, limits, lock-ins; whether the women's certificate is open; TDS rules · **Verified on:** ____
-- [ ] Researched  [ ] Scripted  [ ] Posted
-
-### Day 8 – Chit Funds: Registered vs Risky ⚠
-*Sun 27 Dec · New in V4 · Community Finance*
-
-- **Audience:** Homemaker / women, Small business / self-employed, Farmer / rural, Salaried · **Capital band:** Low–Mid
-- **Hook:** Chit funds are how many Telugu families save and borrow. So when does a chit turn into a trap?
-- **Core concept:** A chit is a rotating savings-and-credit group. Members pay monthly and one member wins the pot each month by bidding a discount. The return is the discount (dividend). The risk is the organiser, not the maths.
-- **What to cover:**
-  1. How monthly bidding and dividends work
-  2. Registered vs unregistered chits: check with the state registrar (verify)
-  3. Foreman commission cap and security for prized subscribers (verify)
-  4. Warning signs: fixed-return promises, cash to individuals, no passbook or receipts
-- **Financial calculation:** Illus. inputs: ₹1,00,000 chit, 20 members, ₹5,000 a month. Month 1 winner bids a ₹20,000 discount and receives ₹80,000. An early winner who then pays ₹5,000 for 19 more months pays back about ₹95,000 for money received: a cost of roughly 30% a year (illustrative; real bids vary). A late winner may pay about ₹85,000 after dividends to receive ₹1,00,000, so early bidding is expensive borrowing while late winning is a modest saving. Compare with an FD (verify rate).
-- **Investor suitability:**
-    - **Who:** homemakers and small traders in community chits they know
-    - **Capital:** ₹1,000–₹25,000 a month depending on the chit
-    - **Entry:** a chit registered with the state registrar
-    - **Time:** low
-    - **Skills:** bid discipline and cash-flow planning
-    - **Avoid:** unregistered chits and anyone promising a fixed return
-- **Biggest risk:** Organiser default or fraud, and a prized subscriber who stops paying. Advance-fee and fake-offer patterns appear here too.
-- **Final verdict:** *Question:* Is a chit a smart community savings tool or a risky shortcut?
-  - *Provisional verdict (personal judgement, confirm after research):* **Worth considering only under specific conditions**
-- **Research sources:** Chit Funds Act and state rules, state registrar of chits, Registrar of Companies filings for company-run chits
-- **One central takeaway:** Only join a registered chit, and treat early winning as an expensive loan.
-- **Data status:** B · **Re-verify:** Foreman commission cap and state rules; registration check route · **Verified on:** ____
-- **⚠ Add to the Short:** a clear fraud / loss warning
-- [ ] Researched  [ ] Scripted  [ ] Posted
-
-### Day 9 – Mobile Tower Leasing ⚠
-*Mon 28 Dec · Master #61 · Physical Assets*
+### Day 6 – Mobile Tower Leasing ⚠
+*Fri 25 Dec · Master #61 · Physical Assets*
 
 - **Audience:** Salaried, Farmer / rural · **Capital band:** Mid
 - **Hook:** "Earn ₹40,000 a month from a tower on your roof." So why do they ask you to pay first?
@@ -342,62 +383,119 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 10 – Term & Health Insurance First
-*Tue 29 Dec · New in V4 · Retirement & Insurance*
+### Day 7 – Task / Review-Job Apps ⚠
+*Sat 26 Dec · New in V4 · Digital Business*
 
-- **Audience:** Salaried, Small business / self-employed, Homemaker / women, Farmer / rural · **Capital band:** Low
-- **Hook:** A ₹1 crore cover can cost under ₹1,000 a month. So why do most families skip it?
-- **Core concept:** Insurance is protection, not an investment. Term cover replaces income if the earner dies. Health cover stops one hospital bill from wiping out savings.
+- **Audience:** Student / first-job, Homemaker / women · **Capital band:** Micro
+- **Hook:** Earn ₹500 a day by liking videos. So why do they ask you to deposit before you can withdraw?
+- **Core concept:** Task scams pay a tiny amount first to build trust, then demand bigger "deposits" to unlock bigger tasks. The withdrawal never comes. Real micro-task work pays you without asking for money first. The advance-fee pattern is explained on the ATM day.
 - **What to cover:**
-  1. Term cover sizing (a common rule of thumb is 10–15 times annual income; verify)
-  2. Health cover: family floater, top-up, waiting periods, room-rent limits, co-pay
-  3. Disclosure honesty and claim settlement record
-  4. Tax benefits and how they differ between tax regimes (verify)
-- **Financial calculation:** Illus. inputs: age 30, ₹1 crore term cover for 30 years at ₹12,000 a year (assumed) = ₹3.6 lakh in total premiums. A ₹10 lakh family floater at ₹22,000 a year (assumed) against one ₹8 lakh hospital bill (assumed) that could otherwise consume savings. Both premiums rise with age and health conditions.
+  1. How it runs: Telegram or WhatsApp group, small early payout, "VIP levels"
+  2. The escalation: each deposit is "refundable" and always one level short
+  3. Real micro-task and freelance work vs a scam
+  4. Your bank account being used to move other people's money (mule risk)
+- **Financial calculation:** Illus. inputs: Day 1–2 the app pays ₹150 and ₹300 (withdrawn, trust built). Then "level 2" needs ₹3,000 for a promised ₹4,500; then ₹10,000 for ₹15,000; then ₹30,000 "to clear a negative balance". Deposited ₹43,000, withdrawn ₹450 → net −₹42,550.
 - **Investor suitability:**
-    - **Who:** earners with dependants, small-business owners, farm families
-    - **Capital:** roughly ₹10,000–₹40,000 a year (judgement)
-    - **Entry:** medical declaration, KYC
+    - **Who:** no one; this is a lesson for students and homemakers looking for side income
+    - **Capital:** ₹0 for real work
+    - **Entry:** none
     - **Time:** low
-    - **Skills:** reading exclusions
-    - **Avoid:** buying money-back or endowment plans as a substitute for cover
-- **Biggest risk:** Claim rejection for non-disclosure, being under-insured, and mis-selling of bundled products.
-- **Final verdict:** *Question:* Should insurance come before investing?
-  - *Provisional verdict (personal judgement, confirm after research):* **Worth considering**
-- **Research sources:** IRDAI regulations and annual report, insurer claim-settlement disclosures, Income Tax Department
-- **One central takeaway:** Protect first, invest second. Buy the cover, not the return promise.
-- **Data status:** B · **Re-verify:** Premium quotes; IRDAI rules; tax rules · **Verified on:** ____
+    - **Skills:** spotting the pattern
+    - **Avoid:** anyone told to deposit, buy a package or recruit friends
+- **Biggest risk:** Total loss, KYC and bank details misused, and your account used to route fraud money, which can bring legal trouble.
+- **Final verdict:** *Question:* Can you really earn daily by finishing online tasks?
+  - *Provisional verdict (personal judgement, confirm after research):* **High risk / avoid**
+- **Research sources:** National Cyber Crime Reporting Portal advisories, bank fraud alerts, police cyber-crime wing notices
+- **One central takeaway:** A job that makes you pay to work is not a job.
+- **Data status:** B · **Re-verify:** Current cyber-crime helpline and portal; current advisories on task scams · **Verified on:** ____
+- **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 11 – AI Reels & Video for Local Shops
-*Wed 30 Dec · New in V4 · AI Side Businesses*
+### Day 8 – Cab Ownership (Uber/Ola Attach)
+*Sun 27 Dec · New in V4 · Physical Assets*
 
-- **Audience:** Student / first-job, Homemaker / women, Small business / self-employed · **Capital band:** Micro–Low
-- **Hook:** Every local shop wants Reels. So can AI tools help you earn ₹30,000 a month making them?
-- **Core concept:** This is a service business, not an asset. You sell time and a repeatable workflow. AI cuts production time, but client retention decides income.
+- **Audience:** Salaried, Small business / self-employed · **Capital band:** Mid
+- **Hook:** Buy a car and attach it to Uber. So why does the owner often earn less than the driver?
+- **Core concept:** Owner income is trips minus platform commission, driver pay, fuel, EMI and idle days, and the car loses value every year. The driver's wage is the first thing to come out.
 - **What to cover:**
-  1. Services: product reels, festival offers, Telugu captions and voice-overs
-  2. Tool costs and what is free
-  3. Pricing: per reel vs monthly retainer
-  4. Client churn, music and image licensing
-- **Financial calculation:** Illus. inputs: 5 shops × ₹8,000 retainer = ₹40,000. Costs: tools ₹3,000, data and phone ₹1,000, client-finding ₹2,000 = ₹6,000 → ₹34,000. Work: 5 shops × 12 reels × 1.5 hours + 30 hours admin = 120 hours ≈ ₹283 an hour. If two shops leave: 3 × ₹8,000 − ₹6,000 = ₹18,000.
+  1. Setup: car, commercial permit and plates, insurance, driver (verify rules)
+  2. Daily revenue and platform commission
+  3. Monthly P&L with a hired driver vs self-driving
+  4. Depreciation and permit or fare-rule changes
+- **Financial calculation:** Illus. inputs: car ₹9 lakh on a loan, EMI ₹16,000. Trips ₹2,200 × 26 days = ₹57,200. Commission 20% (assumed) −₹11,440, fuel −₹14,000, driver −₹15,000, upkeep and insurance −₹5,000 → ₹11,760, then EMI −₹16,000 = −₹4,240 a month. Self-driving: +₹10,760, but that is your wage, not an investment return.
 - **Investor suitability:**
-    - **Who:** students, homemakers, early-career freelancers
-    - **Capital:** ₹0–₹30,000 (phone, editing tools)
-    - **Entry:** none; GST above the threshold (verify)
+    - **Who:** drivers who own their car, not passive investors
+    - **Capital:** ₹1–2 lakh down payment (judgement)
+    - **Entry:** commercial vehicle permit (verify)
     - **Time:** high
-    - **Skills:** editing, Telugu copywriting, client handling
-    - **Avoid:** anyone wanting passive income
-- **Biggest risk:** Client churn, music or image copyright claims, and tool or platform changes.
-- **Final verdict:** *Question:* Can AI make a one-person video service worth the effort?
-  - *Provisional verdict (personal judgement, confirm after research):* **Worth considering only under specific conditions**
-- **Research sources:** Tool pricing pages, platform terms and licensing rules, 3+ freelancer or agency interviews
-- **One central takeaway:** You earn from clients, not from tools. Count your hours and your churn.
-- **Data status:** C · **Re-verify:** Tool pricing; platform licensing terms; GST threshold · **Verified on:** ____
+    - **Skills:** fleet and driver management
+    - **Avoid:** anyone expecting passive income with a hired driver and a loan
+- **Biggest risk:** Idle days, rising fuel and EMI, driver churn and fast depreciation.
+- **Final verdict:** *Question:* Can a cab with a hired driver pay the owner after the EMI?
+  - *Provisional verdict (personal judgement, confirm after research):* **Not attractive at current economics**
+- **Research sources:** State transport department permit rules, platform driver-fee pages, vehicle-loan quotes, 3+ owner interviews
+- **One central takeaway:** Count the driver's pay and the EMI first. What is left is your return.
+- **Data status:** C · **Re-verify:** Permit rules; platform commission; fuel and loan rates · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 12 – Poultry Farming (Broiler & Layer)
-*Thu 31 Dec · New in V4 · Agriculture & Allied*
+### Day 9 – Chit Funds: Registered vs Risky ⚠
+*Mon 28 Dec · New in V4 · Community Finance*
+
+- **Audience:** Homemaker / women, Small business / self-employed, Farmer / rural, Salaried · **Capital band:** Low–Mid
+- **Hook:** Chit funds are how many Telugu families save and borrow. So when does a chit turn into a trap?
+- **Core concept:** A chit is a rotating savings-and-credit group. Members pay monthly and one member wins the pot each month by bidding a discount. The return is the discount (dividend). The risk is the organiser, not the maths.
+- **What to cover:**
+  1. How monthly bidding and dividends work
+  2. Registered vs unregistered chits: check with the state registrar (verify)
+  3. Foreman commission cap and security for prized subscribers (verify)
+  4. Warning signs: fixed-return promises, cash to individuals, no passbook or receipts
+- **Financial calculation:** Illus. inputs: ₹1,00,000 chit, 20 members, ₹5,000 a month. Month 1 winner bids a ₹20,000 discount and receives ₹80,000. An early winner who then pays ₹5,000 for 19 more months pays back about ₹95,000 for money received: a cost of roughly 30% a year (illustrative; real bids vary). A late winner may pay about ₹85,000 after dividends to receive ₹1,00,000, so early bidding is expensive borrowing while late winning is a modest saving. Compare with an FD (verify rate).
+- **Investor suitability:**
+    - **Who:** homemakers and small traders in community chits they know
+    - **Capital:** ₹1,000–₹25,000 a month depending on the chit
+    - **Entry:** a chit registered with the state registrar
+    - **Time:** low
+    - **Skills:** bid discipline and cash-flow planning
+    - **Avoid:** unregistered chits and anyone promising a fixed return
+- **Biggest risk:** Organiser default or fraud, and a prized subscriber who stops paying. Advance-fee and fake-offer patterns appear here too.
+- **Final verdict:** *Question:* Is a chit a smart community savings tool or a risky shortcut?
+  - *Provisional verdict (personal judgement, confirm after research):* **Worth considering only under specific conditions**
+- **Research sources:** Chit Funds Act and state rules, state registrar of chits, Registrar of Companies filings for company-run chits
+- **One central takeaway:** Only join a registered chit, and treat early winning as an expensive loan.
+- **Data status:** B · **Re-verify:** Foreman commission cap and state rules; registration check route · **Verified on:** ____
+- **⚠ Add to the Short:** a clear fraud / loss warning
+- [ ] Researched  [ ] Scripted  [ ] Posted
+
+### Day 10 – Jewellers' Gold Savings Schemes ⚠
+*Tue 29 Dec · New in V4 · Metals & Commodities*
+
+- **Audience:** Homemaker / women, Salaried · **Capital band:** Micro–Low
+- **Hook:** Pay for 11 months, the jeweller pays the 12th. So what is the catch?
+- **Core concept:** A jeweller's scheme is a prepaid purchase. The "bonus" is a discount that locks you into buying jewellery from that shop. Your risk is the jeweller, the making charges and the gold price.
+- **What to cover:**
+  1. How the 11+1 scheme works
+  2. Bonus vs making charges, and what you can actually redeem
+  3. Credit in rupees vs credit in grams
+  4. Jeweller default and red flags (verify deposit rules)
+- **Financial calculation:** Illus. inputs: ₹5,000 × 11 = ₹55,000 paid; the jeweller adds ₹5,000 → ₹60,000 credit. With a 12% making charge (assumed) that buys about ₹53,570 of gold. A competitor with 8% making: ₹55,000 buys about ₹50,900. Advantage ≈ 5%. If gold rises 10% during the year and the credit is in rupees, you buy fewer grams than monthly coin purchases would have.
+- **Investor suitability:**
+    - **Who:** families buying jewellery for a wedding or festival
+    - **Capital:** ₹1,000–₹10,000 a month
+    - **Entry:** scheme enrolment at a known jeweller
+    - **Time:** low
+    - **Skills:** comparing making charges
+    - **Avoid:** unknown jewellers and schemes promising more than a one-month bonus
+- **Biggest risk:** The jeweller closes or fails to honour the scheme, and the making charge wipes out the bonus.
+- **Final verdict:** *Question:* Is a jeweller's scheme a smart way to save for gold, or a lock-in?
+  - *Provisional verdict (personal judgement, confirm after research):* **Worth considering only under specific conditions**
+- **Research sources:** Company-law deposit rules and MCA notices, scheme terms, jeweller registration, consumer-forum cases
+- **One central takeaway:** The bonus is real only if the jeweller survives and the making charge stays low.
+- **Data status:** B · **Re-verify:** Rules on deposit-style schemes; tax on gold; scheme terms · **Verified on:** ____
+- **⚠ Add to the Short:** a clear fraud / loss warning
+- [ ] Researched  [ ] Scripted  [ ] Posted
+
+### Day 11 – Poultry Farming (Broiler & Layer)
+*Wed 30 Dec · New in V4 · Agriculture & Allied*
 
 - **Audience:** Farmer / rural, Homemaker / women, Student / first-job · **Capital band:** Mid
 - **Hook:** A broiler is ready in about six weeks. So why do many poultry farmers still end up in debt?
@@ -421,6 +519,33 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Research sources:** State animal husbandry department, NABARD model project reports, integrator contract terms, farmer interviews
 - **One central takeaway:** Thin margins mean one bad batch hurts. Start small and read the contract.
 - **Data status:** B · **Re-verify:** Local permissions; growing-charge terms; feed prices · **Verified on:** ____
+- [ ] Researched  [ ] Scripted  [ ] Posted
+
+### Day 12 – AI Reels & Video for Local Shops
+*Thu 31 Dec · New in V4 · AI Side Businesses*
+
+- **Audience:** Student / first-job, Homemaker / women, Small business / self-employed · **Capital band:** Micro–Low
+- **Hook:** Every local shop wants Reels. So can AI tools help you earn ₹30,000 a month making them?
+- **Core concept:** This is a service business, not an asset. You sell time and a repeatable workflow. AI cuts production time, but client retention decides income.
+- **What to cover:**
+  1. Services: product reels, festival offers, Telugu captions and voice-overs
+  2. Tool costs and what is free
+  3. Pricing: per reel vs monthly retainer
+  4. Client churn, music and image licensing
+- **Financial calculation:** Illus. inputs: 5 shops × ₹8,000 retainer = ₹40,000. Costs: tools ₹3,000, data and phone ₹1,000, client-finding ₹2,000 = ₹6,000 → ₹34,000. Work: 5 shops × 12 reels × 1.5 hours + 30 hours admin = 120 hours ≈ ₹283 an hour. If two shops leave: 3 × ₹8,000 − ₹6,000 = ₹18,000.
+- **Investor suitability:**
+    - **Who:** students, homemakers, early-career freelancers
+    - **Capital:** ₹0–₹30,000 (phone, editing tools)
+    - **Entry:** none; GST above the threshold (verify)
+    - **Time:** high
+    - **Skills:** editing, Telugu copywriting, client handling
+    - **Avoid:** anyone wanting passive income
+- **Biggest risk:** Client churn, music or image copyright claims, and tool or platform changes.
+- **Final verdict:** *Question:* Can AI make a one-person video service worth the effort?
+  - *Provisional verdict (personal judgement, confirm after research):* **Worth considering only under specific conditions**
+- **Research sources:** Tool pricing pages, platform terms and licensing rules, 3+ freelancer or agency interviews
+- **One central takeaway:** You earn from clients, not from tools. Count your hours and your churn.
+- **Data status:** C · **Re-verify:** Tool pricing; platform licensing terms; GST threshold · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
 ### Day 13 – Silver
@@ -450,31 +575,31 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Silver ETF/fund tax; tracking error; premium · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 14 – Emergency Fund & the FD Ladder
-*Sat 02 Jan · New in V4 · Cash Management*
+### Day 14 – Tent House & Function Equipment Rental
+*Sat 02 Jan · New in V4 · Physical Assets*
 
-- **Audience:** Salaried, Homemaker / women, Student / first-job, Retiree / senior, Small business / self-employed · **Capital band:** Micro–Mid
-- **Hook:** Before you invest a single rupee: how many months can your family manage without a salary?
-- **Core concept:** An emergency fund is about six months of expenses kept safe and reachable. A fixed-deposit ladder keeps part of it earning while staying available.
+- **Audience:** Small business / self-employed, Farmer / rural · **Capital band:** Mid
+- **Hook:** Every wedding season rents tents and chairs. So how many seasons does ₹10 lakh take to come back?
+- **Core concept:** This is a seasonal rental business. Income bunches into wedding and festival months, while labour, storage and damage run all year.
 - **What to cover:**
-  1. How to size the fund (months of expenses, not income)
-  2. Laddering FDs across 3, 6 and 12 months
-  3. Deposit insurance cover per depositor per bank (verify limit)
-  4. Premature-withdrawal penalty and linking to a sweep-in account
-- **Financial calculation:** Illus. inputs: expenses ₹30,000 a month → fund ₹1.8 lakh. At 6.5% (assumed) = ₹11,700 a year gross, about ₹8,200 after a 30% slab, vs ₹5,400 in a 3% savings account. Without a fund, borrowing ₹1.8 lakh at 24% (assumed) for six months costs ₹21,600.
+  1. Inventory and cost: chairs, tents, lights, utensils, sound
+  2. The season calendar and booking pattern (verify locally)
+  3. Rent per event vs damage and loss
+  4. Storage, transport, labour and customer credit
+- **Financial calculation:** Illus. inputs: inventory ₹10 lakh. 50 events × ₹12,000 = ₹6,00,000. Costs: labour and transport ₹2,40,000, damage and loss 8% ₹48,000, storage ₹60,000, other ₹30,000 = ₹3,78,000 → profit ≈ ₹2.2 lakh, payback ≈ 4.5 years. At 30 events: ₹3,60,000 − about ₹2,60,000 = ₹1 lakh.
 - **Investor suitability:**
-    - **Who:** everyone, before taking any investment risk
-    - **Capital:** start from ₹10,000 and build up
-    - **Entry:** bank account
-    - **Time:** low
-    - **Skills:** none
-    - **Avoid:** parking the fund in risky or locked products
-- **Biggest risk:** Spending it for non-emergencies, and inflation eroding a fund left idle.
-- **Final verdict:** *Question:* Do you have an emergency fund before you invest?
-  - *Provisional verdict (personal judgement, confirm after research):* **Worth considering**
-- **Research sources:** RBI and DICGC deposit-insurance notices, bank FD rate pages, Income Tax Department
-- **One central takeaway:** Build the safety net first. It makes every other investment less stressful.
-- **Data status:** A · **Re-verify:** Deposit-insurance limit; FD rates; tax · **Verified on:** ____
+    - **Who:** small business owners with storage and local contacts
+    - **Capital:** ₹5–15 lakh (judgement)
+    - **Entry:** none beyond local licences (verify)
+    - **Time:** high in season
+    - **Skills:** logistics, customer handling
+    - **Avoid:** anyone without storage space or a booking network
+- **Biggest risk:** Fewer events, damaged stock and customers paying late.
+- **Final verdict:** *Question:* Can a function-rental business repay in a few seasons?
+  - *Provisional verdict (personal judgement, confirm after research):* **Worth considering only under specific conditions**
+- **Research sources:** Supplier quotes, local licences, 3+ tent-house owner interviews
+- **One central takeaway:** Count your events per year first. The inventory is only half the cost.
+- **Data status:** C · **Re-verify:** Local licences; supplier prices; season calendar · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
 ### Day 15 – Shrimp & Aquaculture Farming ⚠
@@ -532,59 +657,59 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Subsidy split and cap; eligibility; empanelled vendors; state rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 17 – MUDRA & Women's SHG Loans
-*Tue 05 Jan · New in V4 · Small Business*
+### Day 17 – Farm-Stay / Weekend Farmhouse Rental
+*Tue 05 Jan · New in V4 · Real Estate*
 
-- **Audience:** Homemaker / women, Small business / self-employed, Farmer / rural, Student / first-job · **Capital band:** Low–Mid
-- **Hook:** A small-business loan with no collateral. So why do so many applicants get refused?
-- **Core concept:** MUDRA is a framework under which banks and lenders give small business loans. The SHG route lets women's groups save together and borrow through bank linkage. Approval depends on your plan and repayment record.
+- **Audience:** Salaried, NRI / overseas · **Capital band:** High
+- **Hook:** A farmhouse that pays on weekends. So what happens on the other five days?
+- **Core concept:** A farm-stay lives or dies on occupancy. Weekends fill; weekdays and the monsoon do not. Costs such as the caretaker, upkeep and platform fees keep running.
 - **What to cover:**
-  1. Loan categories and limits (verify)
-  2. SHG-bank linkage and state SHG credit schemes (verify what your state offers)
-  3. EMI affordability: loan vs real monthly profit
-  4. Agents and fake "scheme" lenders charging fees
-- **Financial calculation:** Illus. inputs: ₹2,00,000 loan at 12% (assumed) for 3 years = EMI ≈ ₹6,640. If the unit makes ₹15,000 a month profit, EMI takes 44%. If profit is ₹7,000, EMI takes 95% and the loan is unaffordable.
+  1. Setup: land, structure, pool, permits (verify land-use and tourism rules)
+  2. Occupancy: weekend vs weekday nights
+  3. Platform fees, caretaker, cleaning, power and water
+  4. Legal status of the land and local licences
+- **Financial calculation:** Illus. inputs: farmhouse ₹80 lakh. 8 weekend nights × ₹12,000 + 4 weekday nights × ₹5,000 = ₹1,16,000 a month. Platform fee 18% −₹20,900, caretaker −₹15,000, upkeep −₹12,000, cleaning −₹8,000 → ≈ ₹60,100 a month ≈ 9% a year. At half the occupancy (4 weekend, 2 weekday nights): ₹58,000 − ₹10,400 − ₹35,000 ≈ ₹12,600 a month ≈ 1.9% a year.
 - **Investor suitability:**
-    - **Who:** homemakers, small traders, rural youth starting a unit
-    - **Capital:** loan size ₹50,000–₹10 lakh (verify limits)
-    - **Entry:** KYC, business plan, Udyam registration where required (verify)
-    - **Time:** high
-    - **Skills:** bookkeeping, costing
-    - **Avoid:** borrowing to repay another loan, or paying an agent upfront
-- **Biggest risk:** Over-borrowing, income swings and agent fraud.
-- **Final verdict:** *Question:* Is a scheme loan the right way to start a small business?
+    - **Who:** owners of land near a city who enjoy hosting
+    - **Capital:** ₹50 lakh+ (judgement)
+    - **Entry:** approvals and licences (verify)
+    - **Time:** medium
+    - **Skills:** hospitality, pricing, reviews
+    - **Avoid:** buyers expecting full-week occupancy
+- **Biggest risk:** Low occupancy, rule changes on land use, and platform dependence.
+- **Final verdict:** *Question:* Does a farmhouse earn more than the same money in a safe asset?
   - *Provisional verdict (personal judgement, confirm after research):* **Worth considering only under specific conditions**
-- **Research sources:** MUDRA and Department of Financial Services pages, bank scheme pages, state SHG department pages
-- **One central takeaway:** Borrow only what your real profit can repay. Never pay a fee to "get" a scheme loan.
-- **Data status:** B · **Re-verify:** Loan categories and limits; state schemes; collateral rules · **Verified on:** ____
-- **⚠ Add to the Short:** a clear fraud / loss warning
+- **Research sources:** Platform listings and fee pages, local tourism and land-use rules, 3+ farm-stay host interviews
+- **One central takeaway:** Occupancy decides the return. Test it before you build.
+- **Data status:** C · **Re-verify:** Land-use and tourism rules; platform fees; occupancy by season · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 18 – AI Tools for Your Money (and Where They Fail)
-*Wed 06 Jan · New in V4 · AI & Digital Tools*
+### Day 18 – MLM Income ⚠
+*Wed 06 Jan · New in V4 · Small Business*
 
-- **Audience:** Salaried, Student / first-job, Homemaker / women, Retiree / senior · **Capital band:** Micro
-- **Hook:** AI can build your monthly budget in two minutes. So why shouldn't you trust it with your tax?
-- **Core concept:** AI is a calculator and explainer, not a licensed adviser. Use it for budgets, expense tracking and explaining terms. Check rules and numbers from official sources.
+- **Audience:** Student / first-job, Homemaker / women, Salaried · **Capital band:** Micro–Low
+- **Hook:** Join, bring 3 friends, earn lakhs. So who actually earns at the bottom of the chain?
+- **Core concept:** In recruitment-led MLM, income comes mainly from new joiners' fees and forced purchases, not from retail sales. A product-led direct-selling business and a pyramid can look the same on the first day.
 - **What to cover:**
-  1. Good uses: budgets, categorising spends, EMI comparison, explaining jargon
-  2. Failure modes: outdated rules, confident wrong answers
-  3. Privacy: what you must never paste (OTP, PAN, passwords, bank details)
-  4. Who is allowed to give investment advice (verify SEBI rules)
-- **Financial calculation:** Illus. inputs: ₹50,000 take-home with a 50/30/20 split (a rule of thumb) = ₹25,000 needs, ₹15,000 wants, ₹10,000 saving = ₹1.2 lakh a year. A 5% error in a tax estimate on ₹10 lakh taxable income is ₹50,000.
+  1. Product-led direct selling vs a pyramid or money-circulation scheme
+  2. Who earns: the upline, not the newest member
+  3. Costs: starter kit, monthly purchase targets, unsold stock
+  4. Legal check: direct-selling rules and the ban on money-circulation schemes (verify)
+- **Financial calculation:** Illus. inputs: starter kit ₹10,000 + monthly target ₹3,000 × 12 = ₹46,000 spent in year 1. Sell ₹30,000 of product at a 25% margin = ₹7,500 → net −₹38,500. To break even from recruiting at ₹6,000 per recruit (assumed) you need about 7 recruits, and each of them faces the same maths.
 - **Investor suitability:**
-    - **Who:** salaried people, students, homemakers
-    - **Capital:** ₹0
-    - **Entry:** a free or paid AI tool
-    - **Time:** low
-    - **Skills:** checking answers
-    - **Avoid:** pasting personal identifiers or acting on AI "tips" without checking
-- **Biggest risk:** Wrong or outdated answers acted on without checking, and data leakage.
-- **Final verdict:** *Question:* Can you trust AI to manage your money decisions?
-  - *Provisional verdict (personal judgement, confirm after research):* **Worth considering**
-- **Research sources:** Tool privacy policies, Income Tax Department, SEBI investor guidance
-- **One central takeaway:** Use AI to organise your money, and use official sources to confirm the rules.
-- **Data status:** A · **Re-verify:** Tool privacy terms; SEBI rules on advice · **Verified on:** ____
+    - **Who:** at most, people who genuinely like the product and can sell it retail
+    - **Capital:** ₹10,000–₹50,000 at risk in year 1
+    - **Entry:** joining fee, starter kit
+    - **Time:** high
+    - **Skills:** selling, not recruiting
+    - **Avoid:** anyone asked to recruit to earn, or to buy stock to "stay active"
+- **Biggest risk:** Unsold stock, friendships lost and legal exposure for recruiters.
+- **Final verdict:** *Question:* Do most people in MLM earn money, or lose it?
+  - *Provisional verdict (personal judgement, confirm after research):* **High risk / avoid**
+- **Research sources:** Consumer Affairs direct-selling rules, company income-disclosure statements, state police advisories
+- **One central takeaway:** If income depends on recruiting more people, the bottom of the chain pays for the top.
+- **Data status:** B · **Re-verify:** Direct-selling rules; the Act banning money-circulation schemes; a real company's income disclosure · **Verified on:** ____
+- **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
 ### Day 19 – Joint Development Agreements
@@ -998,31 +1123,31 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Commission schedule; registration rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 34 – YouTube & Content Channel as an Asset
-*Fri 22 Jan · New in V4 · Digital Business*
+### Day 34 – Sericulture (Silk Farming)
+*Fri 22 Jan · New in V4 · Agriculture & Allied*
 
-- **Audience:** Student / first-job, Homemaker / women, Salaried · **Capital band:** Micro
-- **Hook:** A channel can earn while you sleep. So why do most never earn their first ₹1,000?
-- **Core concept:** A channel is a long-term digital asset. Ad income starts only after a threshold (verify) and depends on views × RPM. Sponsorships and affiliate links can be larger than ads.
+- **Audience:** Farmer / rural · **Capital band:** Low–Mid
+- **Hook:** A silk crop every few weeks from one acre of mulberry. So where does the money get stuck?
+- **Core concept:** Sericulture combines a mulberry plantation, a rearing shed and repeated crop cycles. Income depends on cocoon price and disease control. One failed cycle removes a whole crop's revenue.
 - **What to cover:**
-  1. Monetisation rules (verify)
-  2. Income streams: ads, sponsorships, affiliates, your own products
-  3. Time and equipment cost
-  4. Platform dependence and copyright strikes
-- **Financial calculation:** Illus. inputs: 1,00,000 views a month × ₹60 RPM (assumed; verify) = ₹6,000. Tools ₹2,000 → ₹4,000 for about 40 hours of work = ₹100 an hour. At 10 lakh views: ₹60,000. Results are very uneven: most channels stay near the first case or below.
+  1. Mulberry plantation, rearing house and equipment
+  2. Cocoon yield and market price per kg (verify)
+  3. Labour, disease and temperature control
+  4. State support through the sericulture department (verify)
+- **Financial calculation:** Illus. inputs: 6 crops a year × 200 kg × ₹450 a kg (assumed; verify) = ₹5,40,000. Costs (chicks/eggs, labour, disinfectants, power, water) ≈ ₹2,60,000 → ≈ ₹2.8 lakh a year. Setup ≈ ₹4 lakh (assumed) → payback ≈ 1.5 years after the mulberry matures. One disease-hit crop loses about ₹90,000 of revenue.
 - **Investor suitability:**
-    - **Who:** students, homemakers, professionals with a niche
-    - **Capital:** ₹0–₹50,000
-    - **Entry:** channel, monetisation threshold (verify)
+    - **Who:** farmers with water and family labour
+    - **Capital:** ₹3–5 lakh (judgement; verify subsidy)
+    - **Entry:** registration with the sericulture department (verify)
     - **Time:** high
-    - **Skills:** niche knowledge, editing, consistency
-    - **Avoid:** anyone who needs income within a year, or who plans to give investment tips without the required registration (verify)
-- **Biggest risk:** No audience, platform rule or algorithm changes, and copyright or strike risk.
-- **Final verdict:** *Question:* Is a content channel an asset or a hobby with upside?
+    - **Skills:** rearing, disease control, record keeping
+    - **Avoid:** farmers without reliable water or a nearby cocoon market
+- **Biggest risk:** Disease losses, price swings and heat stress.
+- **Final verdict:** *Question:* Can silk farming give a farmer steady income compared with traditional crops?
   - *Provisional verdict (personal judgement, confirm after research):* **Worth considering only under specific conditions**
-- **Research sources:** Platform monetisation policy, creator income disclosures, 3+ creator interviews
-- **One central takeaway:** Treat a channel as a long project. Count your hours, not just your views.
-- **Data status:** C · **Re-verify:** Monetisation thresholds; RPM ranges; rules on finance content · **Verified on:** ____
+- **Research sources:** State sericulture department, Central Silk Board, cocoon-market price data, 3+ farmer interviews
+- **One central takeaway:** Disease control and a nearby market make the profit.
+- **Data status:** B · **Re-verify:** Cocoon prices; subsidy and registration rules; yield per crop · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
 ### Day 35 – Target Maturity Funds
@@ -1188,31 +1313,31 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Commission schedule, deposit norms · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 41 – Millet & Home-Food Business (FSSAI)
+### Day 41 – Kirana / Mini-Supermarket
 *Fri 29 Jan · New in V4 · Small Business*
 
-- **Audience:** Homemaker / women, Farmer / rural, Student / first-job · **Capital band:** Low
-- **Hook:** Millets are trending. So why do many home-food brands stop within a year?
-- **Core concept:** A small food unit earns from processing and packing, not from the raw ingredient. Quality consistency, shelf life and repeat customers decide survival.
+- **Audience:** Small business / self-employed, Homemaker / women · **Capital band:** Mid
+- **Hook:** A kirana makes about a 12% margin. So why does rent leave you almost nothing?
+- **Core concept:** A kirana is volume times a thin margin. Rent, staff, shrinkage and customer credit decide profit, and quick-commerce takes some of the volume.
 - **What to cover:**
-  1. Products: ready mixes, snacks, laddus, pickles
-  2. FSSAI registration or licence, depending on size (verify)
-  3. Cost per pack: ingredients, packaging, delivery
-  4. Channels: WhatsApp groups, local shops, online platforms
-- **Financial calculation:** Illus. inputs: 300 packs a month × ₹120 = ₹36,000. Ingredients 55% ₹19,800, packaging ₹3,600, marketing and delivery ₹4,000, power ₹1,500 → ₹7,100. At 600 packs: ₹72,000 − ₹39,600 − ₹7,200 − ₹6,000 − ₹2,000 = ₹17,200. Equipment ₹60,000 (assumed) pays back in about 4–8 months at 600 packs.
+  1. Investment: stock, racks, billing and licences
+  2. Margins by category
+  3. Rent, staff, wastage and credit (udhaar)
+  4. Competition from quick-commerce and supermarkets
+- **Financial calculation:** Illus. inputs: sales ₹6,00,000 a month at a 12% gross margin = ₹72,000. Costs: rent ₹20,000, staff ₹15,000, power ₹5,000, wastage 1% ₹6,000, credit losses ₹4,000 = ₹50,000 → ₹22,000 a month on ₹10 lakh invested (about 3.8 years to payback). If sales fall 20% to ₹4,80,000: margin ₹57,600 − ₹48,800 ≈ ₹8,800.
 - **Investor suitability:**
-    - **Who:** homemakers, SHG members, farmers adding value
-    - **Capital:** ₹50,000–₹2 lakh (judgement)
-    - **Entry:** FSSAI registration (verify)
+    - **Who:** owners who will run the shop themselves
+    - **Capital:** ₹8–12 lakh including stock (judgement)
+    - **Entry:** local trade licence, FSSAI, GST where applicable (verify)
     - **Time:** high
-    - **Skills:** consistent quality, selling
-    - **Avoid:** anyone stocking more than they can sell within shelf life
-- **Biggest risk:** Quality complaints, short shelf life and late payments from shops.
-- **Final verdict:** *Question:* Can a home kitchen become a steady brand?
+    - **Skills:** buying, stock control, customer handling
+    - **Avoid:** anyone planning to give heavy credit or run it with only hired staff
+- **Biggest risk:** Thin margin, credit that is never repaid, and stock that expires.
+- **Final verdict:** *Question:* Can a small kirana beat a salary after rent and credit losses?
   - *Provisional verdict (personal judgement, confirm after research):* **Worth considering only under specific conditions**
-- **Research sources:** FSSAI rules, millet mission and state schemes, packaging quotes, 3+ small-brand owner interviews
-- **One central takeaway:** Repeat customers matter more than a viral first week.
-- **Data status:** C · **Re-verify:** FSSAI thresholds; scheme support · **Verified on:** ____
+- **Research sources:** Wholesale price lists, FSSAI and local licences, 3+ kirana owner interviews
+- **One central takeaway:** Margin is thin. Footfall and credit control decide whether you earn.
+- **Data status:** C · **Re-verify:** FSSAI and GST rules; wholesale margins · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
 ### Day 42 – EV Fleet Leasing
@@ -1269,31 +1394,31 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** MCX lot size and margin; LRS and tax treatment · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 44 – NRI Deposits (NRE, NRO, FCNR)
-*Mon 01 Feb · New in V4 · NRI & Overseas Money*
+### Day 44 – Post Office Savings Schemes (SCSS, MIS, NSC, Mahila Samman)
+*Mon 01 Feb · New in V4 · Government Schemes*
 
-- **Audience:** NRI / overseas, Salaried, Retiree / senior · **Capital band:** Mid–High
-- **Hook:** Thousands of Telugu families have a son or daughter abroad. So where should the savings sit back home?
-- **Core concept:** Choose the account by purpose. NRE holds foreign earnings and is repatriable. NRO holds India-sourced income and is taxable. FCNR is a foreign-currency deposit with no exchange-rate risk on the principal.
+- **Audience:** Homemaker / women, Retiree / senior, Farmer / rural, Salaried · **Capital band:** Micro–Mid
+- **Hook:** A government scheme that pays monthly income from your local post office. So why do most families ignore it?
+- **Core concept:** Post office schemes are government-backed, fixed-rate and rule-based. The right pick depends on your goal: monthly income, five-year growth or senior-citizen safety.
 - **What to cover:**
-  1. NRE vs NRO vs FCNR in one table
-  2. Tax in India and in the country of residence (verify)
-  3. Rates vs rupee movement
-  4. Residency status changes and repatriation limits (verify)
-- **Financial calculation:** Illus. inputs: ₹10 lakh NRE FD at 7% (assumed) = ₹70,000 a year, tax-free in India (verify). If the rupee weakens 3% a year (assumed), the dollar return is about 1.07 ÷ 1.03 − 1 ≈ 3.9%. An FCNR deposit in dollars at an assumed 4.5% carries no rupee risk on the principal.
+  1. Senior Citizens Savings Scheme (SCSS), Monthly Income Scheme (MIS), National Savings Certificate (NSC)
+  2. Current rates, limits and lock-ins (verify)
+  3. Women's certificate scheme: confirm whether it is still open (verify)
+  4. Tax on interest, TDS thresholds and premature closure rules
+- **Financial calculation:** Illus. inputs (verify all rates and limits): MIS ₹9,00,000 at 7.4% = ₹66,600 a year ≈ ₹5,550 a month. SCSS ₹15,00,000 at 8.2% = ₹1,23,000 a year ≈ ₹30,750 a quarter. If inflation is 5%, the real return on MIS is only about 2.4%, and interest is taxed at your slab.
 - **Investor suitability:**
-    - **Who:** NRIs and their families in India
-    - **Capital:** ₹1 lakh+ (verify bank minimums)
-    - **Entry:** NRI KYC, passport and visa
+    - **Who:** homemakers, retirees, rural savers who want certainty
+    - **Capital:** from ₹1,000 up to the scheme limit (verify)
+    - **Entry:** post office account, KYC, nominee
     - **Time:** low
-    - **Skills:** understanding FEMA and tax residency
-    - **Avoid:** assuming "tax-free in India" means tax-free in the country where you live
-- **Biggest risk:** Rupee movement, tax in the residence country and missed status updates when you return to India.
-- **Final verdict:** *Question:* Which NRI account fits your goal?
+    - **Skills:** none
+    - **Avoid:** anyone needing liquidity or inflation-beating growth
+- **Biggest risk:** Inflation, rate resets on new deposits and penalties for early exit. Interest is taxable.
+- **Final verdict:** *Question:* Are post office schemes a good home for money you cannot afford to lose?
   - *Provisional verdict (personal judgement, confirm after research):* **Worth considering**
-- **Research sources:** RBI FEMA rules, bank NRI deposit pages, Income Tax Department, tax-treaty texts
-- **One central takeaway:** Match the account to the purpose, then check tax in both countries.
-- **Data status:** A · **Re-verify:** Rates; tax rules; repatriation limits; residency rules · **Verified on:** ____
+- **Research sources:** India Post scheme pages, Ministry of Finance quarterly rate notices, Income Tax Department
+- **One central takeaway:** Safe and simple, but check the real return after tax and inflation.
+- **Data status:** A · **Re-verify:** Rates, limits, lock-ins; whether the women's certificate is open; TDS rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
 ### Day 45 – EV Charging Station
@@ -1463,31 +1588,32 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Angel-tax status; AIF minimums · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 51 – AI-Assisted Telugu-Medium Tutoring
-*Mon 08 Feb · New in V4 · AI Side Businesses*
+### Day 51 – Franchise Offers Asking Deposit ⚠
+*Mon 08 Feb · New in V4 · Franchise & Dealership*
 
-- **Audience:** Homemaker / women, Student / first-job, Retiree / senior · **Capital band:** Micro–Low
-- **Hook:** Parents pay for tuition even in a tight month. So can AI help a one-person batch earn ₹20,000?
-- **Core concept:** Tutoring income is students × fee. AI helps with worksheets, practice questions and doubt explanations. Trust and exam results decide retention, not the tool.
+- **Audience:** Small business / self-employed, Salaried · **Capital band:** Mid
+- **Hook:** A famous brand wants a ₹5 lakh deposit for a franchise. So why can't you find that offer on its own website?
+- **Core concept:** Genuine franchisors give an official contact, a written agreement and take money only into the company account. Fake franchise and dealership offers use look-alike sites and ask for a "refundable deposit" first. Fee and royalty maths is explained on the Amul Parlour day.
 - **What to cover:**
-  1. Niches: Telugu-medium school subjects, spoken English, kids' coding
-  2. Using AI to prepare content, and checking its answers
-  3. Pricing, batch size, online vs home
-  4. Seasonality and parent trust
-- **Financial calculation:** Illus. inputs: 30 students × ₹800 = ₹24,000. Costs: tools ₹1,500, internet and promotion ₹1,500 → ₹21,000. Work: 3 batches × 1.5 hours × 26 days plus prep ≈ 143 hours ≈ ₹147 an hour. If 10 students leave after exams: 20 × ₹800 = ₹16,000 − ₹3,000 = ₹13,000.
+  1. How fake franchise and dealership offers work (tea, ice cream, cement, petrol pump)
+  2. Verify: official website, head-office call, company registration
+  3. Pay only to the company's own account; never to a personal account
+  4. What to demand: written agreement, site visit, disclosure of costs
+- **Financial calculation:** Illus. inputs: a "tea franchise" asks ₹5,00,000 "refundable deposit" + ₹75,000 "documentation" and promises ₹1.2 lakh a month profit. If fake, loss = ₹5.75 lakh. Even a genuine outlet doing ₹4 lakh sales at a 20% net margin (assumed) earns about ₹80,000, so a pitch above realistic margins is a second red flag.
 - **Investor suitability:**
-    - **Who:** homemakers, graduates, retired teachers
-    - **Capital:** ₹0–₹25,000
-    - **Entry:** none; check local rules for coaching (verify)
-    - **Time:** high
-    - **Skills:** subject knowledge, patience, communication
-    - **Avoid:** relying on AI answers without checking them
-- **Biggest risk:** Exam-season swings, wrong AI answers damaging trust, and competition from free videos.
-- **Final verdict:** *Question:* Can AI make a small tuition batch a stable income?
-  - *Provisional verdict (personal judgement, confirm after research):* **Worth considering only under specific conditions**
-- **Research sources:** Local coaching rules, tool pricing pages, 3+ tutor interviews
-- **One central takeaway:** Results and trust keep students. AI only saves your preparation time.
-- **Data status:** C · **Re-verify:** Local coaching rules; tool pricing · **Verified on:** ____
+    - **Who:** aspiring business owners who verify before paying
+    - **Capital:** ₹5–15 lakh at risk
+    - **Entry:** agreement with a verified franchisor
+    - **Time:** medium
+    - **Skills:** due diligence
+    - **Avoid:** anyone paying a deposit before verifying the company
+- **Biggest risk:** Losing the deposit, plus follow-up "processing" fees.
+- **Final verdict:** *Question:* Is a deposit-first franchise offer real, or a trap?
+  - *Provisional verdict (personal judgement, confirm after research):* **High risk / avoid**
+- **Research sources:** The brand's official franchise page, Registrar of Companies records, state police cyber advisories, franchise agreements
+- **One central takeaway:** Verify the company first. Pay only into the company's own account.
+- **Data status:** B · **Re-verify:** How to check company registration; current advisories · **Verified on:** ____
+- **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
 ### Day 52 – Warehouses & Cold Storage
@@ -1872,31 +1998,32 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** State preschool rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 66 – Buy-to-Let: A Flat for Rent
+### Day 66 – Managed Farmland Ventures ⚠
 *Tue 23 Feb · New in V4 · Real Estate*
 
-- **Audience:** Salaried, NRI / overseas, Retiree / senior · **Capital band:** High
-- **Hook:** A flat that pays rent every month. So why is the real yield closer to 2.4% than 7%?
-- **Core concept:** Residential rental yield is low. Most of the return depends on price growth. Net yield after costs (method explained on the Pre-Leased Commercial Property day) and your loan rate decide whether it pays.
+- **Audience:** Salaried, NRI / overseas · **Capital band:** Mid–High
+- **Hook:** Buy a plot, we farm it, you earn. So why can't you resell it?
+- **Core concept:** These ventures sell small farm plots with a "managed cultivation" promise. Income claims are hard to verify and the resale market is thin. It differs from buying farmland yourself (see the Agricultural Land day).
 - **What to cover:**
-  1. Gross vs net yield for a residential flat
-  2. Costs: maintenance, property tax, vacancy, repairs
-  3. Loan interest vs rent: negative carry
-  4. Tenant, rent-agreement and eviction risk
-- **Financial calculation:** Illus. inputs: flat ₹60 lakh + stamp and registration 7% (verify) ₹4.2 lakh = ₹64.2 lakh. Rent ₹18,000 a month = ₹2.16 lakh (3.4% gross). Less one month vacancy ₹18,000, maintenance and tax ₹30,000, repairs ₹12,000 → ₹1.56 lakh net ≈ 2.4%. A loan of ₹42 lakh at 8.75% (assumed) costs ₹3.68 lakh a year in interest, more than the net rent.
+  1. How the pitch works: plot + management agreement + yield promise
+  2. Legality: who may buy agricultural land, layout approvals, small-plot sales (verify state rules)
+  3. Management fee and yield claims in writing
+  4. Exit: who buys it from you
+- **Financial calculation:** Illus. inputs: ₹15 lakh plot; promise ₹3,000 a month = ₹36,000 a year (2.4%). Less management fee ₹12,000 → ₹24,000 (1.6%). If you must sell at a 20% discount to find a buyer: ₹15 lakh → ₹12 lakh, a ₹3 lakh loss, equal to about 12 years of net income.
 - **Investor suitability:**
-    - **Who:** salaried investors and NRIs with spare capital
-    - **Capital:** ₹15–25 lakh down payment (judgement)
-    - **Entry:** property purchase, rent agreement
+    - **Who:** buyers who can visit, verify title and read the legal documents
+    - **Capital:** ₹10 lakh+
+    - **Entry:** registered sale deed, approvals checked by a lawyer
     - **Time:** medium
-    - **Skills:** tenant management, costing
-    - **Avoid:** anyone relying on rent to pay the EMI
-- **Biggest risk:** Vacancy, negative carry, price stagnation and tenant disputes.
-- **Final verdict:** *Question:* Does a rented flat beat other uses of the same money?
-  - *Provisional verdict (personal judgement, confirm after research):* **Worth considering only under specific conditions**
-- **Research sources:** Registry transactions, 3+ broker quotes, rental listings, home-loan rate pages
-- **One central takeaway:** Count the net rent after costs, then compare it with your loan rate.
-- **Data status:** B · **Re-verify:** Stamp duty; property tax; home-loan rates; capital-gains rules · **Verified on:** ____
+    - **Skills:** title and approval checking
+    - **Avoid:** buyers who rely on brochures or cannot visit the land
+- **Biggest risk:** Unapproved sale, unverifiable income, thin resale and non-delivery of management.
+- **Final verdict:** *Question:* Is a managed farmland plot an investment or a sales pitch?
+  - *Provisional verdict (personal judgement, confirm after research):* **High risk / avoid**
+- **Research sources:** State land-revenue and registration departments, layout approval portals, sub-registrar records, a property lawyer
+- **One central takeaway:** If you can't see the land, verify the title and find the buyer, don't buy.
+- **Data status:** C · **Re-verify:** State rules on agricultural land purchase and small-plot sales; approval status · **Verified on:** ____
+- **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
 ### Day 67 – Student Housing & PG

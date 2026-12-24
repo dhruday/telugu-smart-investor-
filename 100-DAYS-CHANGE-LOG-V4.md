@@ -9,7 +9,7 @@
 | Remove stock-related topics | 21 stock and listed-market days removed from the 100-day series |
 | Keep them for later | All 21 saved unchanged in `SERIES-2-STOCKS-MARKETS-ROADMAP.md` as the next series |
 | Suitable for all kinds of audience, all areas | Every day tagged with audience segments and a capital band; new topics fill gaps (women, farmers, seniors, NRIs, students, micro-capital) |
-| New and latest investments, AI investments | 21 new topics: 7 non-stock AI, 14 latest or missing ideas |
+| Focus on investment or income things (revision 2) | 21 new income and investment topics: 4 AI income, 17 business, farming, property, gold and scam-vs-real ideas. Awareness-only, insurance and loan topics were dropped |
 | Already done: Dividend, Agriculture, Vending Machine, ATM Business, Bank Auction | Marked published as Days 1–5 |
 
 ## 2. Removed from the series (moved to Series 2)
@@ -53,27 +53,29 @@ No content was deleted. Each block is carried over verbatim.
 
 ## 4. Added (21 new topics)
 
+Revision 2 dropped these earlier drafts because they protect or borrow money rather than earn or invest: AI Trading Bot scam, Term & Health Insurance, Emergency Fund, MUDRA/SHG loans, AI Money Tools, AI Tutoring, Millet Home-Food, YouTube Channel, NRI Deposits and Buy-to-Let. Mobile Tower Leasing (V3 Day 14) moved up to Day 6.
+
 | V4 day | Date | Topic | Segments | Capital band | Data status |
 |---:|---|---|---|---|---|
-| 6 | Fri 25 Dec | AI Trading Bots & "AI Guaranteed Returns" ⚠ | Student / first-job, Homemaker / women, Salaried, Retiree / senior | Micro–High | A |
-| 7 | Sat 26 Dec | Post Office Savings Schemes (SCSS, MIS, NSC, Mahila Samman) | Homemaker / women, Retiree / senior, Farmer / rural, Salaried | Micro–Mid | A |
-| 8 | Sun 27 Dec | Chit Funds: Registered vs Risky ⚠ | Homemaker / women, Small business / self-employed, Farmer / rural, Salaried | Low–Mid | B |
-| 10 | Tue 29 Dec | Term & Health Insurance First | Salaried, Small business / self-employed, Homemaker / women, Farmer / rural | Low | B |
-| 11 | Wed 30 Dec | AI Reels & Video for Local Shops | Student / first-job, Homemaker / women, Small business / self-employed | Micro–Low | C |
-| 12 | Thu 31 Dec | Poultry Farming (Broiler & Layer) | Farmer / rural, Homemaker / women, Student / first-job | Mid | B |
-| 14 | Sat 02 Jan | Emergency Fund & the FD Ladder | Salaried, Homemaker / women, Student / first-job, Retiree / senior, Small business / self-employed | Micro–Mid | A |
+| 7 | Sat 26 Dec | Task / Review-Job Apps ⚠ | Student / first-job, Homemaker / women | Micro | B |
+| 8 | Sun 27 Dec | Cab Ownership (Uber/Ola Attach) | Salaried, Small business / self-employed | Mid | C |
+| 9 | Mon 28 Dec | Chit Funds: Registered vs Risky ⚠ | Homemaker / women, Small business / self-employed, Farmer / rural, Salaried | Low–Mid | B |
+| 10 | Tue 29 Dec | Jewellers' Gold Savings Schemes ⚠ | Homemaker / women, Salaried | Micro–Low | B |
+| 11 | Wed 30 Dec | Poultry Farming (Broiler & Layer) | Farmer / rural, Homemaker / women, Student / first-job | Mid | B |
+| 12 | Thu 31 Dec | AI Reels & Video for Local Shops | Student / first-job, Homemaker / women, Small business / self-employed | Micro–Low | C |
+| 14 | Sat 02 Jan | Tent House & Function Equipment Rental | Small business / self-employed, Farmer / rural | Mid | C |
 | 16 | Mon 04 Jan | PM-KUSUM Solar Pumps for Farmers | Farmer / rural | Low–Mid | B |
-| 17 | Tue 05 Jan | MUDRA & Women's SHG Loans | Homemaker / women, Small business / self-employed, Farmer / rural, Student / first-job | Low–Mid | B |
-| 18 | Wed 06 Jan | AI Tools for Your Money (and Where They Fail) | Salaried, Student / first-job, Homemaker / women, Retiree / senior | Micro | A |
+| 17 | Tue 05 Jan | Farm-Stay / Weekend Farmhouse Rental | Salaried, NRI / overseas | High | C |
+| 18 | Wed 06 Jan | MLM Income ⚠ | Student / first-job, Homemaker / women, Salaried | Micro–Low | B |
 | 23 | Mon 11 Jan | Sovereign Gold Bonds & Smarter Ways to Hold Gold | Retiree / senior, Salaried, Homemaker / women | Low–Mid | A |
 | 26 | Thu 14 Jan | AI Voice & Telugu Dubbing Service | Student / first-job, Homemaker / women, Small business / self-employed | Micro–Low | C |
 | 31 | Tue 19 Jan | Oil Palm Farming | Farmer / rural | Mid–High | B |
-| 34 | Fri 22 Jan | YouTube & Content Channel as an Asset | Student / first-job, Homemaker / women, Salaried | Micro | C |
+| 34 | Fri 22 Jan | Sericulture (Silk Farming) | Farmer / rural | Low–Mid | B |
 | 36 | Sun 24 Jan | Approved Open Plots (HMDA/DTCP Layouts) | Salaried, NRI / overseas, Small business / self-employed | Mid–High | B |
-| 41 | Fri 29 Jan | Millet & Home-Food Business (FSSAI) | Homemaker / women, Farmer / rural, Student / first-job | Low | C |
-| 44 | Mon 01 Feb | NRI Deposits (NRE, NRO, FCNR) | NRI / overseas, Salaried, Retiree / senior | Mid–High | A |
-| 51 | Mon 08 Feb | AI-Assisted Telugu-Medium Tutoring | Homemaker / women, Student / first-job, Retiree / senior | Micro–Low | C |
-| 66 | Tue 23 Feb | Buy-to-Let: A Flat for Rent | Salaried, NRI / overseas, Retiree / senior | High | B |
+| 41 | Fri 29 Jan | Kirana / Mini-Supermarket | Small business / self-employed, Homemaker / women | Mid | C |
+| 44 | Mon 01 Feb | Post Office Savings Schemes (SCSS, MIS, NSC, Mahila Samman) | Homemaker / women, Retiree / senior, Farmer / rural, Salaried | Micro–Mid | A |
+| 51 | Mon 08 Feb | Franchise Offers Asking Deposit ⚠ | Small business / self-employed, Salaried | Mid | B |
+| 66 | Tue 23 Feb | Managed Farmland Ventures ⚠ | Salaried, NRI / overseas | Mid–High | C |
 | 75 | Thu 04 Mar | AI Startup Funding: Syndicates & Crowdfunding Reality | Salaried, Small business / self-employed, NRI / overseas | High | C |
 | 86 | Mon 15 Mar | GPU & Compute Rental | Salaried, Small business / self-employed | High | C |
 
@@ -101,7 +103,7 @@ Full mapping of every V3 day:
 | 11 | US Stocks via the LRS Route | Series 2, S2 Day 12 |
 | 12 | Joint Development Agreements | V4 Day 19 |
 | 13 | Share Buybacks | Series 2, S2 Day 2 |
-| 14 | Mobile Tower Leasing | V4 Day 9 |
+| 14 | Mobile Tower Leasing | V4 Day 6 |
 | 15 | National Pension System | V4 Day 21 |
 | 16 | AI Infrastructure Boom | Series 2, S2 Day 16 |
 | 17 | Rooftop & Land Solar | V4 Day 24 |
@@ -192,7 +194,7 @@ Full mapping of every V3 day:
 ## 6. Concept ownership changes
 
 - Valuation (price = earnings × multiple) and operating leverage in miners moved to Series 2 with their owner days.
-- New owners: **Unrealistic-return compounding test** (Day 6) and **Digital gold custody and spread** now has a reference from the Sovereign Gold Bonds day.
+- Advance-fee and fake-offer warning (owner: ATM Business, Day 4) is now referenced by Mobile Tower, Task Apps, Chit Funds, Franchise Deposit, Managed Farmland and Plantation Land. New rows: Digital gold custody and spread (Sovereign Gold Bonds references it) and Agricultural land rules and title risk (Managed Farmland references Day 2).
 - Reference days were renumbered. Owners always air before the days that reference them (checked in the quality audit).
 
 ## 7. Borderline decisions (please confirm)
@@ -212,6 +214,6 @@ Full mapping of every V3 day:
 - **No live rule, rate or tax figure was verified.** Every rule-sensitive item is marked "(verify)" and listed under "Re-verify" for that day.
 - **Illustrative maths:** the worked examples, including the 21 new ones, use round numbers to show the method.
 - **Provisional verdicts:** judgement based on the illustrative maths; confirm after research.
-- Some new topics depend on scheme status that may have changed (Sovereign Gold Bonds, PM-KUSUM, the women's savings certificate, SEBI rules on startup funding). Check these first.
+- Some new topics depend on scheme status that may have changed (Sovereign Gold Bonds, PM-KUSUM, the women's savings certificate, SEBI rules on startup funding, direct-selling and chit-fund rules). Check these first.
 - Finance content on a public channel may need care around investment-advice rules (verify). Keep a clear "not advice" line.
 

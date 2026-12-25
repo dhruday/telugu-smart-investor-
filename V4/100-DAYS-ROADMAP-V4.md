@@ -1,17 +1,246 @@
-# 100 Days of Investments: Roadmap V4 (Day 1 → Day 100)
+# <a id="top"></a>100 Days of Investments: Roadmap V4 (Day 1 → Day 100)
 
 **Prepared:** 24 Dec 2026 · **Based on:** V3 (kept unchanged in `100-DAYS-ROADMAP-V3.md`) · **Posting assumption:** one Short per day, Day 6 = Fri 25 Dec 2026, Day 100 = Mon 29 Mar 2027
 **Published (Days 1–5):** Dividend Stocks, Agricultural Land, Vending Machine, ATM Business, Bank Auction Properties (kept as retro-audit entries)
 **What changed from V3:** no stock or listed-market topics (they now live in `SERIES-2-STOCKS-MARKETS-ROADMAP.md` for the next series), 21 new income and investment topics (4 AI income, 17 business, farming, property, gold and scam-vs-real topics), Mobile Tower Leasing moved to Day 6, every day tagged by audience segment and capital band. See `100-DAYS-CHANGE-LOG-V4.md`.
 
-## Read this first: what the numbers are, and are not
+## <a id="index"></a>📑 Index
+
+**Jump to:** [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
+**Companion docs:** [Change log](100-DAYS-CHANGE-LOG-V4.md) · [Data gaps](100-DAYS-DATA-GAPS-V4.md) · [Quality audit](100-DAYS-QUALITY-AUDIT-V4.md)
+
+**Before you script:** [Read this first](#read-this-first) · [Audience tags](#audience-tags) · [Topic index (by theme)](#topic-index) · [Short structure](#short-structure) · [Verdict categories](#verdict-categories) · [Concept ownership](#concept-ownership)
+
+**All days (click a title):**
+
+| Days 1–50 | Days 51–100 |
+|---|---|
+| [1. Dividend Stocks](#day-1) | [51. Franchise Offers Asking Deposit ⚠](#day-51) |
+| [2. Agricultural Land](#day-2) | [52. Warehouses & Cold Storage](#day-52) |
+| [3. Vending Machine Business](#day-3) | [53. Laundromat](#day-53) |
+| [4. ATM Business ⚠](#day-4) | [54. Billboards & Outdoor Advertising](#day-54) |
+| [5. Bank Auction Properties ⚠](#day-5) | [55. Micro-SaaS](#day-55) |
+| [6. Mobile Tower Leasing ⚠](#day-6) | [56. Diagnostic Centre Franchise](#day-56) |
+| [7. Task / Review-Job Apps ⚠](#day-7) | [57. Peer-to-Peer Lending ⚠](#day-57) |
+| [8. Cab Ownership (Uber/Ola Attach)](#day-8) | [58. Plantation Land (Teak, Sandalwood, Bamboo) ⚠](#day-58) |
+| [9. Chit Funds: Registered vs Risky ⚠](#day-9) | [59. Ethereum ⚠](#day-59) |
+| [10. Jewellers' Gold Savings Schemes ⚠](#day-10) | [60. Invoice Discounting (TReDS) ⚠](#day-60) |
+| [11. Poultry Farming (Broiler & Layer)](#day-11) | [61. ONDC & E-commerce Selling](#day-61) |
+| [12. AI Reels & Video for Local Shops](#day-12) | [62. Packaged Drinking Water Plant](#day-62) |
+| [13. Silver](#day-13) | [63. Dragon Fruit & Exotic Fruit Farming](#day-63) |
+| [14. Tent House & Function Equipment Rental](#day-14) | [64. Construction Equipment Rental](#day-64) |
+| [15. Shrimp & Aquaculture Farming ⚠](#day-15) | [65. Preschool Franchise](#day-65) |
+| [16. PM-KUSUM Solar Pumps for Farmers](#day-16) | [66. Managed Farmland Ventures ⚠](#day-66) |
+| [17. Farm-Stay / Weekend Farmhouse Rental](#day-17) | [67. Student Housing & PG](#day-67) |
+| [18. MLM Income ⚠](#day-18) | [68. NCDs & Corporate FDs](#day-68) |
+| [19. Joint Development Agreements](#day-19) | [69. Digital Products & Templates](#day-69) |
+| [20. Dairy Farming](#day-20) | [70. Venture Capital Funds](#day-70) |
+| [21. National Pension System](#day-21) | [71. Crude Oil & Natural Gas](#day-71) |
+| [22. Digital Gold ⚠](#day-22) | [72. Cloud Kitchen](#day-72) |
+| [23. Sovereign Gold Bonds & Smarter Ways to Hold Gold](#day-23) | [73. Jan Aushadhi Kendra](#day-73) |
+| [24. Rooftop & Land Solar](#day-24) | [74. Rare Coins & Notes](#day-74) |
+| [25. Public Provident Fund](#day-25) | [75. AI Startup Funding: Syndicates & Crowdfunding Reality](#day-75) |
+| [26. AI Voice & Telugu Dubbing Service](#day-26) | [76. Agri-Drone Spraying Services](#day-76) |
+| [27. RBI Retail Direct Government Securities](#day-27) | [77. Domain Name Investing](#day-77) |
+| [28. Amul Parlour Franchise](#day-28) | [78. Annuity Plans](#day-78) |
+| [29. Goat Farming](#day-29) | [79. QSR Franchise (Quick-Service Restaurant)](#day-79) |
+| [30. EPF vs VPF](#day-30) | [80. State Development Loans (SDLs)](#day-80) |
+| [31. Oil Palm Farming](#day-31) | [81. Print-on-Demand](#day-81) |
+| [32. Pre-Leased Commercial Property](#day-32) | [82. Vintage Watches](#day-82) |
+| [33. Common Service Centre (CSC)](#day-33) | [83. Self-Storage Units](#day-83) |
+| [34. Sericulture (Silk Farming)](#day-34) | [84. AIFs (Private Equity & Real-Asset Funds)](#day-84) |
+| [35. Target Maturity Funds](#day-35) | [85. AI Automation Agency](#day-85) |
+| [36. Approved Open Plots (HMDA/DTCP Layouts)](#day-36) | [86. GPU & Compute Rental](#day-86) |
+| [37. Beekeeping](#day-37) | [87. LPG Distributorship](#day-87) |
+| [38. ULIP](#day-38) | [88. Commodity Futures on MCX ⚠](#day-88) |
+| [39. Bitcoin ⚠](#day-39) | [89. Perpetual Bonds (AT1) ⚠](#day-89) |
+| [40. Banking Correspondent (BC) Agent](#day-40) | [90. Art Investment](#day-90) |
+| [41. Kirana / Mini-Supermarket](#day-41) | [91. Revenue-Based Financing](#day-91) |
+| [42. EV Fleet Leasing](#day-42) | [92. Carbon Credits ⚠](#day-92) |
+| [43. Copper](#day-43) | [93. Overseas Property (Dubai & Others) ⚠](#day-93) |
+| [44. Post Office Savings Schemes (SCSS, MIS, NSC, Mahila Samman)](#day-44) | [94. Classic & Vintage Cars](#day-94) |
+| [45. EV Charging Station](#day-45) | [95. Fitness Studio](#day-95) |
+| [46. Tax-Free Bonds](#day-46) | [96. Micro-Investing (Start with ₹100)](#day-96) |
+| [47. Buying & Flipping Websites](#day-47) | [97. Sukanya Samriddhi Yojana](#day-97) |
+| [48. Mushroom Farming](#day-48) | [98. Liquid Funds](#day-98) |
+| [49. Petrol Pump Dealership](#day-49) | [99. Sweep-In Fixed Deposits](#day-99) |
+| [50. Angel Investing](#day-50) | [100. Treasury Bills](#day-100) |
+
+Legend: ⚠ = add a fraud / loss warning to the Short · Who codes (STU, HOM, FAR, SAL, BIZ, SEN, NRI) as in *Audience tags* · Data status A/B/C as in *Read this first* · Verdicts are provisional personal judgement.
+
+<details>
+<summary><b>PUBLISHED (Days 1–5)</b> · 5 topics</summary>
+
+[Go to section](#published)
+
+| Day | Date | Topic | ⚠ | Theme | Who | Capital | Data | Provisional verdict |
+|---:|---|---|:-:|---|---|---|:-:|---|
+| 1 | Published | [Dividend Stocks](#day-1) |  | Published stock topic | SAL,SEN | Low–Mid | A | Worth considering only under specific conditions |
+| 2 | Published | [Agricultural Land](#day-2) |  | Property & Land | FAR,SAL | High | B | Worth considering only under specific conditions |
+| 3 | Published | [Vending Machine Business](#day-3) |  | Business & Franchise | STU,BIZ | Mid | C | Worth considering only under specific conditions |
+| 4 | Published | [ATM Business](#day-4) | ⚠ | Assets You Rent Out | BIZ | Mid | B | High risk / avoid |
+| 5 | Published | [Bank Auction Properties](#day-5) | ⚠ | Property & Land | SAL,BIZ | High | B | Suitable only for experienced investors |
+
+</details>
+
+<details>
+<summary><b>PHASE 1: Hook & Trust (Days 6–19)</b> · 14 topics</summary>
+
+[Go to section](#phase-1)
+
+| Day | Date | Topic | ⚠ | Theme | Who | Capital | Data | Provisional verdict |
+|---:|---|---|:-:|---|---|---|:-:|---|
+| 6 | Fri 25 Dec | [Mobile Tower Leasing](#day-6) | ⚠ | Assets You Rent Out | SAL,FAR | Mid | B | High risk / avoid |
+| 7 | Sat 26 Dec | [Task / Review-Job Apps](#day-7) | ⚠ | Digital & AI Income | STU,HOM | Micro | B | High risk / avoid |
+| 8 | Sun 27 Dec | [Cab Ownership (Uber/Ola Attach)](#day-8) |  | Assets You Rent Out | SAL,BIZ | Mid | C | Not attractive at current economics |
+| 9 | Mon 28 Dec | [Chit Funds: Registered vs Risky](#day-9) | ⚠ | Savings, Bonds & Govt Schemes | HOM,BIZ,FAR,SAL | Low–Mid | B | Worth considering only under specific conditions |
+| 10 | Tue 29 Dec | [Jewellers' Gold Savings Schemes](#day-10) | ⚠ | Gold, Metals & Commodities | HOM,SAL | Micro–Low | B | Worth considering only under specific conditions |
+| 11 | Wed 30 Dec | [Poultry Farming (Broiler & Layer)](#day-11) |  | Farming & Allied | FAR,HOM,STU | Mid | B | Worth considering only under specific conditions |
+| 12 | Thu 31 Dec | [AI Reels & Video for Local Shops](#day-12) |  | Digital & AI Income | STU,HOM,BIZ | Micro–Low | C | Worth considering only under specific conditions |
+| 13 | Fri 01 Jan | [Silver](#day-13) |  | Gold, Metals & Commodities | SAL,HOM | Low | A | Worth considering only under specific conditions |
+| 14 | Sat 02 Jan | [Tent House & Function Equipment Rental](#day-14) |  | Assets You Rent Out | BIZ,FAR | Mid | C | Worth considering only under specific conditions |
+| 15 | Sun 03 Jan | [Shrimp & Aquaculture Farming](#day-15) | ⚠ | Farming & Allied | FAR | High | B | Suitable only for experienced investors |
+| 16 | Mon 04 Jan | [PM-KUSUM Solar Pumps for Farmers](#day-16) |  | Farming & Allied | FAR | Low–Mid | B | Worth considering |
+| 17 | Tue 05 Jan | [Farm-Stay / Weekend Farmhouse Rental](#day-17) |  | Assets You Rent Out | SAL,NRI | High | C | Worth considering only under specific conditions |
+| 18 | Wed 06 Jan | [MLM Income](#day-18) | ⚠ | Business & Franchise | STU,HOM,SAL | Micro–Low | B | High risk / avoid |
+| 19 | Thu 07 Jan | [Joint Development Agreements](#day-19) |  | Property & Land | FAR,SAL | High | B | Worth considering only under specific conditions |
+
+</details>
+
+<details>
+<summary><b>PHASE 2: Core Builder (Days 20–47)</b> · 28 topics</summary>
+
+[Go to section](#phase-2)
+
+| Day | Date | Topic | ⚠ | Theme | Who | Capital | Data | Provisional verdict |
+|---:|---|---|:-:|---|---|---|:-:|---|
+| 20 | Fri 08 Jan | [Dairy Farming](#day-20) |  | Farming & Allied | FAR,HOM | Mid | B | Worth considering only under specific conditions |
+| 21 | Sat 09 Jan | [National Pension System](#day-21) |  | Retirement & Insurance | SAL,BIZ | Micro–Low | A | Worth considering |
+| 22 | Sun 10 Jan | [Digital Gold](#day-22) | ⚠ | Gold, Metals & Commodities | STU,HOM,SAL | Micro | B | Worth considering only under specific conditions |
+| 23 | Mon 11 Jan | [Sovereign Gold Bonds & Smarter Ways to Hold Gold](#day-23) |  | Gold, Metals & Commodities | SEN,SAL,HOM | Low–Mid | A | Worth considering only under specific conditions |
+| 24 | Tue 12 Jan | [Rooftop & Land Solar](#day-24) |  | Assets You Rent Out | SAL,BIZ,FAR | Mid | A | Worth considering |
+| 25 | Wed 13 Jan | [Public Provident Fund](#day-25) |  | Retirement & Insurance | SAL,HOM,STU | Micro–Low | A | Worth considering |
+| 26 | Thu 14 Jan | [AI Voice & Telugu Dubbing Service](#day-26) |  | Digital & AI Income | STU,HOM,BIZ | Micro–Low | C | Worth considering only under specific conditions |
+| 27 | Fri 15 Jan | [RBI Retail Direct Government Securities](#day-27) |  | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid | A | Worth considering |
+| 28 | Sat 16 Jan | [Amul Parlour Franchise](#day-28) |  | Business & Franchise | BIZ | Mid | B | Worth considering only under specific conditions |
+| 29 | Sun 17 Jan | [Goat Farming](#day-29) |  | Farming & Allied | FAR,HOM | Low–Mid | B | Worth considering only under specific conditions |
+| 30 | Mon 18 Jan | [EPF vs VPF](#day-30) |  | Retirement & Insurance | SAL | Low–Mid | A | Worth considering only under specific conditions |
+| 31 | Tue 19 Jan | [Oil Palm Farming](#day-31) |  | Farming & Allied | FAR | Mid–High | B | Worth considering only under specific conditions |
+| 32 | Wed 20 Jan | [Pre-Leased Commercial Property](#day-32) |  | Property & Land | SAL,NRI,SEN | High | B | Worth considering only under specific conditions |
+| 33 | Thu 21 Jan | [Common Service Centre (CSC)](#day-33) |  | Business & Franchise | STU,BIZ,FAR | Low | C | Not attractive at current economics |
+| 34 | Fri 22 Jan | [Sericulture (Silk Farming)](#day-34) |  | Farming & Allied | FAR | Low–Mid | B | Worth considering only under specific conditions |
+| 35 | Sat 23 Jan | [Target Maturity Funds](#day-35) |  | Savings, Bonds & Govt Schemes | SAL,SEN | Low–Mid | A | Worth considering |
+| 36 | Sun 24 Jan | [Approved Open Plots (HMDA/DTCP Layouts)](#day-36) |  | Property & Land | SAL,NRI,BIZ | Mid–High | B | Worth considering only under specific conditions |
+| 37 | Mon 25 Jan | [Beekeeping](#day-37) |  | Farming & Allied | FAR,HOM | Low | B | Worth considering only under specific conditions |
+| 38 | Tue 26 Jan | [ULIP](#day-38) |  | Retirement & Insurance | SAL | Low–Mid | A | Worth considering only under specific conditions |
+| 39 | Wed 27 Jan | [Bitcoin](#day-39) | ⚠ | Private Markets, Lending & Crypto | STU,SAL | Micro–Low | A | Suitable only for experienced investors |
+| 40 | Thu 28 Jan | [Banking Correspondent (BC) Agent](#day-40) |  | Business & Franchise | BIZ,STU | Low | C | Not attractive at current economics |
+| 41 | Fri 29 Jan | [Kirana / Mini-Supermarket](#day-41) |  | Business & Franchise | BIZ,HOM | Mid | C | Worth considering only under specific conditions |
+| 42 | Sat 30 Jan | [EV Fleet Leasing](#day-42) |  | Assets You Rent Out | BIZ,SAL | Mid | C | Suitable only for experienced investors |
+| 43 | Sun 31 Jan | [Copper](#day-43) |  | Gold, Metals & Commodities | SAL,BIZ | Low–Mid | B | Suitable only for experienced investors |
+| 44 | Mon 01 Feb | [Post Office Savings Schemes (SCSS, MIS, NSC, Mahila Samman)](#day-44) |  | Savings, Bonds & Govt Schemes | HOM,SEN,FAR,SAL | Micro–Mid | A | Worth considering |
+| 45 | Tue 02 Feb | [EV Charging Station](#day-45) |  | Business & Franchise | BIZ | High | C | Worth considering only under specific conditions |
+| 46 | Wed 03 Feb | [Tax-Free Bonds](#day-46) |  | Savings, Bonds & Govt Schemes | SEN,SAL | Mid | A | Worth considering only under specific conditions |
+| 47 | Thu 04 Feb | [Buying & Flipping Websites](#day-47) |  | Digital & AI Income | STU,BIZ | Low–Mid | C | Suitable only for experienced investors |
+
+</details>
+
+<details>
+<summary><b>PHASE 3: Depth & Variety (Days 48–75)</b> · 28 topics</summary>
+
+[Go to section](#phase-3)
+
+| Day | Date | Topic | ⚠ | Theme | Who | Capital | Data | Provisional verdict |
+|---:|---|---|:-:|---|---|---|:-:|---|
+| 48 | Fri 05 Feb | [Mushroom Farming](#day-48) |  | Farming & Allied | FAR,HOM | Low | B | Worth considering only under specific conditions |
+| 49 | Sat 06 Feb | [Petrol Pump Dealership](#day-49) |  | Business & Franchise | BIZ | High | B | Worth considering only under specific conditions |
+| 50 | Sun 07 Feb | [Angel Investing](#day-50) |  | Private Markets, Lending & Crypto | SAL,BIZ | High | B | Suitable only for experienced investors |
+| 51 | Mon 08 Feb | [Franchise Offers Asking Deposit](#day-51) | ⚠ | Business & Franchise | BIZ,SAL | Mid | B | High risk / avoid |
+| 52 | Tue 09 Feb | [Warehouses & Cold Storage](#day-52) |  | Property & Land | BIZ,FAR | High | C | Suitable only for experienced investors |
+| 53 | Wed 10 Feb | [Laundromat](#day-53) |  | Business & Franchise | BIZ | Mid | C | Not attractive at current economics |
+| 54 | Thu 11 Feb | [Billboards & Outdoor Advertising](#day-54) |  | Assets You Rent Out | BIZ | Mid | C | Suitable only for experienced investors |
+| 55 | Fri 12 Feb | [Micro-SaaS](#day-55) |  | Digital & AI Income | STU,SAL | Low | C | Suitable only for experienced investors |
+| 56 | Sat 13 Feb | [Diagnostic Centre Franchise](#day-56) |  | Business & Franchise | BIZ | Mid–High | C | Worth considering only under specific conditions |
+| 57 | Sun 14 Feb | [Peer-to-Peer Lending](#day-57) | ⚠ | Private Markets, Lending & Crypto | SAL | Low | B | High risk / avoid |
+| 58 | Mon 15 Feb | [Plantation Land (Teak, Sandalwood, Bamboo)](#day-58) | ⚠ | Property & Land | FAR,SAL | Mid | C | Worth considering only under specific conditions |
+| 59 | Tue 16 Feb | [Ethereum](#day-59) | ⚠ | Private Markets, Lending & Crypto | STU,SAL | Micro–Low | A | Suitable only for experienced investors |
+| 60 | Wed 17 Feb | [Invoice Discounting (TReDS)](#day-60) | ⚠ | Savings, Bonds & Govt Schemes | SAL,BIZ | Mid | B | Suitable only for experienced investors |
+| 61 | Thu 18 Feb | [ONDC & E-commerce Selling](#day-61) |  | Digital & AI Income | HOM,BIZ,STU | Low | C | Worth considering only under specific conditions |
+| 62 | Fri 19 Feb | [Packaged Drinking Water Plant](#day-62) |  | Business & Franchise | BIZ,FAR | Mid | C | Worth considering only under specific conditions |
+| 63 | Sat 20 Feb | [Dragon Fruit & Exotic Fruit Farming](#day-63) |  | Farming & Allied | FAR | Mid | B | Worth considering only under specific conditions |
+| 64 | Sun 21 Feb | [Construction Equipment Rental](#day-64) |  | Assets You Rent Out | BIZ,FAR | High | C | Suitable only for experienced investors |
+| 65 | Mon 22 Feb | [Preschool Franchise](#day-65) |  | Business & Franchise | HOM,BIZ | Mid | C | Worth considering only under specific conditions |
+| 66 | Tue 23 Feb | [Managed Farmland Ventures](#day-66) | ⚠ | Property & Land | SAL,NRI | Mid–High | C | High risk / avoid |
+| 67 | Wed 24 Feb | [Student Housing & PG](#day-67) |  | Property & Land | BIZ,SAL | High | C | Worth considering only under specific conditions |
+| 68 | Thu 25 Feb | [NCDs & Corporate FDs](#day-68) |  | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid | A | Worth considering only under specific conditions |
+| 69 | Fri 26 Feb | [Digital Products & Templates](#day-69) |  | Digital & AI Income | STU,HOM | Micro | C | Worth considering only under specific conditions |
+| 70 | Sat 27 Feb | [Venture Capital Funds](#day-70) |  | Private Markets, Lending & Crypto | SAL,BIZ | High | B | Suitable only for experienced investors |
+| 71 | Sun 28 Feb | [Crude Oil & Natural Gas](#day-71) |  | Gold, Metals & Commodities | SAL,BIZ | Low–Mid | B | Suitable only for experienced investors |
+| 72 | Mon 01 Mar | [Cloud Kitchen](#day-72) |  | Business & Franchise | BIZ,STU | Mid | C | Worth considering only under specific conditions |
+| 73 | Tue 02 Mar | [Jan Aushadhi Kendra](#day-73) |  | Business & Franchise | BIZ | Mid | B | Worth considering only under specific conditions |
+| 74 | Wed 03 Mar | [Rare Coins & Notes](#day-74) |  | Collectibles | SEN,SAL | Low–Mid | C | Not attractive at current economics |
+| 75 | Thu 04 Mar | [AI Startup Funding: Syndicates & Crowdfunding Reality](#day-75) |  | Private Markets, Lending & Crypto | SAL,BIZ,NRI | High | C | Suitable only for experienced investors |
+
+</details>
+
+<details>
+<summary><b>PHASE 4: Advanced & Niche (Days 76–95)</b> · 20 topics</summary>
+
+[Go to section](#phase-4)
+
+| Day | Date | Topic | ⚠ | Theme | Who | Capital | Data | Provisional verdict |
+|---:|---|---|:-:|---|---|---|:-:|---|
+| 76 | Fri 05 Mar | [Agri-Drone Spraying Services](#day-76) |  | Farming & Allied | FAR,STU | Mid | C | Worth considering only under specific conditions |
+| 77 | Sat 06 Mar | [Domain Name Investing](#day-77) |  | Digital & AI Income | STU,BIZ | Micro–Low | C | Not attractive at current economics |
+| 78 | Sun 07 Mar | [Annuity Plans](#day-78) |  | Retirement & Insurance | SEN | Mid–High | A | Worth considering only under specific conditions |
+| 79 | Mon 08 Mar | [QSR Franchise (Quick-Service Restaurant)](#day-79) |  | Business & Franchise | BIZ | High | C | Worth considering only under specific conditions |
+| 80 | Tue 09 Mar | [State Development Loans (SDLs)](#day-80) |  | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid | A | Worth considering only under specific conditions |
+| 81 | Wed 10 Mar | [Print-on-Demand](#day-81) |  | Digital & AI Income | STU,HOM | Micro | C | Not attractive at current economics |
+| 82 | Thu 11 Mar | [Vintage Watches](#day-82) |  | Collectibles | SAL,NRI | High | C | Suitable only for experienced investors |
+| 83 | Fri 12 Mar | [Self-Storage Units](#day-83) |  | Assets You Rent Out | BIZ | Mid–High | C | Suitable only for experienced investors |
+| 84 | Sat 13 Mar | [AIFs (Private Equity & Real-Asset Funds)](#day-84) |  | Private Markets, Lending & Crypto | SAL,BIZ,NRI | High | A | Worth considering only under specific conditions |
+| 85 | Sun 14 Mar | [AI Automation Agency](#day-85) |  | Digital & AI Income | STU,SAL | Micro–Low | C | Worth considering only under specific conditions |
+| 86 | Mon 15 Mar | [GPU & Compute Rental](#day-86) |  | Assets You Rent Out | SAL,BIZ | High | C | Suitable only for experienced investors |
+| 87 | Tue 16 Mar | [LPG Distributorship](#day-87) |  | Business & Franchise | BIZ | High | B | Worth considering only under specific conditions |
+| 88 | Wed 17 Mar | [Commodity Futures on MCX](#day-88) | ⚠ | Gold, Metals & Commodities | SAL | Low–Mid | A | High risk / avoid |
+| 89 | Thu 18 Mar | [Perpetual Bonds (AT1)](#day-89) | ⚠ | Savings, Bonds & Govt Schemes | SEN,SAL | High | A | High risk / avoid |
+| 90 | Fri 19 Mar | [Art Investment](#day-90) |  | Collectibles | NRI,SAL | Mid–High | C | Suitable only for experienced investors |
+| 91 | Sat 20 Mar | [Revenue-Based Financing](#day-91) |  | Private Markets, Lending & Crypto | BIZ,SAL | Mid | C | Suitable only for experienced investors |
+| 92 | Sun 21 Mar | [Carbon Credits](#day-92) | ⚠ | Private Markets, Lending & Crypto | BIZ,SAL | Mid | C | High risk / avoid |
+| 93 | Mon 22 Mar | [Overseas Property (Dubai & Others)](#day-93) | ⚠ | Property & Land | NRI,SAL | High | B | Suitable only for experienced investors |
+| 94 | Tue 23 Mar | [Classic & Vintage Cars](#day-94) |  | Collectibles | SAL,NRI | High | C | Not attractive at current economics |
+| 95 | Wed 24 Mar | [Fitness Studio](#day-95) |  | Business & Franchise | BIZ,STU | Mid | C | Worth considering only under specific conditions |
+
+</details>
+
+<details>
+<summary><b>PHASE 5: Finale (Days 96–100)</b> · 5 topics</summary>
+
+[Go to section](#phase-5)
+
+| Day | Date | Topic | ⚠ | Theme | Who | Capital | Data | Provisional verdict |
+|---:|---|---|:-:|---|---|---|:-:|---|
+| 96 | Thu 25 Mar | [Micro-Investing (Start with ₹100)](#day-96) |  | Savings, Bonds & Govt Schemes | STU,HOM | Micro | A | Worth considering |
+| 97 | Fri 26 Mar | [Sukanya Samriddhi Yojana](#day-97) |  | Savings, Bonds & Govt Schemes | HOM,SAL,FAR | Micro–Low | A | Worth considering |
+| 98 | Sat 27 Mar | [Liquid Funds](#day-98) |  | Savings, Bonds & Govt Schemes | SAL,BIZ,SEN | Low–Mid | A | Worth considering |
+| 99 | Sun 28 Mar | [Sweep-In Fixed Deposits](#day-99) |  | Savings, Bonds & Govt Schemes | SAL,SEN | Low–Mid | A | Worth considering |
+| 100 | Mon 29 Mar | [Treasury Bills](#day-100) |  | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid | A | Worth considering |
+
+</details>
+
+[Series closer](#series-closer)
+
+---
+
+## <a id="read-this-first"></a>Read this first: what the numbers are, and are not
 
 - Every ₹ figure in a **Financial calculation** line is an **illustrative round number chosen to show the method**. It is **not market data**. Replace each with a verified quote or filing before you script.
 - Inputs marked **(verify)** are rules, rates, limits or taxes that change. **No live rule, rate or tax figure has been verified in this version.** Each day lists what to re-verify and has a "Verified on: ____" line to fill in.
 - **Provisional verdicts are personal judgement** based on the illustrative maths. Confirm or change them after research.
 - **Data status:** **A** = official or primary data is publicly available · **B** = partly available, some inputs need primary research · **C** = reliable economics are not public; the maths is illustrative until you get operator or quote data.
 
-## Audience tags (new in V4)
+## <a id="audience-tags"></a>Audience tags (new in V4)
 
 Every day has an **Audience** line with one to three segments and a **Capital band**, so the series reaches every kind of viewer.
 
@@ -44,7 +273,7 @@ Coverage matrix (a day spanning two bands counts in both):
 | Retiree / senior | 1 | 11 | 13 | 3 | 15 |
 | NRI / overseas | 0 | 0 | 3 | 10 | 10 |
 
-## Topic index (what we have)
+## <a id="topic-index"></a>Topic index (what we have)
 
 **By theme.** ⚠ marks fraud or loss-warning days.
 
@@ -66,110 +295,110 @@ Coverage matrix (a day spanning two bands counts in both):
 
 | Day | Date | Topic | Theme | Who | Capital |
 |---:|---|---|---|---|---|
-| 1 | Published | Dividend Stocks | Published stock topic | SAL,SEN | Low–Mid |
-| 2 | Published | Agricultural Land | Property & Land | FAR,SAL | High |
-| 3 | Published | Vending Machine Business | Business & Franchise | STU,BIZ | Mid |
-| 4 | Published | ATM Business ⚠ | Assets You Rent Out | BIZ | Mid |
-| 5 | Published | Bank Auction Properties ⚠ | Property & Land | SAL,BIZ | High |
-| 6 | Fri 25 Dec | Mobile Tower Leasing ⚠ | Assets You Rent Out | SAL,FAR | Mid |
-| 7 | Sat 26 Dec | Task / Review-Job Apps ⚠ | Digital & AI Income | STU,HOM | Micro |
-| 8 | Sun 27 Dec | Cab Ownership (Uber/Ola Attach) | Assets You Rent Out | SAL,BIZ | Mid |
-| 9 | Mon 28 Dec | Chit Funds: Registered vs Risky ⚠ | Savings, Bonds & Govt Schemes | HOM,BIZ,FAR,SAL | Low–Mid |
-| 10 | Tue 29 Dec | Jewellers' Gold Savings Schemes ⚠ | Gold, Metals & Commodities | HOM,SAL | Micro–Low |
-| 11 | Wed 30 Dec | Poultry Farming (Broiler & Layer) | Farming & Allied | FAR,HOM,STU | Mid |
-| 12 | Thu 31 Dec | AI Reels & Video for Local Shops | Digital & AI Income | STU,HOM,BIZ | Micro–Low |
-| 13 | Fri 01 Jan | Silver | Gold, Metals & Commodities | SAL,HOM | Low |
-| 14 | Sat 02 Jan | Tent House & Function Equipment Rental | Assets You Rent Out | BIZ,FAR | Mid |
-| 15 | Sun 03 Jan | Shrimp & Aquaculture Farming ⚠ | Farming & Allied | FAR | High |
-| 16 | Mon 04 Jan | PM-KUSUM Solar Pumps for Farmers | Farming & Allied | FAR | Low–Mid |
-| 17 | Tue 05 Jan | Farm-Stay / Weekend Farmhouse Rental | Assets You Rent Out | SAL,NRI | High |
-| 18 | Wed 06 Jan | MLM Income ⚠ | Business & Franchise | STU,HOM,SAL | Micro–Low |
-| 19 | Thu 07 Jan | Joint Development Agreements | Property & Land | FAR,SAL | High |
-| 20 | Fri 08 Jan | Dairy Farming | Farming & Allied | FAR,HOM | Mid |
-| 21 | Sat 09 Jan | National Pension System | Retirement & Insurance | SAL,BIZ | Micro–Low |
-| 22 | Sun 10 Jan | Digital Gold ⚠ | Gold, Metals & Commodities | STU,HOM,SAL | Micro |
-| 23 | Mon 11 Jan | Sovereign Gold Bonds & Smarter Ways to Hold Gold | Gold, Metals & Commodities | SEN,SAL,HOM | Low–Mid |
-| 24 | Tue 12 Jan | Rooftop & Land Solar | Assets You Rent Out | SAL,BIZ,FAR | Mid |
-| 25 | Wed 13 Jan | Public Provident Fund | Retirement & Insurance | SAL,HOM,STU | Micro–Low |
-| 26 | Thu 14 Jan | AI Voice & Telugu Dubbing Service | Digital & AI Income | STU,HOM,BIZ | Micro–Low |
-| 27 | Fri 15 Jan | RBI Retail Direct Government Securities | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid |
-| 28 | Sat 16 Jan | Amul Parlour Franchise | Business & Franchise | BIZ | Mid |
-| 29 | Sun 17 Jan | Goat Farming | Farming & Allied | FAR,HOM | Low–Mid |
-| 30 | Mon 18 Jan | EPF vs VPF | Retirement & Insurance | SAL | Low–Mid |
-| 31 | Tue 19 Jan | Oil Palm Farming | Farming & Allied | FAR | Mid–High |
-| 32 | Wed 20 Jan | Pre-Leased Commercial Property | Property & Land | SAL,NRI,SEN | High |
-| 33 | Thu 21 Jan | Common Service Centre (CSC) | Business & Franchise | STU,BIZ,FAR | Low |
-| 34 | Fri 22 Jan | Sericulture (Silk Farming) | Farming & Allied | FAR | Low–Mid |
-| 35 | Sat 23 Jan | Target Maturity Funds | Savings, Bonds & Govt Schemes | SAL,SEN | Low–Mid |
-| 36 | Sun 24 Jan | Approved Open Plots (HMDA/DTCP Layouts) | Property & Land | SAL,NRI,BIZ | Mid–High |
-| 37 | Mon 25 Jan | Beekeeping | Farming & Allied | FAR,HOM | Low |
-| 38 | Tue 26 Jan | ULIP | Retirement & Insurance | SAL | Low–Mid |
-| 39 | Wed 27 Jan | Bitcoin ⚠ | Private Markets, Lending & Crypto | STU,SAL | Micro–Low |
-| 40 | Thu 28 Jan | Banking Correspondent (BC) Agent | Business & Franchise | BIZ,STU | Low |
-| 41 | Fri 29 Jan | Kirana / Mini-Supermarket | Business & Franchise | BIZ,HOM | Mid |
-| 42 | Sat 30 Jan | EV Fleet Leasing | Assets You Rent Out | BIZ,SAL | Mid |
-| 43 | Sun 31 Jan | Copper | Gold, Metals & Commodities | SAL,BIZ | Low–Mid |
-| 44 | Mon 01 Feb | Post Office Savings Schemes (SCSS, MIS, NSC, Mahila Samman) | Savings, Bonds & Govt Schemes | HOM,SEN,FAR,SAL | Micro–Mid |
-| 45 | Tue 02 Feb | EV Charging Station | Business & Franchise | BIZ | High |
-| 46 | Wed 03 Feb | Tax-Free Bonds | Savings, Bonds & Govt Schemes | SEN,SAL | Mid |
-| 47 | Thu 04 Feb | Buying & Flipping Websites | Digital & AI Income | STU,BIZ | Low–Mid |
-| 48 | Fri 05 Feb | Mushroom Farming | Farming & Allied | FAR,HOM | Low |
-| 49 | Sat 06 Feb | Petrol Pump Dealership | Business & Franchise | BIZ | High |
-| 50 | Sun 07 Feb | Angel Investing | Private Markets, Lending & Crypto | SAL,BIZ | High |
-| 51 | Mon 08 Feb | Franchise Offers Asking Deposit ⚠ | Business & Franchise | BIZ,SAL | Mid |
-| 52 | Tue 09 Feb | Warehouses & Cold Storage | Property & Land | BIZ,FAR | High |
-| 53 | Wed 10 Feb | Laundromat | Business & Franchise | BIZ | Mid |
-| 54 | Thu 11 Feb | Billboards & Outdoor Advertising | Assets You Rent Out | BIZ | Mid |
-| 55 | Fri 12 Feb | Micro-SaaS | Digital & AI Income | STU,SAL | Low |
-| 56 | Sat 13 Feb | Diagnostic Centre Franchise | Business & Franchise | BIZ | Mid–High |
-| 57 | Sun 14 Feb | Peer-to-Peer Lending ⚠ | Private Markets, Lending & Crypto | SAL | Low |
-| 58 | Mon 15 Feb | Plantation Land (Teak, Sandalwood, Bamboo) ⚠ | Property & Land | FAR,SAL | Mid |
-| 59 | Tue 16 Feb | Ethereum ⚠ | Private Markets, Lending & Crypto | STU,SAL | Micro–Low |
-| 60 | Wed 17 Feb | Invoice Discounting (TReDS) ⚠ | Savings, Bonds & Govt Schemes | SAL,BIZ | Mid |
-| 61 | Thu 18 Feb | ONDC & E-commerce Selling | Digital & AI Income | HOM,BIZ,STU | Low |
-| 62 | Fri 19 Feb | Packaged Drinking Water Plant | Business & Franchise | BIZ,FAR | Mid |
-| 63 | Sat 20 Feb | Dragon Fruit & Exotic Fruit Farming | Farming & Allied | FAR | Mid |
-| 64 | Sun 21 Feb | Construction Equipment Rental | Assets You Rent Out | BIZ,FAR | High |
-| 65 | Mon 22 Feb | Preschool Franchise | Business & Franchise | HOM,BIZ | Mid |
-| 66 | Tue 23 Feb | Managed Farmland Ventures ⚠ | Property & Land | SAL,NRI | Mid–High |
-| 67 | Wed 24 Feb | Student Housing & PG | Property & Land | BIZ,SAL | High |
-| 68 | Thu 25 Feb | NCDs & Corporate FDs | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid |
-| 69 | Fri 26 Feb | Digital Products & Templates | Digital & AI Income | STU,HOM | Micro |
-| 70 | Sat 27 Feb | Venture Capital Funds | Private Markets, Lending & Crypto | SAL,BIZ | High |
-| 71 | Sun 28 Feb | Crude Oil & Natural Gas | Gold, Metals & Commodities | SAL,BIZ | Low–Mid |
-| 72 | Mon 01 Mar | Cloud Kitchen | Business & Franchise | BIZ,STU | Mid |
-| 73 | Tue 02 Mar | Jan Aushadhi Kendra | Business & Franchise | BIZ | Mid |
-| 74 | Wed 03 Mar | Rare Coins & Notes | Collectibles | SEN,SAL | Low–Mid |
-| 75 | Thu 04 Mar | AI Startup Funding: Syndicates & Crowdfunding Reality | Private Markets, Lending & Crypto | SAL,BIZ,NRI | High |
-| 76 | Fri 05 Mar | Agri-Drone Spraying Services | Farming & Allied | FAR,STU | Mid |
-| 77 | Sat 06 Mar | Domain Name Investing | Digital & AI Income | STU,BIZ | Micro–Low |
-| 78 | Sun 07 Mar | Annuity Plans | Retirement & Insurance | SEN | Mid–High |
-| 79 | Mon 08 Mar | QSR Franchise (Quick-Service Restaurant) | Business & Franchise | BIZ | High |
-| 80 | Tue 09 Mar | State Development Loans (SDLs) | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid |
-| 81 | Wed 10 Mar | Print-on-Demand | Digital & AI Income | STU,HOM | Micro |
-| 82 | Thu 11 Mar | Vintage Watches | Collectibles | SAL,NRI | High |
-| 83 | Fri 12 Mar | Self-Storage Units | Assets You Rent Out | BIZ | Mid–High |
-| 84 | Sat 13 Mar | AIFs (Private Equity & Real-Asset Funds) | Private Markets, Lending & Crypto | SAL,BIZ,NRI | High |
-| 85 | Sun 14 Mar | AI Automation Agency | Digital & AI Income | STU,SAL | Micro–Low |
-| 86 | Mon 15 Mar | GPU & Compute Rental | Assets You Rent Out | SAL,BIZ | High |
-| 87 | Tue 16 Mar | LPG Distributorship | Business & Franchise | BIZ | High |
-| 88 | Wed 17 Mar | Commodity Futures on MCX ⚠ | Gold, Metals & Commodities | SAL | Low–Mid |
-| 89 | Thu 18 Mar | Perpetual Bonds (AT1) ⚠ | Savings, Bonds & Govt Schemes | SEN,SAL | High |
-| 90 | Fri 19 Mar | Art Investment | Collectibles | NRI,SAL | Mid–High |
-| 91 | Sat 20 Mar | Revenue-Based Financing | Private Markets, Lending & Crypto | BIZ,SAL | Mid |
-| 92 | Sun 21 Mar | Carbon Credits ⚠ | Private Markets, Lending & Crypto | BIZ,SAL | Mid |
-| 93 | Mon 22 Mar | Overseas Property (Dubai & Others) ⚠ | Property & Land | NRI,SAL | High |
-| 94 | Tue 23 Mar | Classic & Vintage Cars | Collectibles | SAL,NRI | High |
-| 95 | Wed 24 Mar | Fitness Studio | Business & Franchise | BIZ,STU | Mid |
-| 96 | Thu 25 Mar | Micro-Investing (Start with ₹100) | Savings, Bonds & Govt Schemes | STU,HOM | Micro |
-| 97 | Fri 26 Mar | Sukanya Samriddhi Yojana | Savings, Bonds & Govt Schemes | HOM,SAL,FAR | Micro–Low |
-| 98 | Sat 27 Mar | Liquid Funds | Savings, Bonds & Govt Schemes | SAL,BIZ,SEN | Low–Mid |
-| 99 | Sun 28 Mar | Sweep-In Fixed Deposits | Savings, Bonds & Govt Schemes | SAL,SEN | Low–Mid |
-| 100 | Mon 29 Mar | Treasury Bills | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid |
+| 1 | Published | [Dividend Stocks](#day-1) | Published stock topic | SAL,SEN | Low–Mid |
+| 2 | Published | [Agricultural Land](#day-2) | Property & Land | FAR,SAL | High |
+| 3 | Published | [Vending Machine Business](#day-3) | Business & Franchise | STU,BIZ | Mid |
+| 4 | Published | [ATM Business](#day-4) ⚠ | Assets You Rent Out | BIZ | Mid |
+| 5 | Published | [Bank Auction Properties](#day-5) ⚠ | Property & Land | SAL,BIZ | High |
+| 6 | Fri 25 Dec | [Mobile Tower Leasing](#day-6) ⚠ | Assets You Rent Out | SAL,FAR | Mid |
+| 7 | Sat 26 Dec | [Task / Review-Job Apps](#day-7) ⚠ | Digital & AI Income | STU,HOM | Micro |
+| 8 | Sun 27 Dec | [Cab Ownership (Uber/Ola Attach)](#day-8) | Assets You Rent Out | SAL,BIZ | Mid |
+| 9 | Mon 28 Dec | [Chit Funds: Registered vs Risky](#day-9) ⚠ | Savings, Bonds & Govt Schemes | HOM,BIZ,FAR,SAL | Low–Mid |
+| 10 | Tue 29 Dec | [Jewellers' Gold Savings Schemes](#day-10) ⚠ | Gold, Metals & Commodities | HOM,SAL | Micro–Low |
+| 11 | Wed 30 Dec | [Poultry Farming (Broiler & Layer)](#day-11) | Farming & Allied | FAR,HOM,STU | Mid |
+| 12 | Thu 31 Dec | [AI Reels & Video for Local Shops](#day-12) | Digital & AI Income | STU,HOM,BIZ | Micro–Low |
+| 13 | Fri 01 Jan | [Silver](#day-13) | Gold, Metals & Commodities | SAL,HOM | Low |
+| 14 | Sat 02 Jan | [Tent House & Function Equipment Rental](#day-14) | Assets You Rent Out | BIZ,FAR | Mid |
+| 15 | Sun 03 Jan | [Shrimp & Aquaculture Farming](#day-15) ⚠ | Farming & Allied | FAR | High |
+| 16 | Mon 04 Jan | [PM-KUSUM Solar Pumps for Farmers](#day-16) | Farming & Allied | FAR | Low–Mid |
+| 17 | Tue 05 Jan | [Farm-Stay / Weekend Farmhouse Rental](#day-17) | Assets You Rent Out | SAL,NRI | High |
+| 18 | Wed 06 Jan | [MLM Income](#day-18) ⚠ | Business & Franchise | STU,HOM,SAL | Micro–Low |
+| 19 | Thu 07 Jan | [Joint Development Agreements](#day-19) | Property & Land | FAR,SAL | High |
+| 20 | Fri 08 Jan | [Dairy Farming](#day-20) | Farming & Allied | FAR,HOM | Mid |
+| 21 | Sat 09 Jan | [National Pension System](#day-21) | Retirement & Insurance | SAL,BIZ | Micro–Low |
+| 22 | Sun 10 Jan | [Digital Gold](#day-22) ⚠ | Gold, Metals & Commodities | STU,HOM,SAL | Micro |
+| 23 | Mon 11 Jan | [Sovereign Gold Bonds & Smarter Ways to Hold Gold](#day-23) | Gold, Metals & Commodities | SEN,SAL,HOM | Low–Mid |
+| 24 | Tue 12 Jan | [Rooftop & Land Solar](#day-24) | Assets You Rent Out | SAL,BIZ,FAR | Mid |
+| 25 | Wed 13 Jan | [Public Provident Fund](#day-25) | Retirement & Insurance | SAL,HOM,STU | Micro–Low |
+| 26 | Thu 14 Jan | [AI Voice & Telugu Dubbing Service](#day-26) | Digital & AI Income | STU,HOM,BIZ | Micro–Low |
+| 27 | Fri 15 Jan | [RBI Retail Direct Government Securities](#day-27) | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid |
+| 28 | Sat 16 Jan | [Amul Parlour Franchise](#day-28) | Business & Franchise | BIZ | Mid |
+| 29 | Sun 17 Jan | [Goat Farming](#day-29) | Farming & Allied | FAR,HOM | Low–Mid |
+| 30 | Mon 18 Jan | [EPF vs VPF](#day-30) | Retirement & Insurance | SAL | Low–Mid |
+| 31 | Tue 19 Jan | [Oil Palm Farming](#day-31) | Farming & Allied | FAR | Mid–High |
+| 32 | Wed 20 Jan | [Pre-Leased Commercial Property](#day-32) | Property & Land | SAL,NRI,SEN | High |
+| 33 | Thu 21 Jan | [Common Service Centre (CSC)](#day-33) | Business & Franchise | STU,BIZ,FAR | Low |
+| 34 | Fri 22 Jan | [Sericulture (Silk Farming)](#day-34) | Farming & Allied | FAR | Low–Mid |
+| 35 | Sat 23 Jan | [Target Maturity Funds](#day-35) | Savings, Bonds & Govt Schemes | SAL,SEN | Low–Mid |
+| 36 | Sun 24 Jan | [Approved Open Plots (HMDA/DTCP Layouts)](#day-36) | Property & Land | SAL,NRI,BIZ | Mid–High |
+| 37 | Mon 25 Jan | [Beekeeping](#day-37) | Farming & Allied | FAR,HOM | Low |
+| 38 | Tue 26 Jan | [ULIP](#day-38) | Retirement & Insurance | SAL | Low–Mid |
+| 39 | Wed 27 Jan | [Bitcoin](#day-39) ⚠ | Private Markets, Lending & Crypto | STU,SAL | Micro–Low |
+| 40 | Thu 28 Jan | [Banking Correspondent (BC) Agent](#day-40) | Business & Franchise | BIZ,STU | Low |
+| 41 | Fri 29 Jan | [Kirana / Mini-Supermarket](#day-41) | Business & Franchise | BIZ,HOM | Mid |
+| 42 | Sat 30 Jan | [EV Fleet Leasing](#day-42) | Assets You Rent Out | BIZ,SAL | Mid |
+| 43 | Sun 31 Jan | [Copper](#day-43) | Gold, Metals & Commodities | SAL,BIZ | Low–Mid |
+| 44 | Mon 01 Feb | [Post Office Savings Schemes (SCSS, MIS, NSC, Mahila Samman)](#day-44) | Savings, Bonds & Govt Schemes | HOM,SEN,FAR,SAL | Micro–Mid |
+| 45 | Tue 02 Feb | [EV Charging Station](#day-45) | Business & Franchise | BIZ | High |
+| 46 | Wed 03 Feb | [Tax-Free Bonds](#day-46) | Savings, Bonds & Govt Schemes | SEN,SAL | Mid |
+| 47 | Thu 04 Feb | [Buying & Flipping Websites](#day-47) | Digital & AI Income | STU,BIZ | Low–Mid |
+| 48 | Fri 05 Feb | [Mushroom Farming](#day-48) | Farming & Allied | FAR,HOM | Low |
+| 49 | Sat 06 Feb | [Petrol Pump Dealership](#day-49) | Business & Franchise | BIZ | High |
+| 50 | Sun 07 Feb | [Angel Investing](#day-50) | Private Markets, Lending & Crypto | SAL,BIZ | High |
+| 51 | Mon 08 Feb | [Franchise Offers Asking Deposit](#day-51) ⚠ | Business & Franchise | BIZ,SAL | Mid |
+| 52 | Tue 09 Feb | [Warehouses & Cold Storage](#day-52) | Property & Land | BIZ,FAR | High |
+| 53 | Wed 10 Feb | [Laundromat](#day-53) | Business & Franchise | BIZ | Mid |
+| 54 | Thu 11 Feb | [Billboards & Outdoor Advertising](#day-54) | Assets You Rent Out | BIZ | Mid |
+| 55 | Fri 12 Feb | [Micro-SaaS](#day-55) | Digital & AI Income | STU,SAL | Low |
+| 56 | Sat 13 Feb | [Diagnostic Centre Franchise](#day-56) | Business & Franchise | BIZ | Mid–High |
+| 57 | Sun 14 Feb | [Peer-to-Peer Lending](#day-57) ⚠ | Private Markets, Lending & Crypto | SAL | Low |
+| 58 | Mon 15 Feb | [Plantation Land (Teak, Sandalwood, Bamboo)](#day-58) ⚠ | Property & Land | FAR,SAL | Mid |
+| 59 | Tue 16 Feb | [Ethereum](#day-59) ⚠ | Private Markets, Lending & Crypto | STU,SAL | Micro–Low |
+| 60 | Wed 17 Feb | [Invoice Discounting (TReDS)](#day-60) ⚠ | Savings, Bonds & Govt Schemes | SAL,BIZ | Mid |
+| 61 | Thu 18 Feb | [ONDC & E-commerce Selling](#day-61) | Digital & AI Income | HOM,BIZ,STU | Low |
+| 62 | Fri 19 Feb | [Packaged Drinking Water Plant](#day-62) | Business & Franchise | BIZ,FAR | Mid |
+| 63 | Sat 20 Feb | [Dragon Fruit & Exotic Fruit Farming](#day-63) | Farming & Allied | FAR | Mid |
+| 64 | Sun 21 Feb | [Construction Equipment Rental](#day-64) | Assets You Rent Out | BIZ,FAR | High |
+| 65 | Mon 22 Feb | [Preschool Franchise](#day-65) | Business & Franchise | HOM,BIZ | Mid |
+| 66 | Tue 23 Feb | [Managed Farmland Ventures](#day-66) ⚠ | Property & Land | SAL,NRI | Mid–High |
+| 67 | Wed 24 Feb | [Student Housing & PG](#day-67) | Property & Land | BIZ,SAL | High |
+| 68 | Thu 25 Feb | [NCDs & Corporate FDs](#day-68) | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid |
+| 69 | Fri 26 Feb | [Digital Products & Templates](#day-69) | Digital & AI Income | STU,HOM | Micro |
+| 70 | Sat 27 Feb | [Venture Capital Funds](#day-70) | Private Markets, Lending & Crypto | SAL,BIZ | High |
+| 71 | Sun 28 Feb | [Crude Oil & Natural Gas](#day-71) | Gold, Metals & Commodities | SAL,BIZ | Low–Mid |
+| 72 | Mon 01 Mar | [Cloud Kitchen](#day-72) | Business & Franchise | BIZ,STU | Mid |
+| 73 | Tue 02 Mar | [Jan Aushadhi Kendra](#day-73) | Business & Franchise | BIZ | Mid |
+| 74 | Wed 03 Mar | [Rare Coins & Notes](#day-74) | Collectibles | SEN,SAL | Low–Mid |
+| 75 | Thu 04 Mar | [AI Startup Funding: Syndicates & Crowdfunding Reality](#day-75) | Private Markets, Lending & Crypto | SAL,BIZ,NRI | High |
+| 76 | Fri 05 Mar | [Agri-Drone Spraying Services](#day-76) | Farming & Allied | FAR,STU | Mid |
+| 77 | Sat 06 Mar | [Domain Name Investing](#day-77) | Digital & AI Income | STU,BIZ | Micro–Low |
+| 78 | Sun 07 Mar | [Annuity Plans](#day-78) | Retirement & Insurance | SEN | Mid–High |
+| 79 | Mon 08 Mar | [QSR Franchise (Quick-Service Restaurant)](#day-79) | Business & Franchise | BIZ | High |
+| 80 | Tue 09 Mar | [State Development Loans (SDLs)](#day-80) | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid |
+| 81 | Wed 10 Mar | [Print-on-Demand](#day-81) | Digital & AI Income | STU,HOM | Micro |
+| 82 | Thu 11 Mar | [Vintage Watches](#day-82) | Collectibles | SAL,NRI | High |
+| 83 | Fri 12 Mar | [Self-Storage Units](#day-83) | Assets You Rent Out | BIZ | Mid–High |
+| 84 | Sat 13 Mar | [AIFs (Private Equity & Real-Asset Funds)](#day-84) | Private Markets, Lending & Crypto | SAL,BIZ,NRI | High |
+| 85 | Sun 14 Mar | [AI Automation Agency](#day-85) | Digital & AI Income | STU,SAL | Micro–Low |
+| 86 | Mon 15 Mar | [GPU & Compute Rental](#day-86) | Assets You Rent Out | SAL,BIZ | High |
+| 87 | Tue 16 Mar | [LPG Distributorship](#day-87) | Business & Franchise | BIZ | High |
+| 88 | Wed 17 Mar | [Commodity Futures on MCX](#day-88) ⚠ | Gold, Metals & Commodities | SAL | Low–Mid |
+| 89 | Thu 18 Mar | [Perpetual Bonds (AT1)](#day-89) ⚠ | Savings, Bonds & Govt Schemes | SEN,SAL | High |
+| 90 | Fri 19 Mar | [Art Investment](#day-90) | Collectibles | NRI,SAL | Mid–High |
+| 91 | Sat 20 Mar | [Revenue-Based Financing](#day-91) | Private Markets, Lending & Crypto | BIZ,SAL | Mid |
+| 92 | Sun 21 Mar | [Carbon Credits](#day-92) ⚠ | Private Markets, Lending & Crypto | BIZ,SAL | Mid |
+| 93 | Mon 22 Mar | [Overseas Property (Dubai & Others)](#day-93) ⚠ | Property & Land | NRI,SAL | High |
+| 94 | Tue 23 Mar | [Classic & Vintage Cars](#day-94) | Collectibles | SAL,NRI | High |
+| 95 | Wed 24 Mar | [Fitness Studio](#day-95) | Business & Franchise | BIZ,STU | Mid |
+| 96 | Thu 25 Mar | [Micro-Investing (Start with ₹100)](#day-96) | Savings, Bonds & Govt Schemes | STU,HOM | Micro |
+| 97 | Fri 26 Mar | [Sukanya Samriddhi Yojana](#day-97) | Savings, Bonds & Govt Schemes | HOM,SAL,FAR | Micro–Low |
+| 98 | Sat 27 Mar | [Liquid Funds](#day-98) | Savings, Bonds & Govt Schemes | SAL,BIZ,SEN | Low–Mid |
+| 99 | Sun 28 Mar | [Sweep-In Fixed Deposits](#day-99) | Savings, Bonds & Govt Schemes | SAL,SEN | Low–Mid |
+| 100 | Mon 29 Mar | [Treasury Bills](#day-100) | Savings, Bonds & Govt Schemes | SEN,SAL | Low–Mid |
 
 Fraud or loss-warning days: 4, 5, 6, 7, 9, 10, 15, 18, 22, 39, 51, 57, 58, 59, 60, 66, 88, 89, 92, 93.
 
-## Short structure (30–45 seconds, one central takeaway)
+## <a id="short-structure"></a>Short structure (30–45 seconds, one central takeaway)
 
 | Seconds | Beat | Source in this file |
 |---|---|---|
@@ -181,11 +410,11 @@ Fraud or loss-warning days: 4, 5, 6, 7, 9, 10, 15, 18, 22, 39, 51, 57, 58, 59, 6
 
 The "What to cover" list is for **research and supporting notes**. Do not read all four points in the Short.
 
-## Verdict categories
+## <a id="verdict-categories"></a>Verdict categories
 
 Worth considering · Worth considering only under specific conditions · Suitable only for experienced investors · High risk / avoid · Not attractive at current economics
 
-## Concept ownership (explain once, then reference in one line)
+## <a id="concept-ownership"></a>Concept ownership (explain once, then reference in one line)
 
 | Concept | Explain fully on | Reference only on |
 |---|---|---|
@@ -203,12 +432,16 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 
 Valuation (price = earnings × multiple) and operating leverage in miners were owned by stock-theme days; they moved to Series 2 with those days.
 
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
 ---
 
-## PUBLISHED (Days 1–5)
+## <a id="published"></a>PUBLISHED (Days 1–5)
 *Retro-audit only. Day 5 (Bank Auction) was posted ahead of the V3 order.*
 
-### Day 1 – Dividend Stocks (published)
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
+### <a id="day-1"></a>Day 1 – Dividend Stocks (published)
 *Sat 19 Dec · Master #1 · Stock Special Situations*
 
 - **Audience:** Salaried, Retiree / senior · **Capital band:** Low–Mid
@@ -236,7 +469,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Note:** Already published (Day 1). Retro-audit only; use for a Part 2 or a correction if any rule has changed.
 - [x] Researched  [x] Scripted  [x] Posted
 
-### Day 2 – Agricultural Land (published)
+[↑ Back to top](#top) · [☰ Index](#index) · [Day 2: Agricultural Land →](#day-2)
+
+### <a id="day-2"></a>Day 2 – Agricultural Land (published)
 *Sun 20 Dec · Master #21 · Real Estate*
 
 - **Audience:** Farmer / rural, Salaried · **Capital band:** High
@@ -264,7 +499,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Note:** Already published (Day 2). Retro-audit only.
 - [x] Researched  [x] Scripted  [x] Posted
 
-### Day 3 – Vending Machine Business (published)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 1: Dividend Stocks](#day-1) · [Day 3: Vending Machine Business →](#day-3)
+
+### <a id="day-3"></a>Day 3 – Vending Machine Business (published)
 *Mon 21 Dec · Master #34 · Small Business*
 
 - **Audience:** Student / first-job, Small business / self-employed · **Capital band:** Mid
@@ -292,7 +529,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Note:** Already published. Retro-audit only.
 - [x] Researched  [x] Scripted  [x] Posted
 
-### Day 4 – ATM Business ⚠ (published)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 2: Agricultural Land](#day-2) · [Day 4: ATM Business ⚠ →](#day-4)
+
+### <a id="day-4"></a>Day 4 – ATM Business ⚠ (published)
 *Tue 22 Dec · Master #55 · Physical Assets*
 
 - **Audience:** Small business / self-employed · **Capital band:** Mid
@@ -321,7 +560,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Note:** Already published. Retro-audit only.
 - [x] Researched  [x] Scripted  [x] Posted
 
-### Day 5 – Bank Auction Properties ⚠ (published)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 3: Vending Machine Business](#day-3) · [Day 5: Bank Auction Properties ⚠ →](#day-5)
+
+### <a id="day-5"></a>Day 5 – Bank Auction Properties ⚠ (published)
 *Posted out of V3 order · Master #23 · Real Estate*
 
 - **Audience:** Salaried, Small business / self-employed · **Capital band:** High
@@ -350,12 +591,16 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Note:** Already published. Retro-audit only.
 - [x] Researched  [x] Scripted  [x] Posted
 
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 4: ATM Business ⚠](#day-4) · [Day 6: Mobile Tower Leasing ⚠ →](#day-6)
+
 ---
 
-## PHASE 1: Hook & Trust (Days 6–19)
+## <a id="phase-1"></a>PHASE 1: Hook & Trust (Days 6–19)
 *Scam-proofing, safe money and everyday earning ideas first. Broad curiosity for every audience.*
 
-### Day 6 – Mobile Tower Leasing ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
+### <a id="day-6"></a>Day 6 – Mobile Tower Leasing ⚠
 *Fri 25 Dec · Master #61 · Physical Assets*
 
 - **Audience:** Salaried, Farmer / rural · **Capital band:** Mid
@@ -383,7 +628,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 7 – Task / Review-Job Apps ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 5: Bank Auction Properties ⚠](#day-5) · [Day 7: Task / Review-Job Apps ⚠ →](#day-7)
+
+### <a id="day-7"></a>Day 7 – Task / Review-Job Apps ⚠
 *Sat 26 Dec · New in V4 · Digital Business*
 
 - **Audience:** Student / first-job, Homemaker / women · **Capital band:** Micro
@@ -411,7 +658,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 8 – Cab Ownership (Uber/Ola Attach)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 6: Mobile Tower Leasing ⚠](#day-6) · [Day 8: Cab Ownership (Uber/Ola Attach) →](#day-8)
+
+### <a id="day-8"></a>Day 8 – Cab Ownership (Uber/Ola Attach)
 *Sun 27 Dec · New in V4 · Physical Assets*
 
 - **Audience:** Salaried, Small business / self-employed · **Capital band:** Mid
@@ -438,7 +687,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Permit rules; platform commission; fuel and loan rates · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 9 – Chit Funds: Registered vs Risky ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 7: Task / Review-Job Apps ⚠](#day-7) · [Day 9: Chit Funds: Registered vs Risky ⚠ →](#day-9)
+
+### <a id="day-9"></a>Day 9 – Chit Funds: Registered vs Risky ⚠
 *Mon 28 Dec · New in V4 · Community Finance*
 
 - **Audience:** Homemaker / women, Small business / self-employed, Farmer / rural, Salaried · **Capital band:** Low–Mid
@@ -466,7 +717,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 10 – Jewellers' Gold Savings Schemes ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 8: Cab Ownership (Uber/Ola Attach)](#day-8) · [Day 10: Jewellers' Gold Savings Schemes ⚠ →](#day-10)
+
+### <a id="day-10"></a>Day 10 – Jewellers' Gold Savings Schemes ⚠
 *Tue 29 Dec · New in V4 · Metals & Commodities*
 
 - **Audience:** Homemaker / women, Salaried · **Capital band:** Micro–Low
@@ -494,7 +747,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 11 – Poultry Farming (Broiler & Layer)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 9: Chit Funds: Registered vs Risky ⚠](#day-9) · [Day 11: Poultry Farming (Broiler & Layer) →](#day-11)
+
+### <a id="day-11"></a>Day 11 – Poultry Farming (Broiler & Layer)
 *Wed 30 Dec · New in V4 · Agriculture & Allied*
 
 - **Audience:** Farmer / rural, Homemaker / women, Student / first-job · **Capital band:** Mid
@@ -521,7 +776,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Local permissions; growing-charge terms; feed prices · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 12 – AI Reels & Video for Local Shops
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 10: Jewellers' Gold Savings Schemes ⚠](#day-10) · [Day 12: AI Reels & Video for Local Shops →](#day-12)
+
+### <a id="day-12"></a>Day 12 – AI Reels & Video for Local Shops
 *Thu 31 Dec · New in V4 · AI Side Businesses*
 
 - **Audience:** Student / first-job, Homemaker / women, Small business / self-employed · **Capital band:** Micro–Low
@@ -548,7 +805,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Tool pricing; platform licensing terms; GST threshold · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 13 – Silver
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 11: Poultry Farming (Broiler & Layer)](#day-11) · [Day 13: Silver →](#day-13)
+
+### <a id="day-13"></a>Day 13 – Silver
 *Fri 01 Jan · Master #16 · Metals & Commodities*
 
 - **Audience:** Salaried, Homemaker / women · **Capital band:** Low
@@ -575,7 +834,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Silver ETF/fund tax; tracking error; premium · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 14 – Tent House & Function Equipment Rental
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 12: AI Reels & Video for Local Shops](#day-12) · [Day 14: Tent House & Function Equipment Rental →](#day-14)
+
+### <a id="day-14"></a>Day 14 – Tent House & Function Equipment Rental
 *Sat 02 Jan · New in V4 · Physical Assets*
 
 - **Audience:** Small business / self-employed, Farmer / rural · **Capital band:** Mid
@@ -602,7 +863,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Local licences; supplier prices; season calendar · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 15 – Shrimp & Aquaculture Farming ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 13: Silver](#day-13) · [Day 15: Shrimp & Aquaculture Farming ⚠ →](#day-15)
+
+### <a id="day-15"></a>Day 15 – Shrimp & Aquaculture Farming ⚠
 *Sun 03 Jan · Master #51 · Agriculture & Allied*
 
 - **Audience:** Farmer / rural · **Capital band:** High
@@ -630,7 +893,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 16 – PM-KUSUM Solar Pumps for Farmers
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 14: Tent House & Function Equipment Rental](#day-14) · [Day 16: PM-KUSUM Solar Pumps for Farmers →](#day-16)
+
+### <a id="day-16"></a>Day 16 – PM-KUSUM Solar Pumps for Farmers
 *Mon 04 Jan · New in V4 · Agriculture & Allied*
 
 - **Audience:** Farmer / rural · **Capital band:** Low–Mid
@@ -657,7 +922,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Subsidy split and cap; eligibility; empanelled vendors; state rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 17 – Farm-Stay / Weekend Farmhouse Rental
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 15: Shrimp & Aquaculture Farming ⚠](#day-15) · [Day 17: Farm-Stay / Weekend Farmhouse Rental →](#day-17)
+
+### <a id="day-17"></a>Day 17 – Farm-Stay / Weekend Farmhouse Rental
 *Tue 05 Jan · New in V4 · Real Estate*
 
 - **Audience:** Salaried, NRI / overseas · **Capital band:** High
@@ -684,7 +951,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Land-use and tourism rules; platform fees; occupancy by season · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 18 – MLM Income ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 16: PM-KUSUM Solar Pumps for Farmers](#day-16) · [Day 18: MLM Income ⚠ →](#day-18)
+
+### <a id="day-18"></a>Day 18 – MLM Income ⚠
 *Wed 06 Jan · New in V4 · Small Business*
 
 - **Audience:** Student / first-job, Homemaker / women, Salaried · **Capital band:** Micro–Low
@@ -712,7 +981,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 19 – Joint Development Agreements
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 17: Farm-Stay / Weekend Farmhouse Rental](#day-17) · [Day 19: Joint Development Agreements →](#day-19)
+
+### <a id="day-19"></a>Day 19 – Joint Development Agreements
 *Thu 07 Jan · Master #24 · Real Estate*
 
 - **Audience:** Farmer / rural, Salaried · **Capital band:** High
@@ -739,12 +1010,16 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** RERA registration, tax on JDA, GST on construction · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 18: MLM Income ⚠](#day-18) · [Day 20: Dairy Farming →](#day-20)
+
 ---
 
-## PHASE 2: Core Builder (Days 20–47)
+## <a id="phase-2"></a>PHASE 2: Core Builder (Days 20–47)
 *Retirement and tax topics land before the 1 Feb Budget (Day 44).*
 
-### Day 20 – Dairy Farming
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
+### <a id="day-20"></a>Day 20 – Dairy Farming
 *Fri 08 Jan · Master #48 · Agriculture & Allied*
 
 - **Audience:** Farmer / rural, Homemaker / women · **Capital band:** Mid
@@ -771,7 +1046,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Milk procurement prices; subsidy schemes · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 21 – National Pension System
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 19: Joint Development Agreements](#day-19) · [Day 21: National Pension System →](#day-21)
+
+### <a id="day-21"></a>Day 21 – National Pension System
 *Sat 09 Jan · Master #69 · Retirement & Insurance*
 
 - **Audience:** Salaried, Small business / self-employed · **Capital band:** Micro–Low
@@ -798,7 +1075,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Withdrawal and annuity rules; tax deductions · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 22 – Digital Gold ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 20: Dairy Farming](#day-20) · [Day 22: Digital Gold ⚠ →](#day-22)
+
+### <a id="day-22"></a>Day 22 – Digital Gold ⚠
 *Sun 10 Jan · Master #15 · Metals & Commodities*
 
 - **Audience:** Student / first-job, Homemaker / women, Salaried · **Capital band:** Micro
@@ -826,7 +1105,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 23 – Sovereign Gold Bonds & Smarter Ways to Hold Gold
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 21: National Pension System](#day-21) · [Day 23: Sovereign Gold Bonds & Smarter Ways to Hold Gold →](#day-23)
+
+### <a id="day-23"></a>Day 23 – Sovereign Gold Bonds & Smarter Ways to Hold Gold
 *Mon 11 Jan · New in V4 · Metals & Commodities*
 
 - **Audience:** Retiree / senior, Salaried, Homemaker / women · **Capital band:** Low–Mid
@@ -853,7 +1134,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Whether new SGB tranches are open; secondary-market pricing; tax rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 24 – Rooftop & Land Solar
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 22: Digital Gold ⚠](#day-22) · [Day 24: Rooftop & Land Solar →](#day-24)
+
+### <a id="day-24"></a>Day 24 – Rooftop & Land Solar
 *Tue 12 Jan · Master #56 · Physical Assets*
 
 - **Audience:** Salaried, Small business / self-employed, Farmer / rural · **Capital band:** Mid
@@ -880,7 +1163,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Subsidy amount; tariff; net-metering rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 25 – Public Provident Fund
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 23: Sovereign Gold Bonds & Smarter Ways to Hold Gold](#day-23) · [Day 25: Public Provident Fund →](#day-25)
+
+### <a id="day-25"></a>Day 25 – Public Provident Fund
 *Wed 13 Jan · Master #70 · Retirement & Insurance*
 
 - **Audience:** Salaried, Homemaker / women, Student / first-job · **Capital band:** Micro–Low
@@ -907,7 +1192,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Current PPF rate; deduction under new regime · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 26 – AI Voice & Telugu Dubbing Service
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 24: Rooftop & Land Solar](#day-24) · [Day 26: AI Voice & Telugu Dubbing Service →](#day-26)
+
+### <a id="day-26"></a>Day 26 – AI Voice & Telugu Dubbing Service
 *Thu 14 Jan · New in V4 · AI Side Businesses*
 
 - **Audience:** Student / first-job, Homemaker / women, Small business / self-employed · **Capital band:** Micro–Low
@@ -934,7 +1221,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Tool licence terms; voice and consent rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 27 – RBI Retail Direct Government Securities
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 25: Public Provident Fund](#day-25) · [Day 27: RBI Retail Direct Government Securities →](#day-27)
+
+### <a id="day-27"></a>Day 27 – RBI Retail Direct Government Securities
 *Fri 15 Jan · Master #8 · Bonds & Fixed Income*
 
 - **Audience:** Retiree / senior, Salaried · **Capital band:** Low–Mid
@@ -961,7 +1250,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Minimum lot, tax treatment, current yields · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 28 – Amul Parlour Franchise
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 26: AI Voice & Telugu Dubbing Service](#day-26) · [Day 28: Amul Parlour Franchise →](#day-28)
+
+### <a id="day-28"></a>Day 28 – Amul Parlour Franchise
 *Sat 16 Jan · Master #41 · Franchise & Dealership*
 
 - **Audience:** Small business / self-employed · **Capital band:** Mid
@@ -988,7 +1279,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Official investment and margin figures · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 29 – Goat Farming
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 27: RBI Retail Direct Government Securities](#day-27) · [Day 29: Goat Farming →](#day-29)
+
+### <a id="day-29"></a>Day 29 – Goat Farming
 *Sun 17 Jan · Master #49 · Agriculture & Allied*
 
 - **Audience:** Farmer / rural, Homemaker / women · **Capital band:** Low–Mid
@@ -1015,7 +1308,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Subsidy schemes; breed prices · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 30 – EPF vs VPF
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 28: Amul Parlour Franchise](#day-28) · [Day 30: EPF vs VPF →](#day-30)
+
+### <a id="day-30"></a>Day 30 – EPF vs VPF
 *Mon 18 Jan · Master #71 · Retirement & Insurance*
 
 - **Audience:** Salaried · **Capital band:** Low–Mid
@@ -1042,7 +1337,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** EPF rate and tax limit · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 31 – Oil Palm Farming
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 29: Goat Farming](#day-29) · [Day 31: Oil Palm Farming →](#day-31)
+
+### <a id="day-31"></a>Day 31 – Oil Palm Farming
 *Tue 19 Jan · New in V4 · Agriculture & Allied*
 
 - **Audience:** Farmer / rural · **Capital band:** Mid–High
@@ -1069,7 +1366,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** FFB pricing formula; subsidy rates; mill zones · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 32 – Pre-Leased Commercial Property
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 30: EPF vs VPF](#day-30) · [Day 32: Pre-Leased Commercial Property →](#day-32)
+
+### <a id="day-32"></a>Day 32 – Pre-Leased Commercial Property
 *Wed 20 Jan · Master #22 · Real Estate*
 
 - **Audience:** Salaried, NRI / overseas, Retiree / senior · **Capital band:** High
@@ -1096,7 +1395,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Stamp duty, GST on rent, tax on rental income · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 33 – Common Service Centre (CSC)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 31: Oil Palm Farming](#day-31) · [Day 33: Common Service Centre (CSC) →](#day-33)
+
+### <a id="day-33"></a>Day 33 – Common Service Centre (CSC)
 *Thu 21 Jan · Master #36 · Small Business*
 
 - **Audience:** Student / first-job, Small business / self-employed, Farmer / rural · **Capital band:** Low
@@ -1123,7 +1424,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Commission schedule; registration rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 34 – Sericulture (Silk Farming)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 32: Pre-Leased Commercial Property](#day-32) · [Day 34: Sericulture (Silk Farming) →](#day-34)
+
+### <a id="day-34"></a>Day 34 – Sericulture (Silk Farming)
 *Fri 22 Jan · New in V4 · Agriculture & Allied*
 
 - **Audience:** Farmer / rural · **Capital band:** Low–Mid
@@ -1150,7 +1453,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Cocoon prices; subsidy and registration rules; yield per crop · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 35 – Target Maturity Funds
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 33: Common Service Centre (CSC)](#day-33) · [Day 35: Target Maturity Funds →](#day-35)
+
+### <a id="day-35"></a>Day 35 – Target Maturity Funds
 *Sat 23 Jan · Master #11 · Bonds & Fixed Income*
 
 - **Audience:** Salaried, Retiree / senior · **Capital band:** Low–Mid
@@ -1177,7 +1482,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Tax treatment of debt funds; current scheme list and YTMs · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 36 – Approved Open Plots (HMDA/DTCP Layouts)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 34: Sericulture (Silk Farming)](#day-34) · [Day 36: Approved Open Plots (HMDA/DTCP Layouts) →](#day-36)
+
+### <a id="day-36"></a>Day 36 – Approved Open Plots (HMDA/DTCP Layouts)
 *Sun 24 Jan · New in V4 · Real Estate*
 
 - **Audience:** Salaried, NRI / overseas, Small business / self-employed · **Capital band:** Mid–High
@@ -1204,7 +1511,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Approval and regularisation rules; stamp duty; RERA thresholds; capital-gains tax · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 37 – Beekeeping
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 35: Target Maturity Funds](#day-35) · [Day 37: Beekeeping →](#day-37)
+
+### <a id="day-37"></a>Day 37 – Beekeeping
 *Mon 25 Jan · Master #52 · Agriculture & Allied*
 
 - **Audience:** Farmer / rural, Homemaker / women · **Capital band:** Low
@@ -1231,7 +1540,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Government support and FSSAI rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 38 – ULIP
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 36: Approved Open Plots (HMDA/DTCP Layouts)](#day-36) · [Day 38: ULIP →](#day-38)
+
+### <a id="day-38"></a>Day 38 – ULIP
 *Tue 26 Jan · Master #72 · Retirement & Insurance*
 
 - **Audience:** Salaried · **Capital band:** Low–Mid
@@ -1258,7 +1569,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** ULIP tax rules; charge caps · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 39 – Bitcoin ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 37: Beekeeping](#day-37) · [Day 39: Bitcoin ⚠ →](#day-39)
+
+### <a id="day-39"></a>Day 39 – Bitcoin ⚠
 *Wed 27 Jan · Master #89 · Frontier Themes*
 
 - **Audience:** Student / first-job, Salaried · **Capital band:** Micro–Low
@@ -1286,7 +1599,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 40 – Banking Correspondent (BC) Agent
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 38: ULIP](#day-38) · [Day 40: Banking Correspondent (BC) Agent →](#day-40)
+
+### <a id="day-40"></a>Day 40 – Banking Correspondent (BC) Agent
 *Thu 28 Jan · Master #45 · Franchise & Dealership*
 
 - **Audience:** Small business / self-employed, Student / first-job · **Capital band:** Low
@@ -1313,7 +1628,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Commission schedule, deposit norms · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 41 – Kirana / Mini-Supermarket
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 39: Bitcoin ⚠](#day-39) · [Day 41: Kirana / Mini-Supermarket →](#day-41)
+
+### <a id="day-41"></a>Day 41 – Kirana / Mini-Supermarket
 *Fri 29 Jan · New in V4 · Small Business*
 
 - **Audience:** Small business / self-employed, Homemaker / women · **Capital band:** Mid
@@ -1340,7 +1657,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** FSSAI and GST rules; wholesale margins · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 42 – EV Fleet Leasing
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 40: Banking Correspondent (BC) Agent](#day-40) · [Day 42: EV Fleet Leasing →](#day-42)
+
+### <a id="day-42"></a>Day 42 – EV Fleet Leasing
 *Sat 30 Jan · Master #57 · Physical Assets*
 
 - **Audience:** Small business / self-employed, Salaried · **Capital band:** Mid
@@ -1367,7 +1686,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Subsidy rules; battery warranty · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 43 – Copper
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 41: Kirana / Mini-Supermarket](#day-41) · [Day 43: Copper →](#day-43)
+
+### <a id="day-43"></a>Day 43 – Copper
 *Sun 31 Jan · Master #17 · Metals & Commodities*
 
 - **Audience:** Salaried, Small business / self-employed · **Capital band:** Low–Mid
@@ -1394,7 +1715,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** MCX lot size and margin; LRS and tax treatment · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 44 – Post Office Savings Schemes (SCSS, MIS, NSC, Mahila Samman)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 42: EV Fleet Leasing](#day-42) · [Day 44: Post Office Savings Schemes (SCSS, MIS, NSC, Mahila Samman) →](#day-44)
+
+### <a id="day-44"></a>Day 44 – Post Office Savings Schemes (SCSS, MIS, NSC, Mahila Samman)
 *Mon 01 Feb · New in V4 · Government Schemes*
 
 - **Audience:** Homemaker / women, Retiree / senior, Farmer / rural, Salaried · **Capital band:** Micro–Mid
@@ -1421,7 +1744,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Rates, limits, lock-ins; whether the women's certificate is open; TDS rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 45 – EV Charging Station
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 43: Copper](#day-43) · [Day 45: EV Charging Station →](#day-45)
+
+### <a id="day-45"></a>Day 45 – EV Charging Station
 *Tue 02 Feb · Master #37 · Small Business*
 
 - **Audience:** Small business / self-employed · **Capital band:** High
@@ -1448,7 +1773,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Tariff orders; subsidies · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 46 – Tax-Free Bonds
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 44: Post Office Savings Schemes (SCSS, MIS, NSC, Mahila Samman)](#day-44) · [Day 46: Tax-Free Bonds →](#day-46)
+
+### <a id="day-46"></a>Day 46 – Tax-Free Bonds
 *Wed 03 Feb · Master #10 · Bonds & Fixed Income*
 
 - **Audience:** Retiree / senior, Salaried · **Capital band:** Mid
@@ -1475,7 +1802,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Availability, tax-exemption status, live YTM · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 47 – Buying & Flipping Websites
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 45: EV Charging Station](#day-45) · [Day 47: Buying & Flipping Websites →](#day-47)
+
+### <a id="day-47"></a>Day 47 – Buying & Flipping Websites
 *Thu 04 Feb · Master #62 · Digital Business*
 
 - **Audience:** Student / first-job, Small business / self-employed · **Capital band:** Low–Mid
@@ -1502,12 +1831,16 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Foreign-payment and tax rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 46: Tax-Free Bonds](#day-46) · [Day 48: Mushroom Farming →](#day-48)
+
 ---
 
-## PHASE 3: Depth & Variety (Days 48–75)
+## <a id="phase-3"></a>PHASE 3: Depth & Variety (Days 48–75)
 *Wider ideas and business models.*
 
-### Day 48 – Mushroom Farming
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
+### <a id="day-48"></a>Day 48 – Mushroom Farming
 *Fri 05 Feb · Master #50 · Agriculture & Allied*
 
 - **Audience:** Farmer / rural, Homemaker / women · **Capital band:** Low
@@ -1534,7 +1867,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Subsidies; local mushroom prices · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 49 – Petrol Pump Dealership
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 47: Buying & Flipping Websites](#day-47) · [Day 49: Petrol Pump Dealership →](#day-49)
+
+### <a id="day-49"></a>Day 49 – Petrol Pump Dealership
 *Sat 06 Feb · Master #42 · Franchise & Dealership*
 
 - **Audience:** Small business / self-employed · **Capital band:** High
@@ -1561,7 +1896,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Current dealer commission; eligibility and capital norms · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 50 – Angel Investing
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 48: Mushroom Farming](#day-48) · [Day 50: Angel Investing →](#day-50)
+
+### <a id="day-50"></a>Day 50 – Angel Investing
 *Sun 07 Feb · Master #83 · Private Markets & Lending*
 
 - **Audience:** Salaried, Small business / self-employed · **Capital band:** High
@@ -1588,7 +1925,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Angel-tax status; AIF minimums · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 51 – Franchise Offers Asking Deposit ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 49: Petrol Pump Dealership](#day-49) · [Day 51: Franchise Offers Asking Deposit ⚠ →](#day-51)
+
+### <a id="day-51"></a>Day 51 – Franchise Offers Asking Deposit ⚠
 *Mon 08 Feb · New in V4 · Franchise & Dealership*
 
 - **Audience:** Small business / self-employed, Salaried · **Capital band:** Mid
@@ -1616,7 +1955,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 52 – Warehouses & Cold Storage
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 50: Angel Investing](#day-50) · [Day 52: Warehouses & Cold Storage →](#day-52)
+
+### <a id="day-52"></a>Day 52 – Warehouses & Cold Storage
 *Tue 09 Feb · Master #26 · Real Estate*
 
 - **Audience:** Small business / self-employed, Farmer / rural · **Capital band:** High
@@ -1643,7 +1984,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Subsidy rules, land-use approvals · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 53 – Laundromat
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 51: Franchise Offers Asking Deposit ⚠](#day-51) · [Day 53: Laundromat →](#day-53)
+
+### <a id="day-53"></a>Day 53 – Laundromat
 *Wed 10 Feb · Master #38 · Small Business*
 
 - **Audience:** Small business / self-employed · **Capital band:** Mid
@@ -1670,7 +2013,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Equipment price and water/power tariffs · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 54 – Billboards & Outdoor Advertising
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 52: Warehouses & Cold Storage](#day-52) · [Day 54: Billboards & Outdoor Advertising →](#day-54)
+
+### <a id="day-54"></a>Day 54 – Billboards & Outdoor Advertising
 *Thu 11 Feb · Master #59 · Physical Assets*
 
 - **Audience:** Small business / self-employed · **Capital band:** Mid
@@ -1697,7 +2042,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Municipal rules and fees · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 55 – Micro-SaaS
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 53: Laundromat](#day-53) · [Day 55: Micro-SaaS →](#day-55)
+
+### <a id="day-55"></a>Day 55 – Micro-SaaS
 *Fri 12 Feb · Master #64 · Digital Business*
 
 - **Audience:** Student / first-job, Salaried · **Capital band:** Low
@@ -1724,7 +2071,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** GST on software exports · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 56 – Diagnostic Centre Franchise
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 54: Billboards & Outdoor Advertising](#day-54) · [Day 56: Diagnostic Centre Franchise →](#day-56)
+
+### <a id="day-56"></a>Day 56 – Diagnostic Centre Franchise
 *Sat 13 Feb · Master #43 · Franchise & Dealership*
 
 - **Audience:** Small business / self-employed · **Capital band:** Mid–High
@@ -1751,7 +2100,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** State registration and licensing rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 57 – Peer-to-Peer Lending ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 55: Micro-SaaS](#day-55) · [Day 57: Peer-to-Peer Lending ⚠ →](#day-57)
+
+### <a id="day-57"></a>Day 57 – Peer-to-Peer Lending ⚠
 *Sun 14 Feb · Master #87 · Private Markets & Lending*
 
 - **Audience:** Salaried · **Capital band:** Low
@@ -1779,7 +2130,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 58 – Plantation Land (Teak, Sandalwood, Bamboo) ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 56: Diagnostic Centre Franchise](#day-56) · [Day 58: Plantation Land (Teak, Sandalwood, Bamboo) ⚠ →](#day-58)
+
+### <a id="day-58"></a>Day 58 – Plantation Land (Teak, Sandalwood, Bamboo) ⚠
 *Mon 15 Feb · Master #28 · Real Estate*
 
 - **Audience:** Farmer / rural, Salaried · **Capital band:** Mid
@@ -1807,7 +2160,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 59 – Ethereum ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 57: Peer-to-Peer Lending ⚠](#day-57) · [Day 59: Ethereum ⚠ →](#day-59)
+
+### <a id="day-59"></a>Day 59 – Ethereum ⚠
 *Tue 16 Feb · Master #90 · Frontier Themes*
 
 - **Audience:** Student / first-job, Salaried · **Capital band:** Micro–Low
@@ -1835,7 +2190,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 60 – Invoice Discounting (TReDS) ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 58: Plantation Land (Teak, Sandalwood, Bamboo) ⚠](#day-58) · [Day 60: Invoice Discounting (TReDS) ⚠ →](#day-60)
+
+### <a id="day-60"></a>Day 60 – Invoice Discounting (TReDS) ⚠
 *Wed 17 Feb · Master #12 · Bonds & Fixed Income*
 
 - **Audience:** Salaried, Small business / self-employed · **Capital band:** Mid
@@ -1863,7 +2220,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 61 – ONDC & E-commerce Selling
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 59: Ethereum ⚠](#day-59) · [Day 61: ONDC & E-commerce Selling →](#day-61)
+
+### <a id="day-61"></a>Day 61 – ONDC & E-commerce Selling
 *Thu 18 Feb · Master #65 · Digital Business*
 
 - **Audience:** Homemaker / women, Small business / self-employed, Student / first-job · **Capital band:** Low
@@ -1890,7 +2249,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** GST rules for e-commerce sellers · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 62 – Packaged Drinking Water Plant
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 60: Invoice Discounting (TReDS) ⚠](#day-60) · [Day 62: Packaged Drinking Water Plant →](#day-62)
+
+### <a id="day-62"></a>Day 62 – Packaged Drinking Water Plant
 *Fri 19 Feb · Master #39 · Small Business*
 
 - **Audience:** Small business / self-employed, Farmer / rural · **Capital band:** Mid
@@ -1917,7 +2278,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** BIS and FSSAI rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 63 – Dragon Fruit & Exotic Fruit Farming
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 61: ONDC & E-commerce Selling](#day-61) · [Day 63: Dragon Fruit & Exotic Fruit Farming →](#day-63)
+
+### <a id="day-63"></a>Day 63 – Dragon Fruit & Exotic Fruit Farming
 *Sat 20 Feb · Master #53 · Agriculture & Allied*
 
 - **Audience:** Farmer / rural · **Capital band:** Mid
@@ -1944,7 +2307,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Support schemes; current wholesale prices · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 64 – Construction Equipment Rental
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 62: Packaged Drinking Water Plant](#day-62) · [Day 64: Construction Equipment Rental →](#day-64)
+
+### <a id="day-64"></a>Day 64 – Construction Equipment Rental
 *Sun 21 Feb · Master #58 · Physical Assets*
 
 - **Audience:** Small business / self-employed, Farmer / rural · **Capital band:** High
@@ -1971,7 +2336,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Loan rate; rental rates · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 65 – Preschool Franchise
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 63: Dragon Fruit & Exotic Fruit Farming](#day-63) · [Day 65: Preschool Franchise →](#day-65)
+
+### <a id="day-65"></a>Day 65 – Preschool Franchise
 *Mon 22 Feb · Master #44 · Franchise & Dealership*
 
 - **Audience:** Homemaker / women, Small business / self-employed · **Capital band:** Mid
@@ -1998,7 +2365,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** State preschool rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 66 – Managed Farmland Ventures ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 64: Construction Equipment Rental](#day-64) · [Day 66: Managed Farmland Ventures ⚠ →](#day-66)
+
+### <a id="day-66"></a>Day 66 – Managed Farmland Ventures ⚠
 *Tue 23 Feb · New in V4 · Real Estate*
 
 - **Audience:** Salaried, NRI / overseas · **Capital band:** Mid–High
@@ -2026,7 +2395,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 67 – Student Housing & PG
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 65: Preschool Franchise](#day-65) · [Day 67: Student Housing & PG →](#day-67)
+
+### <a id="day-67"></a>Day 67 – Student Housing & PG
 *Wed 24 Feb · Master #27 · Real Estate*
 
 - **Audience:** Small business / self-employed, Salaried · **Capital band:** High
@@ -2053,7 +2424,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Local licensing and fire-safety rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 68 – NCDs & Corporate FDs
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 66: Managed Farmland Ventures ⚠](#day-66) · [Day 68: NCDs & Corporate FDs →](#day-68)
+
+### <a id="day-68"></a>Day 68 – NCDs & Corporate FDs
 *Thu 25 Feb · Master #13 · Bonds & Fixed Income*
 
 - **Audience:** Retiree / senior, Salaried · **Capital band:** Low–Mid
@@ -2080,7 +2453,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Rating scale; deposit-insurance exclusions · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 69 – Digital Products & Templates
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 67: Student Housing & PG](#day-67) · [Day 69: Digital Products & Templates →](#day-69)
+
+### <a id="day-69"></a>Day 69 – Digital Products & Templates
 *Fri 26 Feb · Master #66 · Digital Business*
 
 - **Audience:** Student / first-job, Homemaker / women · **Capital band:** Micro
@@ -2107,7 +2482,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** GST on digital products · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 70 – Venture Capital Funds
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 68: NCDs & Corporate FDs](#day-68) · [Day 70: Venture Capital Funds →](#day-70)
+
+### <a id="day-70"></a>Day 70 – Venture Capital Funds
 *Sat 27 Feb · Master #84 · Private Markets & Lending*
 
 - **Audience:** Salaried, Small business / self-employed · **Capital band:** High
@@ -2134,7 +2511,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** AIF minimum; carry rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 71 – Crude Oil & Natural Gas
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 69: Digital Products & Templates](#day-69) · [Day 71: Crude Oil & Natural Gas →](#day-71)
+
+### <a id="day-71"></a>Day 71 – Crude Oil & Natural Gas
 *Sun 28 Feb · Master #20 · Metals & Commodities*
 
 - **Audience:** Salaried, Small business / self-employed · **Capital band:** Low–Mid
@@ -2162,7 +2541,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Note:** V4 rework: the listed-ETF angle moved out of this series (see Series 2 parked angles).
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 72 – Cloud Kitchen
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 70: Venture Capital Funds](#day-70) · [Day 72: Cloud Kitchen →](#day-72)
+
+### <a id="day-72"></a>Day 72 – Cloud Kitchen
 *Mon 01 Mar · Master #33 · Small Business*
 
 - **Audience:** Small business / self-employed, Student / first-job · **Capital band:** Mid
@@ -2189,7 +2570,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** FSSAI rules; platform commission rates · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 73 – Jan Aushadhi Kendra
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 71: Crude Oil & Natural Gas](#day-71) · [Day 73: Jan Aushadhi Kendra →](#day-73)
+
+### <a id="day-73"></a>Day 73 – Jan Aushadhi Kendra
 *Tue 02 Mar · Master #35 · Small Business*
 
 - **Audience:** Small business / self-employed · **Capital band:** Mid
@@ -2216,7 +2599,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Official margin, incentives and application rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 74 – Rare Coins & Notes
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 72: Cloud Kitchen](#day-72) · [Day 74: Rare Coins & Notes →](#day-74)
+
+### <a id="day-74"></a>Day 74 – Rare Coins & Notes
 *Wed 03 Mar · Master #79 · Collectibles*
 
 - **Audience:** Retiree / senior, Salaried · **Capital band:** Low–Mid
@@ -2243,7 +2628,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Import and ownership rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 75 – AI Startup Funding: Syndicates & Crowdfunding Reality
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 73: Jan Aushadhi Kendra](#day-73) · [Day 75: AI Startup Funding: Syndicates & Crowdfunding Reality →](#day-75)
+
+### <a id="day-75"></a>Day 75 – AI Startup Funding: Syndicates & Crowdfunding Reality
 *Thu 04 Mar · New in V4 · Private Markets & Lending*
 
 - **Audience:** Salaried, Small business / self-employed, NRI / overseas · **Capital band:** High
@@ -2270,12 +2657,16 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Minimum tickets; crowdfunding rules; accredited-investor definition · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 74: Rare Coins & Notes](#day-74) · [Day 76: Agri-Drone Spraying Services →](#day-76)
+
 ---
 
-## PHASE 4: Advanced & Niche (Days 76–95)
+## <a id="phase-4"></a>PHASE 4: Advanced & Niche (Days 76–95)
 *Higher-ticket and specialised topics.*
 
-### Day 76 – Agri-Drone Spraying Services
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
+### <a id="day-76"></a>Day 76 – Agri-Drone Spraying Services
 *Fri 05 Mar · Master #54 · Agriculture & Allied*
 
 - **Audience:** Farmer / rural, Student / first-job · **Capital band:** Mid
@@ -2302,7 +2693,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** DGCA rules and subsidies · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 77 – Domain Name Investing
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 75: AI Startup Funding: Syndicates & Crowdfunding Reality](#day-75) · [Day 77: Domain Name Investing →](#day-77)
+
+### <a id="day-77"></a>Day 77 – Domain Name Investing
 *Sat 06 Mar · Master #63 · Digital Business*
 
 - **Audience:** Student / first-job, Small business / self-employed · **Capital band:** Micro–Low
@@ -2329,7 +2722,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Trademark dispute rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 78 – Annuity Plans
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 76: Agri-Drone Spraying Services](#day-76) · [Day 78: Annuity Plans →](#day-78)
+
+### <a id="day-78"></a>Day 78 – Annuity Plans
 *Sun 07 Mar · Master #73 · Retirement & Insurance*
 
 - **Audience:** Retiree / senior · **Capital band:** Mid–High
@@ -2356,7 +2751,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Current annuity rates; tax rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 79 – QSR Franchise (Quick-Service Restaurant)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 77: Domain Name Investing](#day-77) · [Day 79: QSR Franchise (Quick-Service Restaurant) →](#day-79)
+
+### <a id="day-79"></a>Day 79 – QSR Franchise (Quick-Service Restaurant)
 *Mon 08 Mar · Master #47 · Franchise & Dealership*
 
 - **Audience:** Small business / self-employed · **Capital band:** High
@@ -2383,7 +2780,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Brand's fee and royalty schedule · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 80 – State Development Loans (SDLs)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 78: Annuity Plans](#day-78) · [Day 80: State Development Loans (SDLs) →](#day-80)
+
+### <a id="day-80"></a>Day 80 – State Development Loans (SDLs)
 *Tue 09 Mar · Master #9 · Bonds & Fixed Income*
 
 - **Audience:** Retiree / senior, Salaried · **Capital band:** Low–Mid
@@ -2410,7 +2809,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Current spreads; retail access route · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 81 – Print-on-Demand
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 79: QSR Franchise (Quick-Service Restaurant)](#day-79) · [Day 81: Print-on-Demand →](#day-81)
+
+### <a id="day-81"></a>Day 81 – Print-on-Demand
 *Wed 10 Mar · Master #67 · Digital Business*
 
 - **Audience:** Student / first-job, Homemaker / women · **Capital band:** Micro
@@ -2437,7 +2838,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Platform pricing · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 82 – Vintage Watches
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 80: State Development Loans (SDLs)](#day-80) · [Day 82: Vintage Watches →](#day-82)
+
+### <a id="day-82"></a>Day 82 – Vintage Watches
 *Thu 11 Mar · Master #80 · Collectibles*
 
 - **Audience:** Salaried, NRI / overseas · **Capital band:** High
@@ -2464,7 +2867,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Import duty; GST · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 83 – Self-Storage Units
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 81: Print-on-Demand](#day-81) · [Day 83: Self-Storage Units →](#day-83)
+
+### <a id="day-83"></a>Day 83 – Self-Storage Units
 *Fri 12 Mar · Master #60 · Physical Assets*
 
 - **Audience:** Small business / self-employed · **Capital band:** Mid–High
@@ -2491,7 +2896,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Local zoning · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 84 – AIFs (Private Equity & Real-Asset Funds)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 82: Vintage Watches](#day-82) · [Day 84: AIFs (Private Equity & Real-Asset Funds) →](#day-84)
+
+### <a id="day-84"></a>Day 84 – AIFs (Private Equity & Real-Asset Funds)
 *Sat 13 Mar · Master #86 · Private Markets & Lending*
 
 - **Audience:** Salaried, Small business / self-employed, NRI / overseas · **Capital band:** High
@@ -2519,7 +2926,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Note:** V4 rework: PMS (listed-stock portfolios) moved out of this series (see Series 2 parked angles).
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 85 – AI Automation Agency
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 83: Self-Storage Units](#day-83) · [Day 85: AI Automation Agency →](#day-85)
+
+### <a id="day-85"></a>Day 85 – AI Automation Agency
 *Sun 14 Mar · Master #68 · Digital Business*
 
 - **Audience:** Student / first-job, Salaried · **Capital band:** Micro–Low
@@ -2546,7 +2955,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Tool pricing; GST on services · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 86 – GPU & Compute Rental
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 84: AIFs (Private Equity & Real-Asset Funds)](#day-84) · [Day 86: GPU & Compute Rental →](#day-86)
+
+### <a id="day-86"></a>Day 86 – GPU & Compute Rental
 *Mon 15 Mar · New in V4 · Physical Assets*
 
 - **Audience:** Salaried, Small business / self-employed · **Capital band:** High
@@ -2573,7 +2984,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Hardware prices; hourly rates; import duties · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 87 – LPG Distributorship
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 85: AI Automation Agency](#day-85) · [Day 87: LPG Distributorship →](#day-87)
+
+### <a id="day-87"></a>Day 87 – LPG Distributorship
 *Tue 16 Mar · Master #46 · Franchise & Dealership*
 
 - **Audience:** Small business / self-employed · **Capital band:** High
@@ -2600,7 +3013,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** B · **Re-verify:** Current commission and capital norms · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 88 – Commodity Futures on MCX ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 86: GPU & Compute Rental](#day-86) · [Day 88: Commodity Futures on MCX ⚠ →](#day-88)
+
+### <a id="day-88"></a>Day 88 – Commodity Futures on MCX ⚠
 *Wed 17 Mar · Master #19 · Metals & Commodities*
 
 - **Audience:** Salaried · **Capital band:** Low–Mid
@@ -2628,7 +3043,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 89 – Perpetual Bonds (AT1) ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 87: LPG Distributorship](#day-87) · [Day 89: Perpetual Bonds (AT1) ⚠ →](#day-89)
+
+### <a id="day-89"></a>Day 89 – Perpetual Bonds (AT1) ⚠
 *Thu 18 Mar · Master #14 · Bonds & Fixed Income*
 
 - **Audience:** Retiree / senior, Salaried · **Capital band:** High
@@ -2656,7 +3073,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 90 – Art Investment
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 88: Commodity Futures on MCX ⚠](#day-88) · [Day 90: Art Investment →](#day-90)
+
+### <a id="day-90"></a>Day 90 – Art Investment
 *Fri 19 Mar · Master #81 · Collectibles*
 
 - **Audience:** NRI / overseas, Salaried · **Capital band:** Mid–High
@@ -2683,7 +3102,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Fractional-ownership rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 91 – Revenue-Based Financing
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 89: Perpetual Bonds (AT1) ⚠](#day-89) · [Day 91: Revenue-Based Financing →](#day-91)
+
+### <a id="day-91"></a>Day 91 – Revenue-Based Financing
 *Sat 20 Mar · Master #88 · Private Markets & Lending*
 
 - **Audience:** Small business / self-employed, Salaried · **Capital band:** Mid
@@ -2710,7 +3131,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Investor eligibility · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 92 – Carbon Credits ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 90: Art Investment](#day-90) · [Day 92: Carbon Credits ⚠ →](#day-92)
+
+### <a id="day-92"></a>Day 92 – Carbon Credits ⚠
 *Sun 21 Mar · Master #95 · Frontier Themes*
 
 - **Audience:** Small business / self-employed, Salaried · **Capital band:** Mid
@@ -2738,7 +3161,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 93 – Overseas Property (Dubai & Others) ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 91: Revenue-Based Financing](#day-91) · [Day 93: Overseas Property (Dubai & Others) ⚠ →](#day-93)
+
+### <a id="day-93"></a>Day 93 – Overseas Property (Dubai & Others) ⚠
 *Mon 22 Mar · Master #78 · Global Investing*
 
 - **Audience:** NRI / overseas, Salaried · **Capital band:** High
@@ -2766,7 +3191,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 94 – Classic & Vintage Cars
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 92: Carbon Credits ⚠](#day-92) · [Day 94: Classic & Vintage Cars →](#day-94)
+
+### <a id="day-94"></a>Day 94 – Classic & Vintage Cars
 *Tue 23 Mar · Master #82 · Collectibles*
 
 - **Audience:** Salaried, NRI / overseas · **Capital band:** High
@@ -2793,7 +3220,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Vintage-vehicle and import rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 95 – Fitness Studio
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 93: Overseas Property (Dubai & Others) ⚠](#day-93) · [Day 95: Fitness Studio →](#day-95)
+
+### <a id="day-95"></a>Day 95 – Fitness Studio
 *Wed 24 Mar · Master #40 · Small Business*
 
 - **Audience:** Small business / self-employed, Student / first-job · **Capital band:** Mid
@@ -2820,12 +3249,16 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** C · **Re-verify:** Local rents; franchise terms · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 94: Classic & Vintage Cars](#day-94) · [Day 96: Micro-Investing (Start with ₹100) →](#day-96)
+
 ---
 
-## PHASE 5: Finale (Days 96–100)
+## <a id="phase-5"></a>PHASE 5: Finale (Days 96–100)
 *Start small, park cash, close the series.*
 
-### Day 96 – Micro-Investing (Start with ₹100)
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
+### <a id="day-96"></a>Day 96 – Micro-Investing (Start with ₹100)
 *Thu 25 Mar · Master #96 · Small-Ticket Starters*
 
 - **Audience:** Student / first-job, Homemaker / women · **Capital band:** Micro
@@ -2853,7 +3286,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Note:** V4 rework: equity-linked micro-investing moved out of this series (see Series 2 parked angles).
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 97 – Sukanya Samriddhi Yojana
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 95: Fitness Studio](#day-95) · [Day 97: Sukanya Samriddhi Yojana →](#day-97)
+
+### <a id="day-97"></a>Day 97 – Sukanya Samriddhi Yojana
 *Fri 26 Mar · Master #97 · Small-Ticket Starters*
 
 - **Audience:** Homemaker / women, Salaried, Farmer / rural · **Capital band:** Micro–Low
@@ -2880,7 +3315,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Current rate; deposit limit; tax status · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 98 – Liquid Funds
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 96: Micro-Investing (Start with ₹100)](#day-96) · [Day 98: Liquid Funds →](#day-98)
+
+### <a id="day-98"></a>Day 98 – Liquid Funds
 *Sat 27 Mar · Master #98 · Cash Management*
 
 - **Audience:** Salaried, Small business / self-employed, Retiree / senior · **Capital band:** Low–Mid
@@ -2907,7 +3344,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Tax and exit loads · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 99 – Sweep-In Fixed Deposits
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 97: Sukanya Samriddhi Yojana](#day-97) · [Day 99: Sweep-In Fixed Deposits →](#day-99)
+
+### <a id="day-99"></a>Day 99 – Sweep-In Fixed Deposits
 *Sun 28 Mar · Master #99 · Cash Management*
 
 - **Audience:** Salaried, Retiree / senior · **Capital band:** Low–Mid
@@ -2934,7 +3373,9 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Data status:** A · **Re-verify:** Rates and penalties · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 100 – Treasury Bills
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 98: Liquid Funds](#day-98) · [Day 100: Treasury Bills →](#day-100)
+
+### <a id="day-100"></a>Day 100 – Treasury Bills
 *Mon 29 Mar · Master #100 · Cash Management*
 
 - **Audience:** Retiree / senior, Salaried · **Capital band:** Low–Mid
@@ -2962,10 +3403,16 @@ Valuation (price = earnings × multiple) and operating leverage in miners were o
 - **Note:** Closer: end with a series recap pointing viewers to the topic that fits their money.
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 99: Sweep-In Fixed Deposits](#day-99) · [Series closer →](#series-closer)
+
 ---
 
-## Series closer
+## <a id="series-closer"></a>Series closer
 
 After Day 100, post one recap Short: **"Which of these 100 fits your money?"**, grouped by audience segment and capital level (Micro, Low, Mid, High). Use the verdict categories above so viewers see which ideas are mainstream, conditional, expert-only or to avoid. Then announce the next series (see `SERIES-2-STOCKS-MARKETS-ROADMAP.md`).
 
 *V4: stock and listed-market topics moved to Series 2; 21 new topics added; audience tags on every day. See the change log and quality audit.*
+
+---
+
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)

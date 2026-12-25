@@ -1,16 +1,245 @@
-# 100 Days of Investments: Roadmap V3 (Day 1 → Day 100)
+# <a id="top"></a>100 Days of Investments: Roadmap V3 (Day 1 → Day 100)
 
 **Prepared:** 23 Dec 2026 · **Based on:** V2 day-wise roadmap (same topics, same order) · **Posting assumption:** one Short per day, Day 3 = Mon 21 Dec 2026, Day 100 = Sun 28 Mar 2027
 **Published:** Day 1 Dividend Stocks, Day 2 Agricultural Land (kept here as a retro-audit so the series stays consistent)
 
-## Read this first: what the numbers are, and are not
+## <a id="index"></a>📑 Index
+
+**Jump to:** [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
+**Companion docs:** [Change log](100-DAYS-CHANGE-LOG-V3.md) · [Data gaps](100-DAYS-DATA-GAPS-V3.md) · [Quality audit](100-DAYS-QUALITY-AUDIT-V3.md)
+
+**Before you script:** [Read this first](#read-this-first) · [Short structure](#short-structure) · [Verdict categories](#verdict-categories) · [Concept ownership](#concept-ownership)
+
+**All days (click a title):**
+
+| Days 1–50 | Days 51–100 |
+|---|---|
+| [1. Dividend Stocks](#day-1) | [51. Mushroom Farming](#day-51) |
+| [2. Agricultural Land](#day-2) | [52. Gold Mining Companies](#day-52) |
+| [3. Vending Machine Business](#day-3) | [53. Micro-SaaS](#day-53) |
+| [4. ATM Business ⚠](#day-4) | [54. Diagnostic Centre Franchise](#day-54) |
+| [5. Bitcoin ⚠](#day-5) | [55. Peer-to-Peer Lending ⚠](#day-55) |
+| [6. Demergers & Spin-offs](#day-6) | [56. Data Centres](#day-56) |
+| [7. Cloud Kitchen](#day-7) | [57. Plantation Land (Teak, Sandalwood, Bamboo) ⚠](#day-57) |
+| [8. Bank Auction Properties ⚠](#day-8) | [58. Ethereum ⚠](#day-58) |
+| [9. Silver](#day-9) | [59. Invoice Discounting (TReDS) ⚠](#day-59) |
+| [10. Shrimp & Aquaculture Farming ⚠](#day-10) | [60. ONDC & E-commerce Selling](#day-60) |
+| [11. US Stocks via the LRS Route](#day-11) | [61. Packaged Drinking Water Plant](#day-61) |
+| [12. Joint Development Agreements](#day-12) | [62. Global REITs](#day-62) |
+| [13. Share Buybacks](#day-13) | [63. Dragon Fruit & Exotic Fruit Farming](#day-63) |
+| [14. Mobile Tower Leasing ⚠](#day-14) | [64. Construction Equipment Rental](#day-64) |
+| [15. National Pension System](#day-15) | [65. Open Offers & Delisting Events](#day-65) |
+| [16. AI Infrastructure Boom](#day-16) | [66. Preschool Franchise](#day-66) |
+| [17. Rooftop & Land Solar](#day-17) | [67. Critical Minerals & Rare Earths](#day-67) |
+| [18. RBI Retail Direct Government Securities](#day-18) | [68. Student Housing & PG](#day-68) |
+| [19. Dairy Farming](#day-19) | [69. NCDs & Corporate FDs](#day-69) |
+| [20. REITs](#day-20) | [70. Digital Products & Templates](#day-70) |
+| [21. Amul Parlour Franchise](#day-21) | [71. Venture Capital Funds](#day-71) |
+| [22. Digital Gold ⚠](#day-22) | [72. Crude Oil & Natural Gas](#day-72) |
+| [23. Public Provident Fund](#day-23) | [73. Jan Aushadhi Kendra](#day-73) |
+| [24. Pre-Leased Commercial Property](#day-24) | [74. Rare Coins & Notes](#day-74) |
+| [25. Buying & Flipping Websites](#day-25) | [75. Toll Roads & Airports](#day-75) |
+| [26. Holding Company Discount](#day-26) | [76. Agri-Drone Spraying Services](#day-76) |
+| [27. Common Service Centre (CSC)](#day-27) | [77. Annuity Plans](#day-77) |
+| [28. Unlisted & Pre-IPO Shares ⚠](#day-28) | [78. QSR Franchise (Quick-Service Restaurant)](#day-78) |
+| [29. Goat Farming](#day-29) | [79. Space Economy](#day-79) |
+| [30. EPF vs VPF](#day-30) | [80. State Development Loans (SDLs)](#day-80) |
+| [31. EV Fleet Leasing](#day-31) | [81. Print-on-Demand](#day-81) |
+| [32. Target Maturity Funds](#day-32) | [82. Vintage Watches](#day-82) |
+| [33. US Index Investing (S&P 500 & Nasdaq 100)](#day-33) | [83. Self-Storage Units](#day-83) |
+| [34. EV Charging Station](#day-34) | [84. PMS & AIFs (Private Equity)](#day-84) |
+| [35. SM REITs (Fractional Commercial Property)](#day-35) | [85. AI Automation Agency](#day-85) |
+| [36. SME IPOs ⚠](#day-36) | [86. LPG Distributorship](#day-86) |
+| [37. Petrol Pump Dealership](#day-37) | [87. Commodity Futures on MCX ⚠](#day-87) |
+| [38. EV & Battery Ecosystem](#day-38) | [88. Perpetual Bonds (AT1) ⚠](#day-88) |
+| [39. ULIP](#day-39) | [89. Art Investment](#day-89) |
+| [40. Copper](#day-40) | [90. Revenue-Based Financing](#day-90) |
+| [41. Beekeeping](#day-41) | [91. Carbon Credits ⚠](#day-91) |
+| [42. InvITs](#day-42) | [92. Overseas Property (Dubai & Others) ⚠](#day-92) |
+| [43. Domain Name Investing](#day-43) | [93. Classic & Vintage Cars](#day-93) |
+| [44. Banking Correspondent (BC) Agent](#day-44) | [94. Fitness Studio](#day-94) |
+| [45. Angel Investing](#day-45) | [95. GIFT City Investing](#day-95) |
+| [46. Warehouses & Cold Storage](#day-46) | [96. Micro-Investing (Start with ₹100)](#day-96) |
+| [47. Laundromat](#day-47) | [97. Sukanya Samriddhi Yojana](#day-97) |
+| [48. Tax-Free Bonds](#day-48) | [98. Liquid Funds](#day-98) |
+| [49. Billboards & Outdoor Advertising](#day-49) | [99. Sweep-In Fixed Deposits](#day-99) |
+| [50. Securities Lending & Borrowing (SLB)](#day-50) | [100. Treasury Bills](#day-100) |
+
+Legend: ⚠ = add a fraud / loss warning to the Short · Data status A/B/C as defined in *Read this first* · Verdicts are provisional personal judgement.
+
+<details>
+<summary><b>Published (Days 1–2)</b> · 2 topics</summary>
+
+[Go to section](#published)
+
+| Day | Topic | ⚠ | Data | Provisional verdict |
+|---:|---|:-:|:-:|---|
+| 1 | [Dividend Stocks](#day-1) |  | A | Worth considering only under specific conditions |
+| 2 | [Agricultural Land](#day-2) |  | B | Worth considering only under specific conditions |
+
+</details>
+
+<details>
+<summary><b>PHASE 1: Hook Phase (Days 3–16)</b> · 14 topics</summary>
+
+[Go to section](#phase-1)
+
+| Day | Topic | ⚠ | Data | Provisional verdict |
+|---:|---|:-:|:-:|---|
+| 3 | [Vending Machine Business](#day-3) |  | C | Worth considering only under specific conditions |
+| 4 | [ATM Business](#day-4) | ⚠ | B | High risk / avoid |
+| 5 | [Bitcoin](#day-5) | ⚠ | A | Suitable only for experienced investors |
+| 6 | [Demergers & Spin-offs](#day-6) |  | A | Worth considering only under specific conditions |
+| 7 | [Cloud Kitchen](#day-7) |  | C | Worth considering only under specific conditions |
+| 8 | [Bank Auction Properties](#day-8) | ⚠ | B | Suitable only for experienced investors |
+| 9 | [Silver](#day-9) |  | A | Worth considering only under specific conditions |
+| 10 | [Shrimp & Aquaculture Farming](#day-10) | ⚠ | B | Suitable only for experienced investors |
+| 11 | [US Stocks via the LRS Route](#day-11) |  | A | Worth considering only under specific conditions |
+| 12 | [Joint Development Agreements](#day-12) |  | B | Worth considering only under specific conditions |
+| 13 | [Share Buybacks](#day-13) |  | A | Worth considering only under specific conditions |
+| 14 | [Mobile Tower Leasing](#day-14) | ⚠ | B | High risk / avoid |
+| 15 | [National Pension System](#day-15) |  | A | Worth considering |
+| 16 | [AI Infrastructure Boom](#day-16) |  | A | Suitable only for experienced investors |
+
+</details>
+
+<details>
+<summary><b>PHASE 2: Core Builder (Days 17–44)</b> · 28 topics</summary>
+
+[Go to section](#phase-2)
+
+| Day | Topic | ⚠ | Data | Provisional verdict |
+|---:|---|:-:|:-:|---|
+| 17 | [Rooftop & Land Solar](#day-17) |  | A | Worth considering |
+| 18 | [RBI Retail Direct Government Securities](#day-18) |  | A | Worth considering |
+| 19 | [Dairy Farming](#day-19) |  | B | Worth considering only under specific conditions |
+| 20 | [REITs](#day-20) |  | A | Worth considering |
+| 21 | [Amul Parlour Franchise](#day-21) |  | B | Worth considering only under specific conditions |
+| 22 | [Digital Gold](#day-22) | ⚠ | B | Worth considering only under specific conditions |
+| 23 | [Public Provident Fund](#day-23) |  | A | Worth considering |
+| 24 | [Pre-Leased Commercial Property](#day-24) |  | B | Worth considering only under specific conditions |
+| 25 | [Buying & Flipping Websites](#day-25) |  | C | Suitable only for experienced investors |
+| 26 | [Holding Company Discount](#day-26) |  | A | Suitable only for experienced investors |
+| 27 | [Common Service Centre (CSC)](#day-27) |  | C | Not attractive at current economics |
+| 28 | [Unlisted & Pre-IPO Shares](#day-28) | ⚠ | B | Suitable only for experienced investors |
+| 29 | [Goat Farming](#day-29) |  | B | Worth considering only under specific conditions |
+| 30 | [EPF vs VPF](#day-30) |  | A | Worth considering only under specific conditions |
+| 31 | [EV Fleet Leasing](#day-31) |  | C | Suitable only for experienced investors |
+| 32 | [Target Maturity Funds](#day-32) |  | A | Worth considering |
+| 33 | [US Index Investing (S&P 500 & Nasdaq 100)](#day-33) |  | A | Worth considering |
+| 34 | [EV Charging Station](#day-34) |  | C | Worth considering only under specific conditions |
+| 35 | [SM REITs (Fractional Commercial Property)](#day-35) |  | B | Worth considering only under specific conditions |
+| 36 | [SME IPOs](#day-36) | ⚠ | A | Suitable only for experienced investors |
+| 37 | [Petrol Pump Dealership](#day-37) |  | B | Worth considering only under specific conditions |
+| 38 | [EV & Battery Ecosystem](#day-38) |  | A | Worth considering only under specific conditions |
+| 39 | [ULIP](#day-39) |  | A | Worth considering only under specific conditions |
+| 40 | [Copper](#day-40) |  | B | Suitable only for experienced investors |
+| 41 | [Beekeeping](#day-41) |  | B | Worth considering only under specific conditions |
+| 42 | [InvITs](#day-42) |  | A | Worth considering only under specific conditions |
+| 43 | [Domain Name Investing](#day-43) |  | C | Not attractive at current economics |
+| 44 | [Banking Correspondent (BC) Agent](#day-44) |  | C | Not attractive at current economics |
+
+</details>
+
+<details>
+<summary><b>PHASE 3: Depth & Variety (Days 45–72)</b> · 28 topics</summary>
+
+[Go to section](#phase-3)
+
+| Day | Topic | ⚠ | Data | Provisional verdict |
+|---:|---|:-:|:-:|---|
+| 45 | [Angel Investing](#day-45) |  | B | Suitable only for experienced investors |
+| 46 | [Warehouses & Cold Storage](#day-46) |  | C | Suitable only for experienced investors |
+| 47 | [Laundromat](#day-47) |  | C | Not attractive at current economics |
+| 48 | [Tax-Free Bonds](#day-48) |  | A | Worth considering only under specific conditions |
+| 49 | [Billboards & Outdoor Advertising](#day-49) |  | C | Suitable only for experienced investors |
+| 50 | [Securities Lending & Borrowing (SLB)](#day-50) |  | B | Not attractive at current economics |
+| 51 | [Mushroom Farming](#day-51) |  | B | Worth considering only under specific conditions |
+| 52 | [Gold Mining Companies](#day-52) |  | B | Suitable only for experienced investors |
+| 53 | [Micro-SaaS](#day-53) |  | C | Suitable only for experienced investors |
+| 54 | [Diagnostic Centre Franchise](#day-54) |  | C | Worth considering only under specific conditions |
+| 55 | [Peer-to-Peer Lending](#day-55) | ⚠ | B | High risk / avoid |
+| 56 | [Data Centres](#day-56) |  | B | Suitable only for experienced investors |
+| 57 | [Plantation Land (Teak, Sandalwood, Bamboo)](#day-57) | ⚠ | C | Worth considering only under specific conditions |
+| 58 | [Ethereum](#day-58) | ⚠ | A | Suitable only for experienced investors |
+| 59 | [Invoice Discounting (TReDS)](#day-59) | ⚠ | B | Suitable only for experienced investors |
+| 60 | [ONDC & E-commerce Selling](#day-60) |  | C | Worth considering only under specific conditions |
+| 61 | [Packaged Drinking Water Plant](#day-61) |  | C | Worth considering only under specific conditions |
+| 62 | [Global REITs](#day-62) |  | A | Worth considering only under specific conditions |
+| 63 | [Dragon Fruit & Exotic Fruit Farming](#day-63) |  | B | Worth considering only under specific conditions |
+| 64 | [Construction Equipment Rental](#day-64) |  | C | Suitable only for experienced investors |
+| 65 | [Open Offers & Delisting Events](#day-65) |  | A | Worth considering only under specific conditions |
+| 66 | [Preschool Franchise](#day-66) |  | C | Worth considering only under specific conditions |
+| 67 | [Critical Minerals & Rare Earths](#day-67) |  | B | Suitable only for experienced investors |
+| 68 | [Student Housing & PG](#day-68) |  | C | Worth considering only under specific conditions |
+| 69 | [NCDs & Corporate FDs](#day-69) |  | A | Worth considering only under specific conditions |
+| 70 | [Digital Products & Templates](#day-70) |  | C | Worth considering only under specific conditions |
+| 71 | [Venture Capital Funds](#day-71) |  | B | Suitable only for experienced investors |
+| 72 | [Crude Oil & Natural Gas](#day-72) |  | B | Suitable only for experienced investors |
+
+</details>
+
+<details>
+<summary><b>PHASE 4: Advanced & Niche (Days 73–95)</b> · 23 topics</summary>
+
+[Go to section](#phase-4)
+
+| Day | Topic | ⚠ | Data | Provisional verdict |
+|---:|---|:-:|:-:|---|
+| 73 | [Jan Aushadhi Kendra](#day-73) |  | B | Worth considering only under specific conditions |
+| 74 | [Rare Coins & Notes](#day-74) |  | C | Not attractive at current economics |
+| 75 | [Toll Roads & Airports](#day-75) |  | A | Worth considering only under specific conditions |
+| 76 | [Agri-Drone Spraying Services](#day-76) |  | C | Worth considering only under specific conditions |
+| 77 | [Annuity Plans](#day-77) |  | A | Worth considering only under specific conditions |
+| 78 | [QSR Franchise (Quick-Service Restaurant)](#day-78) |  | C | Worth considering only under specific conditions |
+| 79 | [Space Economy](#day-79) |  | B | Suitable only for experienced investors |
+| 80 | [State Development Loans (SDLs)](#day-80) |  | A | Worth considering only under specific conditions |
+| 81 | [Print-on-Demand](#day-81) |  | C | Not attractive at current economics |
+| 82 | [Vintage Watches](#day-82) |  | C | Suitable only for experienced investors |
+| 83 | [Self-Storage Units](#day-83) |  | C | Suitable only for experienced investors |
+| 84 | [PMS & AIFs (Private Equity)](#day-84) |  | A | Worth considering only under specific conditions |
+| 85 | [AI Automation Agency](#day-85) |  | C | Worth considering only under specific conditions |
+| 86 | [LPG Distributorship](#day-86) |  | B | Worth considering only under specific conditions |
+| 87 | [Commodity Futures on MCX](#day-87) | ⚠ | A | High risk / avoid |
+| 88 | [Perpetual Bonds (AT1)](#day-88) | ⚠ | A | High risk / avoid |
+| 89 | [Art Investment](#day-89) |  | C | Suitable only for experienced investors |
+| 90 | [Revenue-Based Financing](#day-90) |  | C | Suitable only for experienced investors |
+| 91 | [Carbon Credits](#day-91) | ⚠ | C | High risk / avoid |
+| 92 | [Overseas Property (Dubai & Others)](#day-92) | ⚠ | B | Suitable only for experienced investors |
+| 93 | [Classic & Vintage Cars](#day-93) |  | C | Not attractive at current economics |
+| 94 | [Fitness Studio](#day-94) |  | C | Worth considering only under specific conditions |
+| 95 | [GIFT City Investing](#day-95) |  | B | Suitable only for experienced investors |
+
+</details>
+
+<details>
+<summary><b>PHASE 5: Finale (Days 96–100)</b> · 5 topics</summary>
+
+[Go to section](#phase-5)
+
+| Day | Topic | ⚠ | Data | Provisional verdict |
+|---:|---|:-:|:-:|---|
+| 96 | [Micro-Investing (Start with ₹100)](#day-96) |  | A | Worth considering |
+| 97 | [Sukanya Samriddhi Yojana](#day-97) |  | A | Worth considering |
+| 98 | [Liquid Funds](#day-98) |  | A | Worth considering |
+| 99 | [Sweep-In Fixed Deposits](#day-99) |  | A | Worth considering |
+| 100 | [Treasury Bills](#day-100) |  | A | Worth considering |
+
+</details>
+
+[Series closer](#series-closer)
+
+---
+
+## <a id="read-this-first"></a>Read this first: what the numbers are, and are not
 
 - Every ₹ figure in a **Financial calculation** line is an **illustrative round number chosen to show the method**. It is **not market data**. Replace each with a verified quote or filing before you script.
 - Inputs marked **(verify)** are rules, rates, limits or taxes that change. **No live rule, rate or tax figure has been verified in this version.** Each day lists what to re-verify and has a "Verified on: ____" line to fill in.
 - **Provisional verdicts are personal judgement** based on the illustrative maths. Confirm or change them after research.
 - **Data status:** **A** = official or primary data is publicly available · **B** = partly available, some inputs need primary research · **C** = reliable economics are not public; the maths is illustrative until you get operator or quote data.
 
-## Short structure (30–45 seconds, one central takeaway)
+## <a id="short-structure"></a>Short structure (30–45 seconds, one central takeaway)
 
 | Seconds | Beat | Source in this file |
 |---|---|---|
@@ -22,11 +251,11 @@
 
 The "What to cover" list is for **research and supporting notes**. Do not read all four points in the Short.
 
-## Verdict categories
+## <a id="verdict-categories"></a>Verdict categories
 
 Worth considering · Worth considering only under specific conditions · Suitable only for experienced investors · High risk / avoid · Not attractive at current economics
 
-## Concept ownership (explain once, then reference in one line)
+## <a id="concept-ownership"></a>Concept ownership (explain once, then reference in one line)
 
 | Concept | Explain fully on | Reference only on |
 |---|---|---|
@@ -42,12 +271,16 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 | Advance-fee and fake-offer warning | Day 4 (ATM Business) | Day 14, Day 57 |
 | Operating leverage in miners | Day 52 (Gold Mining Companies) | Day 67 |
 
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
 ---
 
-## PUBLISHED
+## <a id="published"></a>PUBLISHED
 *Retro-audit only.*
 
-### Day 1 – Dividend Stocks (published)
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
+### <a id="day-1"></a>Day 1 – Dividend Stocks (published)
 *Sat 19 Dec · Master #1 · Stock Special Situations*
 
 - **Hook:** Companies that pay you just for holding. So why do some "high-yield" stocks wreck portfolios?
@@ -74,7 +307,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Note:** Already published (Day 1). Retro-audit only; use for a Part 2 or a correction if any rule has changed.
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 2 – Agricultural Land (published)
+[↑ Back to top](#top) · [☰ Index](#index) · [Day 2: Agricultural Land →](#day-2)
+
+### <a id="day-2"></a>Day 2 – Agricultural Land (published)
 *Sun 20 Dec · Master #21 · Real Estate*
 
 - **Hook:** Land never goes out of fashion. So why does a "safe" plot sometimes earn less than an FD?
@@ -101,13 +336,17 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Note:** Already published (Day 2). Retro-audit only.
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 1: Dividend Stocks](#day-1) · [Day 3: Vending Machine Business →](#day-3)
+
 
 ---
 
-## PHASE 1: Hook Phase (Days 3–16)
+## <a id="phase-1"></a>PHASE 1: Hook Phase (Days 3–16)
 *Strongest curiosity topics first.*
 
-### Day 3 – Vending Machine Business
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
+### <a id="day-3"></a>Day 3 – Vending Machine Business
 *Mon 21 Dec · Master #34 · Small Business*
 
 - **Hook:** A machine that sells while you sleep. So why does 25 sales a day lose money?
@@ -133,7 +372,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** FSSAI rules for vending; machine prices · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 4 – ATM Business ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 2: Agricultural Land](#day-2) · [Day 4: ATM Business ⚠ →](#day-4)
+
+### <a id="day-4"></a>Day 4 – ATM Business ⚠
 *Tue 22 Dec · Master #55 · Physical Assets*
 
 - **Hook:** ATM franchise ads promise ₹50,000 a month. So who actually earns?
@@ -160,7 +401,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 5 – Bitcoin ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 3: Vending Machine Business](#day-3) · [Day 5: Bitcoin ⚠ →](#day-5)
+
+### <a id="day-5"></a>Day 5 – Bitcoin ⚠
 *Wed 23 Dec · Master #89 · Frontier Themes*
 
 - **Hook:** Double your money and keep ₹70,000. Lose 60% and keep the whole loss. Is that a fair bet?
@@ -187,7 +430,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 6 – Demergers & Spin-offs
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 4: ATM Business ⚠](#day-4) · [Day 6: Demergers & Spin-offs →](#day-6)
+
+### <a id="day-6"></a>Day 6 – Demergers & Spin-offs
 *Thu 24 Dec · Master #2 · Stock Special Situations*
 
 - **Hook:** You get shares of a brand-new company for free. So why do some holders still lose money?
@@ -213,7 +458,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Tax treatment of demerged shares; cost-of-acquisition split rule · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 7 – Cloud Kitchen
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 5: Bitcoin ⚠](#day-5) · [Day 7: Cloud Kitchen →](#day-7)
+
+### <a id="day-7"></a>Day 7 – Cloud Kitchen
 *Fri 25 Dec · Master #33 · Small Business*
 
 - **Hook:** A restaurant with no seats. So why can 1,500 orders a month still mean a loss?
@@ -239,7 +486,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** FSSAI rules; platform commission rates · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 8 – Bank Auction Properties ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 6: Demergers & Spin-offs](#day-6) · [Day 8: Bank Auction Properties ⚠ →](#day-8)
+
+### <a id="day-8"></a>Day 8 – Bank Auction Properties ⚠
 *Sat 26 Dec · Master #23 · Real Estate*
 
 - **Hook:** Property cheaper than market. So why do some buyers pay and then wait years to enter?
@@ -266,7 +515,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 9 – Silver
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 7: Cloud Kitchen](#day-7) · [Day 9: Silver →](#day-9)
+
+### <a id="day-9"></a>Day 9 – Silver
 *Sun 27 Dec · Master #16 · Metals & Commodities*
 
 - **Hook:** Silver is gold's cheaper cousin. So why can it fall 30% in a year?
@@ -292,7 +543,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Silver ETF/fund tax; tracking error; premium · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 10 – Shrimp & Aquaculture Farming ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 8: Bank Auction Properties ⚠](#day-8) · [Day 10: Shrimp & Aquaculture Farming ⚠ →](#day-10)
+
+### <a id="day-10"></a>Day 10 – Shrimp & Aquaculture Farming ⚠
 *Mon 28 Dec · Master #51 · Agriculture & Allied*
 
 - **Hook:** A shrimp pond can make lakhs in one crop. So why can one disease wipe out the whole year?
@@ -319,7 +572,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 11 – US Stocks via the LRS Route
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 9: Silver](#day-9) · [Day 11: US Stocks via the LRS Route →](#day-11)
+
+### <a id="day-11"></a>Day 11 – US Stocks via the LRS Route
 *Tue 29 Dec · Master #74 · Global Investing*
 
 - **Hook:** Buy Apple shares from India. So what costs and traps come with it?
@@ -345,7 +600,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** LRS limit; TCS; tax rules; US estate-tax threshold · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 12 – Joint Development Agreements
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 10: Shrimp & Aquaculture Farming ⚠](#day-10) · [Day 12: Joint Development Agreements →](#day-12)
+
+### <a id="day-12"></a>Day 12 – Joint Development Agreements
 *Wed 30 Dec · Master #24 · Real Estate*
 
 - **Hook:** Give your land to a builder and get flats back. So why do some owners end up with neither?
@@ -371,7 +628,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** RERA registration, tax on JDA, GST on construction · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 13 – Share Buybacks
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 11: US Stocks via the LRS Route](#day-11) · [Day 13: Share Buybacks →](#day-13)
+
+### <a id="day-13"></a>Day 13 – Share Buybacks
 *Thu 31 Dec · Master #3 · Stock Special Situations*
 
 - **Hook:** A company offers to buy your shares at a premium. Why do you often get only a few of them bought?
@@ -397,7 +656,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Buyback taxation for shareholders; record-date rule · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 14 – Mobile Tower Leasing ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 12: Joint Development Agreements](#day-12) · [Day 14: Mobile Tower Leasing ⚠ →](#day-14)
+
+### <a id="day-14"></a>Day 14 – Mobile Tower Leasing ⚠
 *Fri 01 Jan · Master #61 · Physical Assets*
 
 - **Hook:** "Earn ₹40,000 a month from a tower on your roof." So why do they ask you to pay first?
@@ -424,7 +685,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 15 – National Pension System
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 13: Share Buybacks](#day-13) · [Day 15: National Pension System →](#day-15)
+
+### <a id="day-15"></a>Day 15 – National Pension System
 *Sat 02 Jan · Master #69 · Retirement & Insurance*
 
 - **Hook:** ₹5,000 a month for 30 years. So what pension will you actually get?
@@ -450,7 +713,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Withdrawal and annuity rules; tax deductions · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 16 – AI Infrastructure Boom
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 14: Mobile Tower Leasing ⚠](#day-14) · [Day 16: AI Infrastructure Boom →](#day-16)
+
+### <a id="day-16"></a>Day 16 – AI Infrastructure Boom
 *Sun 03 Jan · Master #91 · Frontier Themes*
 
 - **Hook:** Everyone uses AI. So who is actually making the money?
@@ -476,13 +741,17 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Valuations on the research date · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 15: National Pension System](#day-15) · [Day 17: Rooftop & Land Solar →](#day-17)
+
 
 ---
 
-## PHASE 2: Core Builder (Days 17–44)
+## <a id="phase-2"></a>PHASE 2: Core Builder (Days 17–44)
 *Retirement and tax topics land before the 1 Feb Budget.*
 
-### Day 17 – Rooftop & Land Solar
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
+### <a id="day-17"></a>Day 17 – Rooftop & Land Solar
 *Mon 04 Jan · Master #56 · Physical Assets*
 
 - **Hook:** Your electricity bill can shrink every month for 25 years. So how long until it pays back?
@@ -508,7 +777,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Subsidy amount; tariff; net-metering rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 18 – RBI Retail Direct Government Securities
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 16: AI Infrastructure Boom](#day-16) · [Day 18: RBI Retail Direct Government Securities →](#day-18)
+
+### <a id="day-18"></a>Day 18 – RBI Retail Direct Government Securities
 *Tue 05 Jan · Master #8 · Bonds & Fixed Income*
 
 - **Hook:** Lend to the government yourself, no broker. So why can this "safe" bond still lose money?
@@ -534,7 +805,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Minimum lot, tax treatment, current yields · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 19 – Dairy Farming
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 17: Rooftop & Land Solar](#day-17) · [Day 19: Dairy Farming →](#day-19)
+
+### <a id="day-19"></a>Day 19 – Dairy Farming
 *Wed 06 Jan · Master #48 · Agriculture & Allied*
 
 - **Hook:** Ten buffaloes in a shed. So why is the farmer's hardest cost the day an animal falls sick?
@@ -560,7 +833,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** Milk procurement prices; subsidy schemes · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 20 – REITs
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 18: RBI Retail Direct Government Securities](#day-18) · [Day 20: REITs →](#day-20)
+
+### <a id="day-20"></a>Day 20 – REITs
 *Thu 07 Jan · Master #29 · Infrastructure Securities*
 
 - **Hook:** Collect rent from office towers without owning one. So where can the income stop?
@@ -586,7 +861,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Tax on distributions; current yields · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 21 – Amul Parlour Franchise
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 19: Dairy Farming](#day-19) · [Day 21: Amul Parlour Franchise →](#day-21)
+
+### <a id="day-21"></a>Day 21 – Amul Parlour Franchise
 *Fri 08 Jan · Master #41 · Franchise & Dealership*
 
 - **Hook:** A famous dairy brand on your shop board. So who keeps the margin?
@@ -612,7 +889,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** Official investment and margin figures · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 22 – Digital Gold ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 20: REITs](#day-20) · [Day 22: Digital Gold ⚠ →](#day-22)
+
+### <a id="day-22"></a>Day 22 – Digital Gold ⚠
 *Sat 09 Jan · Master #15 · Metals & Commodities*
 
 - **Hook:** You paid for gold, but who is holding it? And why do you lose 5% on day one?
@@ -639,7 +918,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 23 – Public Provident Fund
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 21: Amul Parlour Franchise](#day-21) · [Day 23: Public Provident Fund →](#day-23)
+
+### <a id="day-23"></a>Day 23 – Public Provident Fund
 *Sun 10 Jan · Master #70 · Retirement & Insurance*
 
 - **Hook:** ₹1.5 lakh a year, tax-free, for 15 years. So where does it fall short?
@@ -665,7 +946,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Current PPF rate; deduction under new regime · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 24 – Pre-Leased Commercial Property
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 22: Digital Gold ⚠](#day-22) · [Day 24: Pre-Leased Commercial Property →](#day-24)
+
+### <a id="day-24"></a>Day 24 – Pre-Leased Commercial Property
 *Mon 11 Jan · Master #22 · Real Estate*
 
 - **Hook:** A property that already has a tenant. So why is the advertised 7% yield closer to 5.5%?
@@ -691,7 +974,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** Stamp duty, GST on rent, tax on rental income · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 25 – Buying & Flipping Websites
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 23: Public Provident Fund](#day-23) · [Day 25: Buying & Flipping Websites →](#day-25)
+
+### <a id="day-25"></a>Day 25 – Buying & Flipping Websites
 *Tue 12 Jan · Master #62 · Digital Business*
 
 - **Hook:** A website earns ₹10,000 a month. So what happens when Google changes its rules?
@@ -717,7 +1002,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Foreign-payment and tax rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 26 – Holding Company Discount
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 24: Pre-Leased Commercial Property](#day-24) · [Day 26: Holding Company Discount →](#day-26)
+
+### <a id="day-26"></a>Day 26 – Holding Company Discount
 *Wed 13 Jan · Master #4 · Stock Special Situations*
 
 - **Hook:** Buy ₹100 of assets for ₹60? Why does the market allow that gap, and does it ever close?
@@ -743,7 +1030,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Market values on the research date; dividend taxation · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 27 – Common Service Centre (CSC)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 25: Buying & Flipping Websites](#day-25) · [Day 27: Common Service Centre (CSC) →](#day-27)
+
+### <a id="day-27"></a>Day 27 – Common Service Centre (CSC)
 *Thu 14 Jan · Master #36 · Small Business*
 
 - **Hook:** A shop for government services. So what does a transaction actually pay?
@@ -769,7 +1058,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Commission schedule; registration rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 28 – Unlisted & Pre-IPO Shares ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 26: Holding Company Discount](#day-26) · [Day 28: Unlisted & Pre-IPO Shares ⚠ →](#day-28)
+
+### <a id="day-28"></a>Day 28 – Unlisted & Pre-IPO Shares ⚠
 *Fri 15 Jan · Master #85 · Private Markets & Lending*
 
 - **Hook:** Buy a famous company before it lists. So what if it lists below your price?
@@ -796,7 +1087,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 29 – Goat Farming
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 27: Common Service Centre (CSC)](#day-27) · [Day 29: Goat Farming →](#day-29)
+
+### <a id="day-29"></a>Day 29 – Goat Farming
 *Sat 16 Jan · Master #49 · Agriculture & Allied*
 
 - **Hook:** Goat farming is sold as a high-return side business. So what does one disease outbreak cost?
@@ -822,7 +1115,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** Subsidy schemes; breed prices · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 30 – EPF vs VPF
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 28: Unlisted & Pre-IPO Shares ⚠](#day-28) · [Day 30: EPF vs VPF →](#day-30)
+
+### <a id="day-30"></a>Day 30 – EPF vs VPF
 *Sun 17 Jan · Master #71 · Retirement & Insurance*
 
 - **Hook:** Put extra into PF. So why might the interest become taxable?
@@ -848,7 +1143,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** EPF rate and tax limit · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 31 – EV Fleet Leasing
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 29: Goat Farming](#day-29) · [Day 31: EV Fleet Leasing →](#day-31)
+
+### <a id="day-31"></a>Day 31 – EV Fleet Leasing
 *Mon 18 Jan · Master #57 · Physical Assets*
 
 - **Hook:** Electric bikes earn rent from delivery riders. So why do idle weeks and battery costs matter?
@@ -874,7 +1171,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Subsidy rules; battery warranty · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 32 – Target Maturity Funds
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 30: EPF vs VPF](#day-30) · [Day 32: Target Maturity Funds →](#day-32)
+
+### <a id="day-32"></a>Day 32 – Target Maturity Funds
 *Tue 19 Jan · Master #11 · Bonds & Fixed Income*
 
 - **Hook:** A bond fund with an end date. So is it really a "fixed return" product?
@@ -900,7 +1199,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Tax treatment of debt funds; current scheme list and YTMs · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 33 – US Index Investing (S&P 500 & Nasdaq 100)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 31: EV Fleet Leasing](#day-31) · [Day 33: US Index Investing (S&P 500 & Nasdaq 100) →](#day-33)
+
+### <a id="day-33"></a>Day 33 – US Index Investing (S&P 500 & Nasdaq 100)
 *Wed 20 Jan · Master #75 · Global Investing*
 
 - **Hook:** Own 500 US giants. So why does a 0.5% fee cost you ₹6 lakh?
@@ -926,7 +1227,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Overseas fund limits; premiums · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 34 – EV Charging Station
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 32: Target Maturity Funds](#day-32) · [Day 34: EV Charging Station →](#day-34)
+
+### <a id="day-34"></a>Day 34 – EV Charging Station
 *Thu 21 Jan · Master #37 · Small Business*
 
 - **Hook:** Be the petrol pump for EVs. So why can payback take nine years?
@@ -952,7 +1255,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Tariff orders; subsidies · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 35 – SM REITs (Fractional Commercial Property)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 33: US Index Investing (S&P 500 & Nasdaq 100)](#day-33) · [Day 35: SM REITs (Fractional Commercial Property) →](#day-35)
+
+### <a id="day-35"></a>Day 35 – SM REITs (Fractional Commercial Property)
 *Fri 22 Jan · Master #25 · Real Estate*
 
 - **Hook:** Own a slice of an office building with a smaller cheque. So who buys it back from you?
@@ -978,7 +1283,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** SEBI minimum ticket and scheme list; tax on distributions · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 36 – SME IPOs ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 34: EV Charging Station](#day-34) · [Day 36: SME IPOs ⚠ →](#day-36)
+
+### <a id="day-36"></a>Day 36 – SME IPOs ⚠
 *Sat 23 Jan · Master #5 · Stock Special Situations*
 
 - **Hook:** Listing-day gains look huge. So why do so many SME stocks fall 50% afterwards?
@@ -1005,7 +1312,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 37 – Petrol Pump Dealership
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 35: SM REITs (Fractional Commercial Property)](#day-35) · [Day 37: Petrol Pump Dealership →](#day-37)
+
+### <a id="day-37"></a>Day 37 – Petrol Pump Dealership
 *Sun 24 Jan · Master #42 · Franchise & Dealership*
 
 - **Hook:** A petrol pump looks like a money machine. So why is your net profit mostly the capital charge?
@@ -1031,7 +1340,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** Current dealer commission; eligibility and capital norms · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 38 – EV & Battery Ecosystem
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 36: SME IPOs ⚠](#day-36) · [Day 38: EV & Battery Ecosystem →](#day-38)
+
+### <a id="day-38"></a>Day 38 – EV & Battery Ecosystem
 *Mon 25 Jan · Master #92 · Frontier Themes*
 
 - **Hook:** Everyone buys EVs. So which part of the chain actually makes a profit?
@@ -1057,7 +1368,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Subsidy and incentive schemes · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 39 – ULIP
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 37: Petrol Pump Dealership](#day-37) · [Day 39: ULIP →](#day-39)
+
+### <a id="day-39"></a>Day 39 – ULIP
 *Tue 26 Jan · Master #72 · Retirement & Insurance*
 
 - **Hook:** Insurance and investment in one. So how much do charges cost over 10 years?
@@ -1083,7 +1396,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** ULIP tax rules; charge caps · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 40 – Copper
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 38: EV & Battery Ecosystem](#day-38) · [Day 40: Copper →](#day-40)
+
+### <a id="day-40"></a>Day 40 – Copper
 *Wed 27 Jan · Master #17 · Metals & Commodities*
 
 - **Hook:** Why do fund managers call copper "the metal with a PhD in economics"?
@@ -1109,7 +1424,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** MCX lot size and margin; LRS and tax treatment · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 41 – Beekeeping
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 39: ULIP](#day-39) · [Day 41: Beekeeping →](#day-41)
+
+### <a id="day-41"></a>Day 41 – Beekeeping
 *Thu 28 Jan · Master #52 · Agriculture & Allied*
 
 - **Hook:** Honey sounds sweet. So why can a bad season produce zero profit?
@@ -1135,7 +1452,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** Government support and FSSAI rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 42 – InvITs
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 40: Copper](#day-40) · [Day 42: InvITs →](#day-42)
+
+### <a id="day-42"></a>Day 42 – InvITs
 *Fri 29 Jan · Master #30 · Infrastructure Securities*
 
 - **Hook:** A share of roads and power lines paying 9%. So why is part of it your own money coming back?
@@ -1161,7 +1480,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Distribution split; tax rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 43 – Domain Name Investing
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 41: Beekeeping](#day-41) · [Day 43: Domain Name Investing →](#day-43)
+
+### <a id="day-43"></a>Day 43 – Domain Name Investing
 *Sat 30 Jan · Master #63 · Digital Business*
 
 - **Hook:** Buy a name for ₹800, sell for lakhs. So how many sell at all?
@@ -1187,7 +1508,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Trademark dispute rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 44 – Banking Correspondent (BC) Agent
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 42: InvITs](#day-42) · [Day 44: Banking Correspondent (BC) Agent →](#day-44)
+
+### <a id="day-44"></a>Day 44 – Banking Correspondent (BC) Agent
 *Sun 31 Jan · Master #45 · Franchise & Dealership*
 
 - **Hook:** Run a mini-bank outlet. So how many transactions does it take to earn a living?
@@ -1213,13 +1536,17 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Commission schedule, deposit norms · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 43: Domain Name Investing](#day-43) · [Day 45: Angel Investing →](#day-45)
+
 
 ---
 
-## PHASE 3: Depth & Variety (Days 45–72)
+## <a id="phase-3"></a>PHASE 3: Depth & Variety (Days 45–72)
 *Wider ideas and business models.*
 
-### Day 45 – Angel Investing
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
+### <a id="day-45"></a>Day 45 – Angel Investing
 *Mon 01 Feb · Master #83 · Private Markets & Lending*
 
 - **Hook:** Back a startup on day one. So what are the real odds?
@@ -1245,7 +1572,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** Angel-tax status; AIF minimums · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 46 – Warehouses & Cold Storage
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 44: Banking Correspondent (BC) Agent](#day-44) · [Day 46: Warehouses & Cold Storage →](#day-46)
+
+### <a id="day-46"></a>Day 46 – Warehouses & Cold Storage
 *Tue 02 Feb · Master #26 · Real Estate*
 
 - **Hook:** E-commerce needs space. So why do some warehouse owners earn less than a bond?
@@ -1271,7 +1600,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Subsidy rules, land-use approvals · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 47 – Laundromat
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 45: Angel Investing](#day-45) · [Day 47: Laundromat →](#day-47)
+
+### <a id="day-47"></a>Day 47 – Laundromat
 *Wed 03 Feb · Master #38 · Small Business*
 
 - **Hook:** People pay to wash clothes. So why do many owners need 52 months to get their money back?
@@ -1297,7 +1628,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Equipment price and water/power tariffs · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 48 – Tax-Free Bonds
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 46: Warehouses & Cold Storage](#day-46) · [Day 48: Tax-Free Bonds →](#day-48)
+
+### <a id="day-48"></a>Day 48 – Tax-Free Bonds
 *Thu 04 Feb · Master #10 · Bonds & Fixed Income*
 
 - **Hook:** Interest that is fully tax-free. So why can a "5.8%" bond beat an 8.3% FD?
@@ -1323,7 +1656,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Availability, tax-exemption status, live YTM · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 49 – Billboards & Outdoor Advertising
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 47: Laundromat](#day-47) · [Day 49: Billboards & Outdoor Advertising →](#day-49)
+
+### <a id="day-49"></a>Day 49 – Billboards & Outdoor Advertising
 *Fri 05 Feb · Master #59 · Physical Assets*
 
 - **Hook:** A hoarding earns when a brand rents it. So what if the site is empty for four months?
@@ -1349,7 +1684,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Municipal rules and fees · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 50 – Securities Lending & Borrowing (SLB)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 48: Tax-Free Bonds](#day-48) · [Day 50: Securities Lending & Borrowing (SLB) →](#day-50)
+
+### <a id="day-50"></a>Day 50 – Securities Lending & Borrowing (SLB)
 *Sat 06 Feb · Master #6 · Stock Special Situations*
 
 - **Hook:** Your idle shares can earn a fee. So why do few investors actually use it?
@@ -1375,7 +1712,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** SLB eligibility, fee levels, tax treatment · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 51 – Mushroom Farming
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 49: Billboards & Outdoor Advertising](#day-49) · [Day 51: Mushroom Farming →](#day-51)
+
+### <a id="day-51"></a>Day 51 – Mushroom Farming
 *Sun 07 Feb · Master #50 · Agriculture & Allied*
 
 - **Hook:** A small room can grow mushrooms. So why do some growers lose a third of their bags?
@@ -1401,7 +1740,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** Subsidies; local mushroom prices · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 52 – Gold Mining Companies
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 50: Securities Lending & Borrowing (SLB)](#day-50) · [Day 52: Gold Mining Companies →](#day-52)
+
+### <a id="day-52"></a>Day 52 – Gold Mining Companies
 *Mon 08 Feb · Master #18 · Metals & Commodities*
 
 - **Hook:** Own gold without owning gold. So why does a miner fall faster than the metal?
@@ -1427,7 +1768,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** LRS and TCS rules; foreign-asset tax · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 53 – Micro-SaaS
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 51: Mushroom Farming](#day-51) · [Day 53: Micro-SaaS →](#day-53)
+
+### <a id="day-53"></a>Day 53 – Micro-SaaS
 *Tue 09 Feb · Master #64 · Digital Business*
 
 - **Hook:** ₹50,000 a month in recurring revenue. So why do you lose ₹2,500 of it every month?
@@ -1453,7 +1796,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** GST on software exports · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 54 – Diagnostic Centre Franchise
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 52: Gold Mining Companies](#day-52) · [Day 54: Diagnostic Centre Franchise →](#day-54)
+
+### <a id="day-54"></a>Day 54 – Diagnostic Centre Franchise
 *Wed 10 Feb · Master #43 · Franchise & Dealership*
 
 - **Hook:** Healthcare is recession-proof. So why do many labs earn only ₹20,000 a month?
@@ -1479,7 +1824,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** State registration and licensing rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 55 – Peer-to-Peer Lending ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 53: Micro-SaaS](#day-53) · [Day 55: Peer-to-Peer Lending ⚠ →](#day-55)
+
+### <a id="day-55"></a>Day 55 – Peer-to-Peer Lending ⚠
 *Thu 11 Feb · Master #87 · Private Markets & Lending*
 
 - **Hook:** Earn 12% by lending to strangers. So what is left after defaults and tax?
@@ -1506,7 +1853,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 56 – Data Centres
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 54: Diagnostic Centre Franchise](#day-54) · [Day 56: Data Centres →](#day-56)
+
+### <a id="day-56"></a>Day 56 – Data Centres
 *Fri 12 Feb · Master #31 · Infrastructure Securities*
 
 - **Hook:** Every AI query needs a building. So why can a booming data-centre stock still fall 50%?
@@ -1532,7 +1881,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** Listed options and valuations on the research date · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 57 – Plantation Land (Teak, Sandalwood, Bamboo) ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 55: Peer-to-Peer Lending ⚠](#day-55) · [Day 57: Plantation Land (Teak, Sandalwood, Bamboo) ⚠ →](#day-57)
+
+### <a id="day-57"></a>Day 57 – Plantation Land (Teak, Sandalwood, Bamboo) ⚠
 *Sat 13 Feb · Master #28 · Real Estate*
 
 - **Hook:** Trees that make you rich in 18 years. So why are most "plantation schemes" dangerous?
@@ -1559,7 +1910,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 58 – Ethereum ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 56: Data Centres](#day-56) · [Day 58: Ethereum ⚠ →](#day-58)
+
+### <a id="day-58"></a>Day 58 – Ethereum ⚠
 *Sun 14 Feb · Master #90 · Frontier Themes*
 
 - **Hook:** Ethereum pays you to hold it. So how much is the "yield" worth next to the price risk?
@@ -1586,7 +1939,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 59 – Invoice Discounting (TReDS) ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 57: Plantation Land (Teak, Sandalwood, Bamboo) ⚠](#day-57) · [Day 59: Invoice Discounting (TReDS) ⚠ →](#day-59)
+
+### <a id="day-59"></a>Day 59 – Invoice Discounting (TReDS) ⚠
 *Mon 15 Feb · Master #12 · Bonds & Fixed Income*
 
 - **Hook:** You finance a business's unpaid bills. So why is one default worth 68 good deals?
@@ -1613,7 +1968,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 60 – ONDC & E-commerce Selling
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 58: Ethereum ⚠](#day-58) · [Day 60: ONDC & E-commerce Selling →](#day-60)
+
+### <a id="day-60"></a>Day 60 – ONDC & E-commerce Selling
 *Tue 16 Feb · Master #65 · Digital Business*
 
 - **Hook:** You can sell online without your own website. So why is your margin on ₹500 only ₹66?
@@ -1639,7 +1996,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** GST rules for e-commerce sellers · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 61 – Packaged Drinking Water Plant
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 59: Invoice Discounting (TReDS) ⚠](#day-59) · [Day 61: Packaged Drinking Water Plant →](#day-61)
+
+### <a id="day-61"></a>Day 61 – Packaged Drinking Water Plant
 *Wed 17 Feb · Master #39 · Small Business*
 
 - **Hook:** Water is sold everywhere. So why do many plants stop after a licence lapse?
@@ -1665,7 +2024,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** BIS and FSSAI rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 62 – Global REITs
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 60: ONDC & E-commerce Selling](#day-60) · [Day 62: Global REITs →](#day-62)
+
+### <a id="day-62"></a>Day 62 – Global REITs
 *Thu 18 Feb · Master #77 · Global Investing*
 
 - **Hook:** Earn rent from buildings abroad. So what happens to the yield after tax?
@@ -1691,7 +2052,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Withholding tax; LRS rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 63 – Dragon Fruit & Exotic Fruit Farming
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 61: Packaged Drinking Water Plant](#day-61) · [Day 63: Dragon Fruit & Exotic Fruit Farming →](#day-63)
+
+### <a id="day-63"></a>Day 63 – Dragon Fruit & Exotic Fruit Farming
 *Fri 19 Feb · Master #53 · Agriculture & Allied*
 
 - **Hook:** A new crop that sells at premium prices. So what if the price falls by half?
@@ -1717,7 +2080,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** Support schemes; current wholesale prices · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 64 – Construction Equipment Rental
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 62: Global REITs](#day-62) · [Day 64: Construction Equipment Rental →](#day-64)
+
+### <a id="day-64"></a>Day 64 – Construction Equipment Rental
 *Sat 20 Feb · Master #58 · Physical Assets*
 
 - **Hook:** A JCB earns ₹900 an hour. So why can it still lose ₹40,000 a month?
@@ -1743,7 +2108,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Loan rate; rental rates · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 65 – Open Offers & Delisting Events
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 63: Dragon Fruit & Exotic Fruit Farming](#day-63) · [Day 65: Open Offers & Delisting Events →](#day-65)
+
+### <a id="day-65"></a>Day 65 – Open Offers & Delisting Events
 *Sun 21 Feb · Master #7 · Stock Special Situations*
 
 - **Hook:** A buyer wants to take over the company. Why can your shares be forced out or stuck?
@@ -1769,7 +2136,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Takeover-code thresholds; tax on tendered shares · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 66 – Preschool Franchise
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 64: Construction Equipment Rental](#day-64) · [Day 66: Preschool Franchise →](#day-66)
+
+### <a id="day-66"></a>Day 66 – Preschool Franchise
 *Mon 22 Feb · Master #44 · Franchise & Dealership*
 
 - **Hook:** Parents pay for trust. So why does an under-filled preschool lose money every month?
@@ -1795,7 +2164,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** State preschool rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 67 – Critical Minerals & Rare Earths
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 65: Open Offers & Delisting Events](#day-65) · [Day 67: Critical Minerals & Rare Earths →](#day-67)
+
+### <a id="day-67"></a>Day 67 – Critical Minerals & Rare Earths
 *Tue 23 Feb · Master #94 · Frontier Themes*
 
 - **Hook:** Lithium and rare earths run the future. So why do miners still lose money?
@@ -1821,7 +2192,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** ETF availability · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 68 – Student Housing & PG
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 66: Preschool Franchise](#day-66) · [Day 68: Student Housing & PG →](#day-68)
+
+### <a id="day-68"></a>Day 68 – Student Housing & PG
 *Wed 24 Feb · Master #27 · Real Estate*
 
 - **Hook:** 20 beds at ₹8,000 look like ₹1.6 lakh a month. So why does the owner often take home ₹20,000?
@@ -1847,7 +2220,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Local licensing and fire-safety rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 69 – NCDs & Corporate FDs
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 67: Critical Minerals & Rare Earths](#day-67) · [Day 69: NCDs & Corporate FDs →](#day-69)
+
+### <a id="day-69"></a>Day 69 – NCDs & Corporate FDs
 *Thu 25 Feb · Master #13 · Bonds & Fixed Income*
 
 - **Hook:** A company pays 3 points more than the government. What exactly are you being paid for?
@@ -1873,7 +2248,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Rating scale; deposit-insurance exclusions · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 70 – Digital Products & Templates
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 68: Student Housing & PG](#day-68) · [Day 70: Digital Products & Templates →](#day-70)
+
+### <a id="day-70"></a>Day 70 – Digital Products & Templates
 *Fri 26 Feb · Master #66 · Digital Business*
 
 - **Hook:** One template, sold again and again. So why do ads eat most of the profit?
@@ -1899,7 +2276,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** GST on digital products · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 71 – Venture Capital Funds
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 69: NCDs & Corporate FDs](#day-69) · [Day 71: Venture Capital Funds →](#day-71)
+
+### <a id="day-71"></a>Day 71 – Venture Capital Funds
 *Sat 27 Feb · Master #84 · Private Markets & Lending*
 
 - **Hook:** Back startups through a fund. So why does a "2.5×" fund pay you only about 2×?
@@ -1925,7 +2304,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** AIF minimum; carry rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 72 – Crude Oil & Natural Gas
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 70: Digital Products & Templates](#day-70) · [Day 72: Crude Oil & Natural Gas →](#day-72)
+
+### <a id="day-72"></a>Day 72 – Crude Oil & Natural Gas
 *Sun 28 Feb · Master #20 · Metals & Commodities*
 
 - **Hook:** Oil prices decide inflation. So why does an oil ETF lose money even when oil stays flat?
@@ -1951,13 +2332,17 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** Available Indian routes; LRS and tax rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 71: Venture Capital Funds](#day-71) · [Day 73: Jan Aushadhi Kendra →](#day-73)
+
 
 ---
 
-## PHASE 4: Advanced & Niche (Days 73–95)
+## <a id="phase-4"></a>PHASE 4: Advanced & Niche (Days 73–95)
 *Higher-ticket and specialised topics.*
 
-### Day 73 – Jan Aushadhi Kendra
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
+### <a id="day-73"></a>Day 73 – Jan Aushadhi Kendra
 *Mon 01 Mar · Master #35 · Small Business*
 
 - **Hook:** Medicines at a fraction of brand prices. So can the shop owner still earn?
@@ -1983,7 +2368,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** Official margin, incentives and application rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 74 – Rare Coins & Notes
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 72: Crude Oil & Natural Gas](#day-72) · [Day 74: Rare Coins & Notes →](#day-74)
+
+### <a id="day-74"></a>Day 74 – Rare Coins & Notes
 *Tue 02 Mar · Master #79 · Collectibles*
 
 - **Hook:** An old coin worth ₹10,000. So what will a dealer pay you for it?
@@ -2009,7 +2396,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Import and ownership rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 75 – Toll Roads & Airports
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 73: Jan Aushadhi Kendra](#day-73) · [Day 75: Toll Roads & Airports →](#day-75)
+
+### <a id="day-75"></a>Day 75 – Toll Roads & Airports
 *Wed 03 Mar · Master #32 · Infrastructure Securities*
 
 - **Hook:** Own part of the road everyone pays to use. So what happens when the contract ends?
@@ -2035,7 +2424,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Concession end dates; tariff rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 76 – Agri-Drone Spraying Services
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 74: Rare Coins & Notes](#day-74) · [Day 76: Agri-Drone Spraying Services →](#day-76)
+
+### <a id="day-76"></a>Day 76 – Agri-Drone Spraying Services
 *Thu 04 Mar · Master #54 · Agriculture & Allied*
 
 - **Hook:** A drone can spray 20 acres a day. So how many days must it work to pay for itself?
@@ -2061,7 +2452,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** DGCA rules and subsidies · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 77 – Annuity Plans
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 75: Toll Roads & Airports](#day-75) · [Day 77: Annuity Plans →](#day-77)
+
+### <a id="day-77"></a>Day 77 – Annuity Plans
 *Fri 05 Mar · Master #73 · Retirement & Insurance*
 
 - **Hook:** A pension for life. So why does it lose half its buying power in 12 years?
@@ -2087,7 +2480,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Current annuity rates; tax rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 78 – QSR Franchise (Quick-Service Restaurant)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 76: Agri-Drone Spraying Services](#day-76) · [Day 78: QSR Franchise (Quick-Service Restaurant) →](#day-78)
+
+### <a id="day-78"></a>Day 78 – QSR Franchise (Quick-Service Restaurant)
 *Sat 06 Mar · Master #47 · Franchise & Dealership*
 
 - **Hook:** A famous burger brand on your shop. So why can a 20% sales dip erase most of your profit?
@@ -2113,7 +2508,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Brand's fee and royalty schedule · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 79 – Space Economy
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 77: Annuity Plans](#day-77) · [Day 79: Space Economy →](#day-79)
+
+### <a id="day-79"></a>Day 79 – Space Economy
 *Sun 07 Mar · Master #93 · Frontier Themes*
 
 - **Hook:** Rockets and satellites. So how do investors even buy in?
@@ -2139,7 +2536,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** Listed options · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 80 – State Development Loans (SDLs)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 78: QSR Franchise (Quick-Service Restaurant)](#day-78) · [Day 80: State Development Loans (SDLs) →](#day-80)
+
+### <a id="day-80"></a>Day 80 – State Development Loans (SDLs)
 *Mon 08 Mar · Master #9 · Bonds & Fixed Income*
 
 - **Hook:** You can lend to your own state government. So why is the extra yield smaller than it looks?
@@ -2165,7 +2564,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Current spreads; retail access route · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 81 – Print-on-Demand
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 79: Space Economy](#day-79) · [Day 81: Print-on-Demand →](#day-81)
+
+### <a id="day-81"></a>Day 81 – Print-on-Demand
 *Tue 09 Mar · Master #67 · Digital Business*
 
 - **Hook:** No stock, no warehouse. So why is the profit on a ₹799 shirt only ₹29?
@@ -2191,7 +2592,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Platform pricing · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 82 – Vintage Watches
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 80: State Development Loans (SDLs)](#day-80) · [Day 82: Vintage Watches →](#day-82)
+
+### <a id="day-82"></a>Day 82 – Vintage Watches
 *Wed 10 Mar · Master #80 · Collectibles*
 
 - **Hook:** A watch that sells for more each year. So what do you lose when you sell it?
@@ -2217,7 +2620,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Import duty; GST · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 83 – Self-Storage Units
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 81: Print-on-Demand](#day-81) · [Day 83: Self-Storage Units →](#day-83)
+
+### <a id="day-83"></a>Day 83 – Self-Storage Units
 *Thu 11 Mar · Master #60 · Physical Assets*
 
 - **Hook:** People pay to store things they never use. So can that be a business?
@@ -2243,7 +2648,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Local zoning · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 84 – PMS & AIFs (Private Equity)
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 82: Vintage Watches](#day-82) · [Day 84: PMS & AIFs (Private Equity) →](#day-84)
+
+### <a id="day-84"></a>Day 84 – PMS & AIFs (Private Equity)
 *Fri 12 Mar · Master #86 · Private Markets & Lending*
 
 - **Hook:** A ₹50 lakh minimum. So what are you really paying for?
@@ -2269,7 +2676,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** SEBI minimums; fee caps · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 85 – AI Automation Agency
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 83: Self-Storage Units](#day-83) · [Day 85: AI Automation Agency →](#day-85)
+
+### <a id="day-85"></a>Day 85 – AI Automation Agency
 *Sat 13 Mar · Master #68 · Digital Business*
 
 - **Hook:** Charge ₹25,000 for an AI workflow. So what is your real hourly pay?
@@ -2295,7 +2704,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Tool pricing; GST on services · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 86 – LPG Distributorship
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 84: PMS & AIFs (Private Equity)](#day-84) · [Day 86: LPG Distributorship →](#day-86)
+
+### <a id="day-86"></a>Day 86 – LPG Distributorship
 *Sun 14 Mar · Master #46 · Franchise & Dealership*
 
 - **Hook:** A gas agency feels like a licence to earn. So why can a small one lose money?
@@ -2321,7 +2732,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** Current commission and capital norms · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 87 – Commodity Futures on MCX ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 85: AI Automation Agency](#day-85) · [Day 87: Commodity Futures on MCX ⚠ →](#day-87)
+
+### <a id="day-87"></a>Day 87 – Commodity Futures on MCX ⚠
 *Mon 15 Mar · Master #19 · Metals & Commodities*
 
 - **Hook:** Trade gold or crude with a small deposit. So why do many traders lose everything?
@@ -2348,7 +2761,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 88 – Perpetual Bonds (AT1) ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 86: LPG Distributorship](#day-86) · [Day 88: Perpetual Bonds (AT1) ⚠ →](#day-88)
+
+### <a id="day-88"></a>Day 88 – Perpetual Bonds (AT1) ⚠
 *Tue 16 Mar · Master #14 · Bonds & Fixed Income*
 
 - **Hook:** A bond that can be written off to zero. So why do investors still buy it?
@@ -2375,7 +2790,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 89 – Art Investment
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 87: Commodity Futures on MCX ⚠](#day-87) · [Day 89: Art Investment →](#day-89)
+
+### <a id="day-89"></a>Day 89 – Art Investment
 *Wed 17 Mar · Master #81 · Collectibles*
 
 - **Hook:** A painting bought for ₹10 lakh. So how much must it rise before you break even?
@@ -2401,7 +2818,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Fractional-ownership rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 90 – Revenue-Based Financing
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 88: Perpetual Bonds (AT1) ⚠](#day-88) · [Day 90: Revenue-Based Financing →](#day-90)
+
+### <a id="day-90"></a>Day 90 – Revenue-Based Financing
 *Thu 18 Mar · Master #88 · Private Markets & Lending*
 
 - **Hook:** Fund a business and get paid from its sales. So what if the sales fall?
@@ -2427,7 +2846,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Investor eligibility · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 91 – Carbon Credits ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 89: Art Investment](#day-89) · [Day 91: Carbon Credits ⚠ →](#day-91)
+
+### <a id="day-91"></a>Day 91 – Carbon Credits ⚠
 *Fri 19 Mar · Master #95 · Frontier Themes*
 
 - **Hook:** Buy a pollution right. So can you actually sell it?
@@ -2454,7 +2875,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 92 – Overseas Property (Dubai & Others) ⚠
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 90: Revenue-Based Financing](#day-90) · [Day 92: Overseas Property (Dubai & Others) ⚠ →](#day-92)
+
+### <a id="day-92"></a>Day 92 – Overseas Property (Dubai & Others) ⚠
 *Sat 20 Mar · Master #78 · Global Investing*
 
 - **Hook:** A flat in Dubai for ₹1.5 crore. So what yield will you actually get after costs?
@@ -2481,7 +2904,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **⚠ Add to the Short:** a clear fraud / loss warning
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 93 – Classic & Vintage Cars
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 91: Carbon Credits ⚠](#day-91) · [Day 93: Classic & Vintage Cars →](#day-93)
+
+### <a id="day-93"></a>Day 93 – Classic & Vintage Cars
 *Sun 21 Mar · Master #82 · Collectibles*
 
 - **Hook:** A 40-year-old car worth more every year. So what does it cost to keep?
@@ -2507,7 +2932,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Vintage-vehicle and import rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 94 – Fitness Studio
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 92: Overseas Property (Dubai & Others) ⚠](#day-92) · [Day 94: Fitness Studio →](#day-94)
+
+### <a id="day-94"></a>Day 94 – Fitness Studio
 *Mon 22 Mar · Master #40 · Small Business*
 
 - **Hook:** 150 members sounds great. So why does a gym fail with 100?
@@ -2533,7 +2960,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** C · **Re-verify:** Local rents; franchise terms · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 95 – GIFT City Investing
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 93: Classic & Vintage Cars](#day-93) · [Day 95: GIFT City Investing →](#day-95)
+
+### <a id="day-95"></a>Day 95 – GIFT City Investing
 *Tue 23 Mar · Master #76 · Global Investing*
 
 - **Hook:** A financial zone inside India that works in dollars. Can you use it?
@@ -2559,13 +2988,17 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** B · **Re-verify:** Product list; tax; LRS rules · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 94: Fitness Studio](#day-94) · [Day 96: Micro-Investing (Start with ₹100) →](#day-96)
+
 
 ---
 
-## PHASE 5: Finale (Days 96–100)
+## <a id="phase-5"></a>PHASE 5: Finale (Days 96–100)
 *Start small, park cash, close the series.*
 
-### Day 96 – Micro-Investing (Start with ₹100)
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
+
+### <a id="day-96"></a>Day 96 – Micro-Investing (Start with ₹100)
 *Wed 24 Mar · Master #96 · Small-Ticket Starters*
 
 - **Hook:** Start with ₹100 a day. So can a flat fee on a tiny investment cost you 8% a year?
@@ -2591,7 +3024,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Platform fees · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 97 – Sukanya Samriddhi Yojana
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 95: GIFT City Investing](#day-95) · [Day 97: Sukanya Samriddhi Yojana →](#day-97)
+
+### <a id="day-97"></a>Day 97 – Sukanya Samriddhi Yojana
 *Thu 25 Mar · Master #97 · Small-Ticket Starters*
 
 - **Hook:** ₹1.5 lakh a year for a daughter. So what will it grow to?
@@ -2617,7 +3052,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Current rate; deposit limit; tax status · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 98 – Liquid Funds
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 96: Micro-Investing (Start with ₹100)](#day-96) · [Day 98: Liquid Funds →](#day-98)
+
+### <a id="day-98"></a>Day 98 – Liquid Funds
 *Fri 26 Mar · Master #98 · Cash Management*
 
 - **Hook:** ₹5 lakh sitting in savings. So how much does it lose each year?
@@ -2643,7 +3080,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Tax and exit loads · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 99 – Sweep-In Fixed Deposits
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 97: Sukanya Samriddhi Yojana](#day-97) · [Day 99: Sweep-In Fixed Deposits →](#day-99)
+
+### <a id="day-99"></a>Day 99 – Sweep-In Fixed Deposits
 *Sat 27 Mar · Master #99 · Cash Management*
 
 - **Hook:** Your savings account can quietly earn FD rates. So what is the catch?
@@ -2669,7 +3108,9 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Data status:** A · **Re-verify:** Rates and penalties · **Verified on:** ____
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
-### Day 100 – Treasury Bills
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 98: Liquid Funds](#day-98) · [Day 100: Treasury Bills →](#day-100)
+
+### <a id="day-100"></a>Day 100 – Treasury Bills
 *Sun 28 Mar · Master #100 · Cash Management*
 
 - **Hook:** Lend to the government for just three months. So what do you earn?
@@ -2696,10 +3137,16 @@ Worth considering · Worth considering only under specific conditions · Suitabl
 - **Note:** Closer: end with a series recap pointing viewers to the topic that fits their money.
 - [ ] Researched  [ ] Scripted  [ ] Posted
 
+[↑ Back to top](#top) · [☰ Index](#index) · [← Day 99: Sweep-In Fixed Deposits](#day-99) · [Series closer →](#series-closer)
+
 ---
 
-## Series closer
+## <a id="series-closer"></a>Series closer
 
 After Day 100, post one recap Short: **"Which of these 100 fits your money?"**, grouped by capital level (Micro, Low, Mid, High, HNI). Use the verdict categories above so viewers see which ideas are mainstream, conditional, expert-only or to avoid.
 
 *V3: same 100 topics and sequence as V2. See the change log and quality audit for what changed and what still needs primary research.*
+
+---
+
+[↑ Back to top](#top) · [☰ Index](#index) · Jump to: [Published](#published) · [Phase 1](#phase-1) · [Phase 2](#phase-2) · [Phase 3](#phase-3) · [Phase 4](#phase-4) · [Phase 5](#phase-5) · [Closer](#series-closer)
